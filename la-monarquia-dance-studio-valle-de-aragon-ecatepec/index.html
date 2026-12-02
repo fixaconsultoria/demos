@@ -1,0 +1,240 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · La Monarquía Dance Studio (Valle de Aragón 3a Sección, Ecatepec)
+  Concepto: "Una noche de gala": la quinceañera como la reina de su fiesta; escenario oscuro, luz dorada y movimiento.
+  Paleta: Noche #0F0B17 (fondo) · Terciopelo #1C1530 (superficies) · Oro #D9B45F (primario, texto oscuro encima) · Rosa XV #F2A9C4 (acento) · Perla #F5EFF6 (texto).
+  Tipografía: Cinzel 600/700 (marca y titulares, letra de proclama real) + Reddit Sans 400/500/600 (texto).
+  Logo: hueco cuadrado con esquinas redondeadas y línea punteada dorada "Tu logo". Favicon: inicial "M" en #D9B45F.
+  Íconos: SVG de línea, trazo 1.5, puntas redondeadas.
+  Recurso gráfico: numeración romana (I, II, III) y filetes dorados finos, como un programa de gala.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>La Monarquía Dance Studio · Coreografías de XV años en Valle de Aragón, Ecatepec</title>
+<meta name="description" content="Estudio de danza en Valle de Aragón 3a Sección, Ecatepec. Coreografías para XV años: vals, baile sorpresa y ensayos con chambelanes. Informes por WhatsApp.">
+<meta property="og:title" content="La Monarquía Dance Studio · XV años en Ecatepec">
+<meta property="og:description" content="Coreografías para XV años y grupo de baile en Valle de Aragón. Pregunte por paquetes por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1731470943056-5f4e39cf8ab4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=630&amp;crop=entropy">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0B17'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23D9B45F'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Reddit+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0F0B17;--velvet:#1C1530;--velvet2:#251C3F;--gold:#D9B45F;--gold-l:#E8CC88;--rose:#F2A9C4;--pearl:#F5EFF6;--mut:#BDB1C9;--line:#3A2F55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--pearl);font-family:"Reddit Sans",system-ui,sans-serif;font-size:17px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:"Cinzel",Georgia,serif;font-weight:700;line-height:1.12;margin:0;letter-spacing:.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.notice{background:#000;color:#CFC3DA;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}.notice a{color:var(--gold-l)}
+header{position:absolute;left:0;right:0;top:0;z-index:3}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.id{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:52px;height:52px;border-radius:12px;border:1.5px dashed var(--gold);display:grid;place-items:center;font-size:10.5px;font-weight:600;color:var(--gold-l);background:rgba(15,11,23,.45);text-align:center;line-height:1.1;flex:none}
+.brand{font-size:19px;color:#fff}.brand small{display:block;font-family:"Reddit Sans",sans-serif;font-weight:500;font-size:12.5px;color:var(--gold-l);letter-spacing:.04em}
+.nav nav{display:none;gap:28px;font-size:15px;font-weight:500}.nav nav a{text-decoration:none;color:#E9E1EF}.nav nav a:hover{color:var(--gold-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 26px;border-radius:6px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:background .2s,transform .2s,color .2s}
+.btn svg{width:20px;height:20px}
+.btn-g{background:var(--gold);color:#1A1226}.btn-g:hover{background:var(--gold-l);transform:translateY(-1px)}
+.btn-l{border-color:rgba(217,180,95,.7);color:var(--gold-l)}.btn-l:hover{background:rgba(217,180,95,.12)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.nav .btn{display:none}
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:50% 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,11,23,.55) 0%,rgba(15,11,23,.15) 35%,rgba(15,11,23,.88) 78%,var(--night) 100%)}
+.hero .frame{position:absolute;inset:14px;border:1px solid rgba(217,180,95,.45);z-index:1;pointer-events:none}
+.hero .in{position:relative;z-index:2;padding:120px 24px 56px;width:100%}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--gold-l);font-size:15px;font-weight:500;margin-bottom:16px}
+.kicker::before{content:"";width:36px;height:1px;background:var(--gold)}
+h1{font-size:clamp(34px,8.6vw,72px);max-width:14em}
+h1 span{color:var(--gold)}
+.hero p.lead{font-size:18.5px;color:#E3DAEA;max-width:34em;margin:18px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:76px 0}
+.sh{max-width:680px;margin-bottom:40px}.sh h2{font-size:clamp(28px,6.2vw,46px)}.sh p{color:var(--mut);margin:14px 0 0}
+.sh .num{font-family:"Cinzel",serif;color:var(--gold);font-size:15px;display:block;margin-bottom:10px;letter-spacing:.08em}
+/* packages */
+.pk{display:grid;gap:18px}
+.p{background:var(--velvet);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid}
+.p img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.p .b{padding:24px;display:flex;flex-direction:column;gap:10px}
+.p .r{font-family:"Cinzel",serif;color:var(--gold);font-size:22px}
+.p h3{font-size:22px;color:#fff}.p p{margin:0;color:var(--mut)}
+.ask{margin-top:8px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;color:var(--gold-l);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(217,180,95,.5);padding-bottom:3px}
+.ask:hover{color:#fff;border-color:#fff}.ask svg{width:17px;height:17px}
+/* convocatoria band */
+.band{background:linear-gradient(90deg,var(--velvet2),var(--velvet));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bandg{display:grid;gap:28px;align-items:center}
+.band img{border-radius:4px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.band h2{font-size:clamp(28px,6vw,42px)}.band h2 span{color:var(--rose)}
+.band p{color:#DCD2E4}
+/* process */
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:1px solid var(--gold);margin-left:10px}
+.tl li{position:relative;padding:0 0 30px 30px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--night);border:2px solid var(--gold)}
+.tl b{display:block;font-family:"Cinzel",serif;font-size:19px;color:#fff;margin-bottom:4px}.tl span{color:var(--mut)}
+.procg{display:grid;gap:36px;align-items:center}
+.proc-img{position:relative}
+.proc-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.proc-img::after{content:"";position:absolute;inset:12px;border:1px solid rgba(217,180,95,.5);pointer-events:none}
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal img{width:100%;height:100%!important;object-fit:cover;border-radius:3px;aspect-ratio:3/4}
+.gal .w{grid-column:span 2}.gal .w img{aspect-ratio:16/9}
+/* visit */
+.vg{display:grid;gap:22px}
+.card{background:var(--velvet);border:1px solid var(--line);border-radius:4px;padding:26px}
+.card h3{font-size:20px;margin:0 0 12px;color:var(--gold-l)}
+.card p{margin:0 0 14px;color:#E3DAEA}
+.row{display:flex;gap:10px;align-items:flex-start}.row svg{width:20px;height:20px;color:var(--gold);flex:none;margin-top:3px}
+.map{border:1px solid var(--line);border-radius:4px;overflow:hidden;min-height:320px;background:var(--velvet)}
+.map iframe{display:block;width:100%;height:100%;min-height:320px;border:0;filter:grayscale(.3) contrast(1.05)}
+.close{text-align:center;position:relative;overflow:hidden}
+.close h2{font-size:clamp(30px,7vw,54px);max-width:15em;margin:0 auto}.close h2 span{color:var(--gold)}
+.close p{color:var(--mut);margin:16px auto 28px;max-width:32em}
+.crown{width:56px;height:56px;color:var(--gold);margin:0 auto 18px}
+footer{border-top:1px solid var(--line);padding:36px 0 112px;font-size:14px;color:var(--mut)}
+.fg{display:grid;gap:18px}footer a{color:var(--gold-l)}
+.credits{font-size:12.5px}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(15,11,23,.95);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mbar .btn{min-height:50px;font-size:15.5px;padding:0 10px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (min-width:760px){
+ .pk{grid-template-columns:repeat(3,1fr)}
+ .bandg{grid-template-columns:1fr 1.1fr;gap:48px}
+ .gal{grid-template-columns:repeat(4,1fr)}.gal .w{grid-column:span 2}.gal img{aspect-ratio:auto;height:360px!important}.gal .w img{aspect-ratio:auto}
+ .vg{grid-template-columns:1fr 1.3fr}
+ .fg{grid-template-columns:1fr 2fr}
+}
+@media (min-width:1000px){
+ .nav nav{display:flex}.nav .btn{display:inline-flex;min-height:46px;font-size:15px}
+ .hero .in{padding-bottom:80px}
+ .procg{grid-template-columns:.9fr 1.1fr;gap:64px}
+ .mbar{display:none}footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<main id="inicio">
+ <section class="hero" style="padding:0">
+  <img src="https://images.unsplash.com/photo-1731470943056-5f4e39cf8ab4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=1100&amp;crop=entropy" width="1600" height="1100" alt="Quinceañera bailando el vals con su chambelán bajo luces de fiesta" fetchpriority="high">
+  <div class="frame" aria-hidden="true"></div>
+  <header>
+   <div class="wrap nav">
+    <a class="id" href="#inicio" aria-label="La Monarquía Dance Studio, inicio"><span class="logo-slot">Tu<br>logo</span><span class="brand">La Monarquía<small>Dance Studio · Ecatepec</small></span></a>
+    <nav aria-label="Secciones"><a href="#paquetes">XV años</a><a href="#proceso">Cómo trabajamos</a><a href="#visitanos">Ubicación</a></nav>
+    <a class="btn btn-g" href="https://wa.me/525611961259?text=Hola%20La%20Monarqu%C3%ADa%2C%20quiero%20informes%20de%20sus%20paquetes%20de%20XV%20a%C3%B1os." target="_blank" rel="noopener">Pedir informes</a>
+   </div>
+  </header>
+  <div class="wrap in rv">
+   <div class="kicker">Valle de Aragón 3a Sección, Ecatepec</div>
+   <h1>Su vals de XV, bailado como <span>reina</span>.</h1>
+   <p class="lead">Coreografías para XV años con ensayos en nuestro estudio: vals, baile sorpresa y entrada con chambelanes, preparados para que el gran día todo salga perfecto.</p>
+   <div class="cta">
+    <a class="btn btn-g" href="https://wa.me/525611961259?text=Hola%20La%20Monarqu%C3%ADa%2C%20quiero%20informes%20de%20sus%20paquetes%20de%20XV%20a%C3%B1os." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg>Cotizar mis XV por WhatsApp</a>
+    <a class="btn btn-l" href="#paquetes">Ver coreografías</a>
+   </div>
+  </div>
+ </section>
+
+ <section id="paquetes">
+  <div class="wrap">
+   <div class="sh rv"><span class="num">I · Coreografías</span><h2>Todo lo que se baila en sus XV</h2><p>Arme su paquete con lo que necesite. Pregunte por las promociones vigentes en paquetes de XV años.</p></div>
+   <div class="pk">
+    <article class="p rv"><img src="https://images.unsplash.com/photo-1764269716793-a45c26247b90?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560&amp;crop=entropy" width="900" height="560" loading="lazy" alt="Quinceañera con vestido blanco bailando en una pista al aire libre de noche"><div class="b"><span class="r">I</span><h3>Vals</h3><p>Coreografía del vals con su chambelán de honor y la familia, a su ritmo y con la canción que usted elija.</p><a class="ask" href="https://wa.me/525611961259?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20la%20coreograf%C3%ADa%20de%20vals%20para%20XV%20a%C3%B1os." target="_blank" rel="noopener">Preguntar precio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="p rv"><img src="https://images.unsplash.com/photo-1778875416954-8fca401c55d4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560&amp;crop=entropy" width="900" height="560" loading="lazy" alt="Grupo de chambelanes y damas bailando una coreografía en un salón de fiestas"><div class="b"><span class="r">II</span><h3>Baile sorpresa</h3><p>Un número con energía y vestuario para cambiar el ritmo de la fiesta: mezcla, reguetón o el género que le guste.</p><a class="ask" href="https://wa.me/525611961259?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20baile%20sorpresa%20para%20XV%20a%C3%B1os." target="_blank" rel="noopener">Preguntar precio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="p rv"><img src="https://images.unsplash.com/photo-1558411358-3b80314466db?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTF8fHF1aW5jZWFuZXJhJTIwZGFuY2V8ZW58MXwwfHx8MTc5NjE5ODM5OXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560&amp;crop=entropy" width="900" height="560" loading="lazy" alt="Siluetas de una quinceañera y chambelanes en escenario con humo y luces"><div class="b"><span class="r">III</span><h3>Entrada y chambelanes</h3><p>Ensayos con el grupo de chambelanes para la entrada y los cambios de la noche, sin nervios el día del evento.</p><a class="ask" href="https://wa.me/525611961259?text=Hola%2C%20quisiera%20informes%20de%20los%20ensayos%20con%20chambelanes%20para%20XV%20a%C3%B1os." target="_blank" rel="noopener">Cotizar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+   </div>
+  </div>
+ </section>
+
+ <section class="band">
+  <div class="wrap bandg">
+   <img class="rv" src="https://images.unsplash.com/photo-1787724691088-76ed8e29dbc8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8ZGFuY2UlMjBzdHVkaW8lMjByZWhlYXJzYWwlMjBtaXJyb3J8ZW58MXwwfHx8MTc5NjE5ODQxMHww&amp;ixlib=rb-4.1.0&amp;w=1000&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=750&amp;crop=entropy" width="1000" height="750" loading="lazy" alt="Bailarines ensayando una coreografía en un estudio de danza">
+   <div class="rv">
+    <span class="sh"><span class="num">II · Convocatoria</span></span>
+    <h2>¿Le gusta bailar? <span>Únase al estudio</span></h2>
+    <p>Estamos reclutando personas de todas las edades para nuestros próximos proyectos y competencias. Escríbanos y le contamos horarios y cómo integrarse.</p>
+    <a class="btn btn-l" href="https://wa.me/525611961259?text=Hola%2C%20vi%20la%20convocatoria%20y%20quiero%20informes%20para%20unirme%20al%20estudio." target="_blank" rel="noopener">Quiero informes</a>
+   </div>
+  </div>
+ </section>
+
+ <section id="proceso">
+  <div class="wrap procg">
+   <div class="proc-img rv"><img src="https://images.unsplash.com/photo-1566699265033-ad62ebca60ee?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125&amp;crop=entropy" width="900" height="1125" loading="lazy" alt="Quinceañera con vestido rosa girando en un pasillo"></div>
+   <div class="rv">
+    <div class="sh" style="margin-bottom:28px"><span class="num">III · Cómo trabajamos</span><h2>De la primera cita al gran día</h2></div>
+    <ol class="tl">
+     <li><b>Platicamos su idea</b><span>Nos cuenta la fecha, las canciones y cuántos chambelanes participan.</span></li>
+     <li><b>Armamos la coreografía</b><span>Diseñamos los pasos a la medida de la quinceañera y su grupo.</span></li>
+     <li><b>Ensayos en el estudio</b><span>Practicamos en Valle de Aragón hasta que todo fluya con naturalidad.</span></li>
+     <li style="padding-bottom:0"><b>¡A brillar!</b><span>El día de la fiesta, todos saben qué hacer y la quinceañera disfruta su noche.</span></li>
+    </ol>
+   </div>
+  </div>
+ </section>
+
+ <section style="padding-top:0">
+  <div class="wrap">
+   <div class="gal rv">
+    <figure class="w" style="margin:0"><img src="https://images.unsplash.com/photo-1787724691143-01c6442d5d42?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTZ8fGRhbmNlJTIwc3R1ZGlvJTIwcmVoZWFyc2FsJTIwbWlycm9yfGVufDF8MHx8fDE3OTYxOTg0MTB8MA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=675&amp;crop=entropy" width="1200" height="675" loading="lazy" alt="Grupo ensayando pasos de baile en un estudio luminoso"></figure>
+    <figure style="margin:0"><img src="https://images.unsplash.com/photo-1764269716793-a45c26247b90?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cXVpbmNlYW5lcmElMjBkYW5jZXxlbnwxfDB8fHwxNzk2MTk4Mzk5fDA&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Quinceañera bailando de noche en una pista exterior"></figure>
+    <figure style="margin:0"><img src="https://images.unsplash.com/photo-1558411358-3b80314466db?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTF8fHF1aW5jZWFuZXJhJTIwZGFuY2V8ZW58MXwwfHx8MTc5NjE5ODM5OXww&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Siluetas en escenario con humo de colores"></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="visitanos" style="padding-top:20px">
+  <div class="wrap">
+   <div class="sh rv"><span class="num">IV · Visítenos</span><h2>En Valle de Aragón 3a Sección</h2></div>
+   <div class="vg">
+    <div class="card rv">
+     <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p>Av. Valle del Júcar 127, Valle de Aragón 3a Sección, C.P. 55280, Ecatepec de Morelos, Méx.</p></div>
+     <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p>Lunes a sábado de 9:00 a 21:00 h</p></div>
+     <div class="cta" style="margin-top:8px">
+      <a class="btn btn-g" href="https://wa.me/525611961259?text=Hola%20La%20Monarqu%C3%ADa%2C%20quiero%20informes." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="btn btn-l" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Monarqu%C3%ADa%20Dance%20Studio%20Valle%20del%20J%C3%BAcar%20127%20Ecatepec" target="_blank" rel="noopener">Ver opiniones en Google</a>
+     </div>
+    </div>
+    <div class="map rv"><iframe title="Mapa de La Monarquía Dance Studio" loading="lazy" src="https://www.google.com/maps?q=Av.%20Valle%20del%20J%C3%BAcar%20127%2C%20Valle%20de%20Arag%C3%B3n%203ra%20Secc%2C%2055280%20Ecatepec%20de%20Morelos%2C%20M%C3%A9x.&amp;z=16&amp;output=embed"></iframe></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="close">
+  <div class="wrap rv">
+   <svg class="crown" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 36h32M9 32 6 14l10 8 8-12 8 12 10-8-3 18H9Z"/></svg>
+   <h2>Aparte la fecha de sus <span>XV años</span></h2>
+   <p>Escríbanos con la fecha de la fiesta y le compartimos paquetes y horarios de ensayo.</p>
+   <a class="btn btn-g" href="https://wa.me/525611961259?text=Hola%20La%20Monarqu%C3%ADa%2C%20quiero%20apartar%20fecha%20para%20mis%20XV%20a%C3%B1os." target="_blank" rel="noopener">Apartar por WhatsApp</a>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap fg">
+  <div><a class="id" href="#inicio"><span class="logo-slot">Tu<br>logo</span><span class="brand">La Monarquía<small>Dance Studio</small></span></a></div>
+  <div>
+   <p style="margin:0 0 10px">WhatsApp 56 1196 1259 · Av. Valle del Júcar 127, Valle de Aragón 3a Sección, Ecatepec.</p>
+   <p style="margin:0 0 10px">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+   <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@lolindo?utm_source=fixa_demos&amp;utm_medium=referral">lo lindo</a>, <a href="https://unsplash.com/@fernandooonz?utm_source=fixa_demos&amp;utm_medium=referral">Fernando José</a>, <a href="https://unsplash.com/@fotografosamuelcruz?utm_source=fixa_demos&amp;utm_medium=referral">Fotógrafo Samuel Cruz</a>, <a href="https://unsplash.com/@holawalterlee?utm_source=fixa_demos&amp;utm_medium=referral">Walter O</a>, <a href="https://unsplash.com/@itsmeoswaldo?utm_source=fixa_demos&amp;utm_medium=referral">Oswaldo Ibáñez</a>, <a href="https://unsplash.com/@silverkblack?utm_source=fixa_demos&amp;utm_medium=referral">Vitaly Gariev</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+ </div>
+</footer>
+<div class="mbar">
+ <a class="btn btn-l" href="tel:+525611961259">Llamar</a>
+ <a class="btn btn-g" href="https://wa.me/525611961259?text=Hola%20La%20Monarqu%C3%ADa%2C%20quiero%20informes." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

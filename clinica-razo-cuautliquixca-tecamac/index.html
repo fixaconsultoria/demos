@@ -1,0 +1,256 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Clínica Razo Tecámac (San Francisco Cuautliquixca, Tecámac)
+  Concepto: "Bienestar con criterio médico": estética y podología con la serenidad de una sala de valoración, nunca de salón.
+  Paleta: Lavanda gris #F5F4FA (fondo) · Medianoche #1B1A2E (texto) · Índigo #3C3B8E (primario, AA con blanco) · Lila #CDBDE6 (acento, fondos y detalles) · Blanco #FFFFFF (superficies).
+  Tipografía: Bellefair 400 (marca y titulares, serif fina y elegante) + Gantari 400/500/600 (texto).
+  Logo: hueco ovalado vertical, línea punteada índigo, "Tu logo". Favicon: inicial "R" en #3C3B8E.
+  Íconos: SVG de línea, trazo 1.5, puntas redondeadas.
+  Recurso gráfico: fotos en óvalo y filetes finos; bloques alternados por área de servicio.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Razo · Medicina estética y podología en Tecámac</title>
+<meta name="description" content="Medicina estética con valoración médica, faciales, masaje relajante y podología (valoración podológica sin costo) en San Francisco Cuautliquixca, Tecámac. Abierto todos los días.">
+<meta property="og:title" content="Clínica Razo · Estética y podología en Tecámac">
+<meta property="og:description" content="Medicina estética, faciales, masaje y podología. Abierto todos los días. Agende por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1761819922656-d1b77eef49c0?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8YWVzdGhldGljJTIwbWVkaWNpbmUlMjBjbGluaWMlMjBmYWNpYWx8ZW58MXwwfHx8MTc5NjE5ODQ1OHww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=630&amp;crop=entropy">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='32' rx='26' ry='32' fill='%233C3B8E'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23fff'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Gantari:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F4FA;--ink:#1B1A2E;--ind:#3C3B8E;--ind-d:#2C2B6E;--lil:#CDBDE6;--lil-l:#E9E1F4;--white:#fff;--mut:#55546B;--line:#DDD9EA}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Gantari",system-ui,sans-serif;font-size:17.5px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:"Bellefair",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.notice{background:var(--ink);color:#D3D0E6;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}.notice a{color:#fff}
+header{position:sticky;top:0;z-index:30;background:rgba(245,244,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.id{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:44px;height:56px;border-radius:50%;border:1.5px dashed #8C89C4;display:grid;place-items:center;font-size:10px;font-weight:600;color:var(--ind);background:#fff;text-align:center;line-height:1.1;flex:none}
+.brand{font-size:30px;color:var(--ind)}.brand small{display:block;font-family:"Gantari",sans-serif;font-size:12.5px;font-weight:500;color:var(--mut)}
+.nav nav{display:none;gap:26px;font-size:15.5px;font-weight:500}.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--ind)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:background .2s,transform .2s}
+.btn svg{width:20px;height:20px}
+.btn-p{background:var(--ind);color:#fff}.btn-p:hover{background:var(--ind-d);transform:translateY(-1px)}
+.btn-o{border-color:var(--ind);color:var(--ind)}.btn-o:hover{background:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--lil);outline-offset:3px}
+.nav .btn{display:none}
+.hero{padding:34px 0 70px}
+.hg{display:grid;gap:34px;align-items:center}
+.ovals{position:relative;height:440px;max-width:460px;width:100%;margin:0 auto}
+.ovals img{position:absolute;object-fit:cover;border-radius:50%}
+.ovals .a{width:66%;height:92%!important;left:0;top:0;box-shadow:0 30px 60px -34px rgba(27,26,46,.6)}
+.ovals .b{width:48%;height:62%!important;right:0;bottom:0;border:6px solid var(--bg)}
+.ovals .ring{position:absolute;right:6%;top:4%;width:30%;aspect-ratio:1;border:1px solid var(--ind);border-radius:50%;opacity:.35}
+.over{display:inline-block;font-size:14.5px;font-weight:600;color:var(--ind);background:var(--lil-l);border-radius:999px;padding:5px 14px;margin-bottom:16px}
+h1{font-size:clamp(46px,11vw,82px);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--ind)}
+.lead{font-size:18.5px;color:var(--mut);margin:16px 0 26px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:24px;font-size:15px;color:var(--mut)}
+.facts span{display:flex;gap:8px;align-items:center}.facts svg{width:18px;height:18px;color:var(--ind)}
+section{padding:76px 0}
+.sh{max-width:640px;margin-bottom:40px}.sh h2{font-size:clamp(36px,8vw,58px)}.sh p{color:var(--mut);margin:12px 0 0}
+.areas{display:grid;gap:56px}
+.ar{display:grid;gap:24px;align-items:center}
+.ar .pic{position:relative}
+.ar .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:200px 200px 24px 24px}
+.ar .n{font-family:"Bellefair",serif;font-size:20px;color:var(--ind);border-bottom:1px solid var(--lil);padding-bottom:8px;margin-bottom:14px;display:block}
+.ar h3{font-size:clamp(34px,7vw,48px);margin-bottom:10px}
+.ar p{color:var(--mut);margin:0 0 16px}
+.ar ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.ar li{display:flex;justify-content:space-between;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:500}
+.ar li a{flex:none;font-size:14px;font-weight:600;color:var(--ind);text-decoration:none;background:var(--lil-l);padding:7px 12px;border-radius:999px;transition:background .2s}
+.ar li a:hover{background:var(--lil)}
+.trust{background:var(--ind);color:#fff}
+.tg{display:grid;gap:18px}
+.tc{border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:24px}
+.tc svg{width:34px;height:34px;color:var(--lil);margin-bottom:10px}
+.tc h3{font-size:28px;margin-bottom:6px}.tc p{margin:0;color:#DCD8F2}
+.trust .sh p{color:#DCD8F2}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 20px 20px}
+.vg{display:grid;gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.card h3{font-size:30px;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--mut)}
+.map{border-radius:24px;overflow:hidden;min-height:320px;background:var(--lil-l)}
+.map iframe{display:block;width:100%;height:100%;min-height:320px;border:0}
+.close{text-align:center}
+.close h2{font-size:clamp(38px,8vw,64px);max-width:13em;margin:0 auto}
+.close p{color:var(--mut);margin:14px auto 26px;max-width:30em}
+footer{border-top:1px solid var(--line);padding:36px 0 112px;font-size:14px;color:var(--mut)}
+footer a{color:var(--ind)}
+.fg{display:grid;gap:18px}.credits{font-size:12.5px}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mbar .btn{min-height:50px;font-size:15.5px;padding:0 10px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (min-width:760px){
+ .ar{grid-template-columns:1fr 1fr;gap:56px}
+ .ar.rev .pic{order:2}
+ .tg{grid-template-columns:repeat(3,1fr)}
+ .gal{grid-template-columns:1fr 1fr;max-width:820px}
+ .vg{grid-template-columns:1fr 1.3fr}
+ .fg{grid-template-columns:1fr 2fr}
+}
+@media (min-width:1000px){
+ .nav nav{display:flex}.nav .btn{display:inline-flex;min-height:46px;font-size:15px}
+ .hero{padding:56px 0 90px}
+ .hg{grid-template-columns:1fr 1fr;gap:56px}
+ .ovals{height:560px;max-width:520px}
+ .mbar{display:none}footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header>
+ <div class="wrap nav">
+  <a class="id" href="#inicio" aria-label="Clínica Razo Tecámac, inicio"><span class="logo-slot">Tu<br>logo</span><span class="brand">Clínica Razo<small>Estética y podología · Tecámac</small></span></a>
+  <nav aria-label="Secciones"><a href="#estetica">Medicina estética</a><a href="#faciales">Faciales y masaje</a><a href="#podologia">Podología</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn btn-p" href="https://wa.me/525539242536?text=Hola%20Cl%C3%ADnica%20Razo%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">Agendar cita</a>
+ </div>
+</header>
+<main id="inicio">
+ <section class="hero">
+  <div class="wrap hg">
+   <div class="rv">
+    <span class="over">San Francisco Cuautliquixca · Tecámac</span>
+    <h1>Verse bien, <em>con valoración médica</em>.</h1>
+    <p class="lead">Medicina estética, faciales, masaje relajante y podología en un mismo lugar, sobre la carretera México–Pachuca. Abrimos todos los días.</p>
+    <div class="cta">
+     <a class="btn btn-p" href="https://wa.me/525539242536?text=Hola%20Cl%C3%ADnica%20Razo%2C%20quiero%20agendar%20una%20valoraci%C3%B3n." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg>Agendar valoración</a>
+     <a class="btn btn-o" href="#estetica">Ver servicios</a>
+    </div>
+    <div class="facts">
+     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lunes a domingo, 9:00 a 18:00 h</span>
+     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Km 35, local B16</span>
+    </div>
+   </div>
+   <div class="ovals rv">
+    <span class="ring" aria-hidden="true"></span>
+    <img class="a" src="https://images.unsplash.com/photo-1761819922656-d1b77eef49c0?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8YWVzdGhldGljJTIwbWVkaWNpbmUlMjBjbGluaWMlMjBmYWNpYWx8ZW58MXwwfHx8MTc5NjE5ODQ1OHww&amp;ixlib=rb-4.1.0&amp;w=1100&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1400&amp;crop=entropy" width="1100" height="1400" alt="Médica aplicando un tratamiento estético en la frente de una paciente" fetchpriority="high">
+    <img class="b" src="https://images.unsplash.com/photo-1741934023052-26baf5535088?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8YWVzdGhldGljJTIwbWVkaWNpbmUlMjBjbGluaWMlMjBmYWNpYWx8ZW58MXwwfHx8MTc5NjE5ODQ1OHww&amp;ixlib=rb-4.1.0&amp;w=800&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1000&amp;crop=entropy" width="800" height="1000" alt="Masaje facial relajante con las manos" loading="lazy">
+   </div>
+  </div>
+ </section>
+
+ <section style="padding-top:20px">
+  <div class="wrap">
+   <div class="sh rv"><h2>Tres áreas, un mismo cuidado</h2><p>Pregunte por cualquier servicio: le respondemos por WhatsApp con precio y horario.</p></div>
+   <div class="areas">
+    <div class="ar rv" id="estetica">
+     <div class="pic"><img src="https://images.unsplash.com/photo-1725000421356-d69d04370385?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8Ym90b3glMjBhZXN0aGV0aWMlMjBkb2N0b3IlMjB3b21hbnxlbnwxfDB8fHwxNzk2MTk4NTQzfDA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=750&amp;crop=entropy" width="1000" height="750" loading="lazy" alt="Aplicación de un tratamiento inyectable en la frente"></div>
+     <div>
+      <span class="n">01 · Medicina estética</span>
+      <h3>Rejuvenecer, con evaluación previa</h3>
+      <p>Cada tratamiento inicia con una valoración personalizada para indicar lo que de verdad le conviene.</p>
+      <ul>
+       <li>Toxina botulínica para líneas de expresión<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20la%20toxina%20botul%C3%ADnica." target="_blank" rel="noopener">Preguntar precio</a></li>
+       <li>Bioestimulador Sculptra<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20Sculptra." target="_blank" rel="noopener">Preguntar precio</a></li>
+      </ul>
+     </div>
+    </div>
+    <div class="ar rev rv" id="faciales">
+     <div class="pic"><img src="https://images.unsplash.com/photo-1552511556-9f16dcb6561f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTF8fGJvdG94JTIwYWVzdGhldGljJTIwZG9jdG9yJTIwd29tYW58ZW58MXwwfHx8MTc5NjE5ODU0M3ww&amp;ixlib=rb-4.1.0&amp;w=1000&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=750&amp;crop=entropy" width="1000" height="750" loading="lazy" alt="Paciente relajada con gorro durante un tratamiento facial"></div>
+     <div>
+      <span class="n">02 · Faciales y masaje</span>
+      <h3>Una pausa para su piel</h3>
+      <p>Limpieza profunda para puntos negros y congestión, mascarillas y masaje para soltar la tensión.</p>
+      <ul>
+       <li>Facial de limpieza profunda<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20facial%20de%20limpieza%20profunda." target="_blank" rel="noopener">Preguntar precio</a></li>
+       <li>Facial Jelly Mask<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20Facial%20Jelly%20Mask." target="_blank" rel="noopener">Preguntar precio</a></li>
+       <li>Masaje relajante de 50 minutos<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20masaje%20relajante." target="_blank" rel="noopener">Preguntar precio</a></li>
+      </ul>
+     </div>
+    </div>
+    <div class="ar rv" id="podologia">
+     <div class="pic"><img src="https://images.unsplash.com/photo-1646838633227-cb5576236d32?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTF8fHBvZGlhdHJpc3QlMjBmb290JTIwdHJlYXRtZW50fGVufDF8MHx8fDE3OTYxOTg1NDB8MA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=750&amp;crop=entropy" width="1000" height="750" loading="lazy" alt="Paciente recostada con los pies descalzos mientras el especialista registra su valoración"></div>
+     <div>
+      <span class="n">03 · Podología</span>
+      <h3>Pies sanos, paso firme</h3>
+      <p>Cuidado de pies y uñas, incluido el tratamiento de hongos en uñas con láser. La valoración podológica es sin costo.</p>
+      <ul>
+       <li>Valoración podológica sin costo<a href="https://wa.me/525539242536?text=Hola%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20podol%C3%B3gica." target="_blank" rel="noopener">Agendar</a></li>
+       <li>Tratamiento de hongos en uñas con láser<a href="https://wa.me/525539242536?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20tratamiento%20de%20hongos%20en%20u%C3%B1as%20con%20l%C3%A1ser." target="_blank" rel="noopener">Preguntar precio</a></li>
+      </ul>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="trust">
+  <div class="wrap">
+   <div class="sh rv"><h2>Cómo le atendemos</h2><p>Sin presión y con información clara desde el primer mensaje.</p></div>
+   <div class="tg">
+    <div class="tc rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6M10 4v3M14 4v3"/><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M9 13.5h6M12 10.5v6"/></svg><h3>Primero, valoración</h3><p>Revisamos su caso antes de cualquier tratamiento.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><h3>Todos los días</h3><p>De lunes a domingo, de 9:00 a 18:00 horas.</p></div>
+    <div class="tc rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12Z"/></svg><h3>Cita por WhatsApp</h3><p>Escríbanos o mande mensaje directo y agendamos.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap gal rv">
+   <img src="https://images.unsplash.com/photo-1785861001619-b263ebd4e615?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTN8fGFlc3RoZXRpYyUyMG1lZGljaW5lJTIwY2xpbmljJTIwZmFjaWFsfGVufDF8MHx8fDE3OTYxOTg0NTh8MA&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Especialista conversando con una paciente en consulta">
+   <img src="https://images.unsplash.com/photo-1517040272474-796ebf892924?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTZ8fHBvZGlhdHJpc3QlMjBmb290JTIwdHJlYXRtZW50fGVufDF8MHx8fDE3OTYxOTg1NDB8MA&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Masaje de pies sobre una tela estampada">
+  </div>
+ </section>
+
+ <section id="ubicacion" style="padding-top:0">
+  <div class="wrap">
+   <div class="sh rv"><h2>Visítenos en Tecámac</h2></div>
+   <div class="vg">
+    <div class="card rv">
+     <h3>Dirección</h3>
+     <p>Km 35 Carretera Libre México–Pachuca No. 351, Local B16, San Francisco Cuautliquixca, C.P. 55760, Tecámac, Méx.</p>
+     <h3>Horario</h3>
+     <p>Lunes a domingo, de 9:00 a 18:00 h.</p>
+     <div class="cta">
+      <a class="btn btn-p" href="https://wa.me/525539242536?text=Hola%20Cl%C3%ADnica%20Razo%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Razo%20Tec%C3%A1mac%20Carretera%20M%C3%A9xico%20Pachuca%20351" target="_blank" rel="noopener">Ver opiniones en Google</a>
+     </div>
+    </div>
+    <div class="map rv"><iframe title="Mapa de Clínica Razo Tecámac" loading="lazy" src="https://www.google.com/maps?q=Carretera%20Libre%20M%C3%A9xico-Pachuca%20351%2C%20San%20Francisco%20Cuautliquixca%2C%2055760%20Tec%C3%A1mac%2C%20M%C3%A9x.&amp;z=16&amp;output=embed"></iframe></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="close" style="padding-top:0">
+  <div class="wrap rv">
+   <h2>Su valoración empieza con un mensaje.</h2>
+   <p>Cuéntenos qué le gustaría tratar y le damos horario hoy mismo.</p>
+   <a class="btn btn-p" href="https://wa.me/525539242536?text=Hola%20Cl%C3%ADnica%20Razo%2C%20quiero%20agendar%20una%20valoraci%C3%B3n." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap fg">
+  <div><a class="id" href="#inicio"><span class="logo-slot">Tu<br>logo</span><span class="brand">Clínica Razo<small>Tecámac</small></span></a></div>
+  <div>
+   <p style="margin:0 0 10px">Tel. 55 7510 8669 · WhatsApp 55 3924 2536 · Km 35 Carr. México–Pachuca 351, Local B16, Tecámac.</p>
+   <p style="margin:0 0 10px">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+   <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@patientperfect?utm_source=fixa_demos&amp;utm_medium=referral">Patient Perfect</a>, <a href="https://unsplash.com/@surprisechef?utm_source=fixa_demos&amp;utm_medium=referral">Sum Sum</a>, <a href="https://unsplash.com/@ionelaaaaa?utm_source=fixa_demos&amp;utm_medium=referral">Ionela Mat</a>, <a href="https://unsplash.com/@perfectpoint?utm_source=fixa_demos&amp;utm_medium=referral">perfect point</a>, <a href="https://unsplash.com/@karelysruiz?utm_source=fixa_demos&amp;utm_medium=referral">karelys Ruiz</a>, <a href="https://unsplash.com/@emmaou?utm_source=fixa_demos&amp;utm_medium=referral">Emma Ou</a>, <a href="https://unsplash.com/@kimdonkey?utm_source=fixa_demos&amp;utm_medium=referral">Manki Kim</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+ </div>
+</footer>
+<div class="mbar">
+ <a class="btn btn-o" href="tel:+525575108669">Llamar</a>
+ <a class="btn btn-p" href="https://wa.me/525539242536?text=Hola%20Cl%C3%ADnica%20Razo%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

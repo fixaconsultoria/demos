@@ -1,0 +1,244 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Elite Dental (Ecatepec)
+  Concepto: "Sonrisa de primera, precio de barrio": odontología limpia y moderna con promociones claras cada mes.
+  Paleta: Blanco #FFFFFF (fondo) · Grafito #10151C (texto) · Azul profundo #123E6B (primario, AA con blanco) · Hielo #EAF2F6 (superficies) · Aqua #5ED3C3 (acento, solo decorativo y con texto oscuro).
+  Tipografía: Funnel Display 600/700 (marca y titulares, geométrica y amable) + Host Grotesk 400/500/600 (texto).
+  Logo: hueco rectangular redondeado, línea punteada azul, "Tu logo". Favicon: inicial "E" en #123E6B.
+  Íconos: SVG de línea, trazo 1.7, puntas redondeadas, esquinas suaves.
+  Recurso gráfico: "cupón" con borde troquelado para las promociones y destellos sutiles (brillo de esmalte).
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Elite Dental · Dentista en Ecatepec</title>
+<meta name="description" content="Limpieza dental, valoración, resinas estéticas, blanqueamiento y atención de muelas del juicio en Ecatepec. Promociones cada mes. Agende por WhatsApp.">
+<meta property="og:title" content="Elite Dental · Dentista en Ecatepec">
+<meta property="og:description" content="Limpieza, resinas y blanqueamiento con promociones cada mes. Agende por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1606811842243-af7e16970c1f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZGVudGlzdCUyMHBhdGllbnQlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjE5ODQxN3ww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=630&amp;crop=entropy">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23123E6B'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23fff'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#10151C;--blue:#123E6B;--blue-d:#0B2C4F;--ice:#EAF2F6;--aqua:#5ED3C3;--mut:#4A5563;--line:#DCE5EB}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Host Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.6}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:"Funnel Display",system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.notice{background:var(--blue-d);color:#CFE0EE;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}.notice a{color:#fff}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.id{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:58px;height:44px;border-radius:12px;border:1.5px dashed #7F9BB6;display:grid;place-items:center;font-size:10.5px;font-weight:600;color:var(--blue);background:var(--ice);text-align:center;line-height:1.1;flex:none}
+.brand{font-size:25px;color:var(--blue)}.brand small{display:block;font-family:"Host Grotesk",sans-serif;font-size:12.5px;font-weight:500;color:var(--mut);letter-spacing:0}
+.nav nav{display:none;gap:26px;font-size:15px;font-weight:500}.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:background .2s,transform .2s,box-shadow .2s}
+.btn svg{width:20px;height:20px}
+.btn-p{background:var(--blue);color:#fff}.btn-p:hover{background:var(--blue-d);transform:translateY(-1px);box-shadow:0 12px 26px -14px rgba(18,62,107,.7)}
+.btn-s{background:var(--ice);color:var(--blue)}.btn-s:hover{background:#DCE9F0}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.nav .btn{display:none}
+.hero{padding:34px 0 60px;background:linear-gradient(180deg,var(--ice) 0%,#fff 78%)}
+.hg{display:grid;gap:30px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14.5px;font-weight:500;color:var(--blue);margin-bottom:18px}
+.pill b{background:var(--aqua);color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px}
+h1{font-size:clamp(40px,10vw,74px)}
+h1 .hl{position:relative;white-space:nowrap}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--aqua);opacity:.55;z-index:-1;border-radius:4px}
+.lead{font-size:18.5px;color:var(--mut);margin:18px 0 28px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ph{position:relative}
+.ph img.main{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:32px}
+.coupon{position:absolute;right:12px;bottom:-26px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -22px rgba(16,21,28,.5);max-width:260px;border:1.5px dashed var(--aqua)}
+.coupon small{display:block;font-size:12.5px;color:var(--mut);font-weight:600}
+.coupon b{font-family:"Funnel Display",sans-serif;font-size:20px;line-height:1.15;display:block;color:var(--blue);margin:2px 0 4px}
+.coupon span{font-size:13.5px;color:var(--mut)}
+.spark{position:absolute;left:-10px;top:-14px;width:54px;height:54px;color:var(--aqua)}
+section{padding:76px 0}
+.sh{max-width:660px;margin-bottom:38px}.sh h2{font-size:clamp(32px,7vw,50px)}.sh p{color:var(--mut);margin:12px 0 0}
+.tx{display:grid;gap:18px}
+.t{background:var(--ice);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr;transition:transform .25s}
+.t:hover{transform:translateY(-3px)}
+.t img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.t .b{padding:22px}
+.t .ic{width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--blue);margin-bottom:12px}.t .ic svg{width:24px;height:24px}
+.t h3{font-size:24px;margin-bottom:6px}.t p{margin:0 0 14px;color:var(--mut);font-size:16px}
+.ask{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--blue);text-decoration:none;background:#fff;border-radius:12px;padding:10px 16px;font-size:15px}
+.ask:hover{background:var(--blue);color:#fff}.ask svg{width:17px;height:17px}
+/* promo band */
+.promo{background:var(--blue);color:#fff;border-radius:32px;padding:34px 24px;display:grid;gap:24px;position:relative;overflow:hidden}
+.promo h2{font-size:clamp(30px,6.5vw,46px)}
+.promo p{color:#C9DAEA;margin:12px 0 0}
+.plist{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.plist li{background:rgba(255,255,255,.08);border:1.5px dashed rgba(94,211,195,.6);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;font-weight:500}
+.plist svg{width:22px;height:22px;color:var(--aqua);flex:none}
+.promo .btn-p{background:#fff;color:var(--blue)}.promo .btn-p:hover{background:var(--aqua);color:var(--ink)}
+/* first visit */
+.fv{display:grid;gap:28px;align-items:center}
+.fv .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fv .duo img{border-radius:22px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.fv .duo img:last-child{margin-top:40px}
+.steps{display:grid;gap:14px;margin-top:22px}
+.st{display:flex;gap:14px;align-items:flex-start}
+.st i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--aqua);display:grid;place-items:center;font-style:normal;font-weight:700;font-family:"Funnel Display",sans-serif}
+.st b{display:block}.st span{color:var(--mut);font-size:16px}
+/* gallery */
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;scroll-snap-align:start}
+/* visit */
+.vg{display:grid;gap:20px}
+.card{background:var(--ice);border-radius:24px;padding:26px}
+.card h3{font-size:24px;margin-bottom:12px}
+.hrs{list-style:none;margin:0 0 18px;padding:0}.hrs li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.map{border-radius:24px;overflow:hidden;min-height:320px;background:var(--ice)}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.close{text-align:center}
+.close h2{font-size:clamp(32px,7vw,56px);max-width:13em;margin:0 auto}
+.close p{color:var(--mut);margin:14px auto 26px;max-width:30em}
+footer{background:var(--ink);color:#A9B4C0;padding:36px 0 112px;font-size:14px}
+footer .brand{color:#fff}footer .brand small{color:#A9B4C0}footer .logo-slot{background:transparent;color:#CFE0EE;border-color:#5D7A96}
+footer a{color:#fff}
+.fg{display:grid;gap:18px}
+.credits{font-size:12.5px}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.mbar .btn{min-height:50px;font-size:15.5px;padding:0 10px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.t{transition:none}}
+@media (min-width:760px){
+ .tx{grid-template-columns:repeat(2,1fr)}
+ .t{grid-template-columns:1fr 1fr}.t img{aspect-ratio:auto;height:100%!important}
+ .promo{grid-template-columns:1fr 1fr;padding:48px;align-items:center}
+ .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible}
+ .vg{grid-template-columns:1fr 1.3fr}
+ .fg{grid-template-columns:1fr 2fr}
+}
+@media (min-width:1000px){
+ .nav nav{display:flex}.nav .btn{display:inline-flex;min-height:46px;font-size:15px}
+ .hero{padding:60px 0 90px}
+ .hg{grid-template-columns:1.05fr 1fr;gap:56px}
+ .fv{grid-template-columns:1fr 1fr;gap:64px}
+ .mbar{display:none}footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header>
+ <div class="wrap nav">
+  <a class="id" href="#inicio" aria-label="Elite Dental, inicio"><span class="logo-slot">Tu logo</span><span class="brand">Elite Dental<small>Consultorio dental · Ecatepec</small></span></a>
+  <nav aria-label="Secciones"><a href="#tratamientos">Tratamientos</a><a href="#promociones">Promociones</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">Agendar cita</a>
+ </div>
+</header>
+<main id="inicio">
+ <section class="hero">
+  <div class="wrap hg">
+   <div class="rv">
+    <span class="pill"><b>Promo</b>Promociones cada mes en Ecatepec</span>
+    <h1>Una sonrisa limpia, sana y <span class="hl">blanca</span>.</h1>
+    <p class="lead">Limpieza dental, resinas estéticas, blanqueamiento y valoración de muelas del juicio. Atención de lunes a sábado en Ecatepec, con cita por WhatsApp.</p>
+    <div class="cta">
+     <a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20agendar%20una%20valoraci%C3%B3n." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg>Agendar valoración</a>
+     <a class="btn btn-s" href="#promociones">Ver promociones</a>
+    </div>
+   </div>
+   <div class="ph rv">
+    <svg class="spark" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><path d="M24 4c1.5 9 5 12.5 14 14-9 1.5-12.5 5-14 14-1.5-9-5-12.5-14-14 9-1.5 12.5-5 14-14Z"/><path d="M38 30c.7 3.8 2.2 5.3 6 6-3.8.7-5.3 2.2-6 6-.7-3.8-2.2-5.3-6-6 3.8-.7 5.3-2.2 6-6Z" opacity=".6"/></svg>
+    <img class="main" src="https://images.unsplash.com/photo-1606811842243-af7e16970c1f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZGVudGlzdCUyMHBhdGllbnQlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjE5ODQxN3ww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=1280&amp;crop=entropy" width="1600" height="1280" alt="Dentista atendiendo a una paciente en un consultorio luminoso" fetchpriority="high">
+    <div class="coupon"><small>Promoción del mes</small><b>Limpieza + valoración</b><span>Pregunte por la promoción vigente por WhatsApp.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="tratamientos">
+  <div class="wrap">
+   <div class="sh rv"><h2>Tratamientos</h2><p>Lo esencial para cuidar su sonrisa y la de su familia. Pregunte el precio de cualquiera por WhatsApp.</p></div>
+   <div class="tx">
+    <article class="t rv"><img src="https://images.unsplash.com/photo-1684607632687-50fd26c8a186?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8ZGVudGlzdCUyMHBhdGllbnQlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjE5ODQxN3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=700&amp;crop=entropy" width="900" height="700" loading="lazy" alt="Dentista realizando una limpieza dental"><div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7.5.4 2.6 1 6 2.5 6s1.5-4 2.5-5.5h4c1 1.5 1 5.5 2.5 5.5s2.1-3.4 2.5-6c.5-3 2-4.5 2-7.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></span><h3>Limpieza dental</h3><p>Retiro de sarro y manchas superficiales, con revisión general de dientes y encías.</p><a class="ask" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20%C2%BFcu%C3%A1l%20es%20el%20precio%20de%20la%20limpieza%20dental%3F" target="_blank" rel="noopener">Preguntar precio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="t rv"><img src="https://images.unsplash.com/photo-1684607633080-df59e6874367?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8ZGVudGFsJTIwY2xpbmljJTIwc21pbGUlMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjE5ODQyNXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=700&amp;crop=entropy" width="900" height="700" loading="lazy" alt="Paciente con lentes protectores durante un blanqueamiento dental"><div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Blanqueamiento</h3><p>Aclara el tono de sus dientes de forma segura, después de una valoración.</p><a class="ask" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20%C2%BFcu%C3%A1l%20es%20el%20precio%20del%20blanqueamiento%3F" target="_blank" rel="noopener">Preguntar precio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="t rv"><img src="https://images.unsplash.com/photo-1663182245833-7dd667277043?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZGVudGFsJTIwY2xpbmljJTIwc21pbGUlMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjE5ODQyNXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=700&amp;crop=entropy" width="900" height="700" loading="lazy" alt="Primer plano de una sonrisa con dientes naturales"><div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="M9 12h6M12 9v6"/></svg></span><h3>Resinas estéticas</h3><p>Rellenos del color de su diente; también cambiamos amalgamas (empastes grises) por resina.</p><a class="ask" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20cotizar%20resinas%20o%20cambio%20de%20amalgamas." target="_blank" rel="noopener">Cotizar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    <article class="t rv"><img src="https://images.unsplash.com/photo-1684607633138-6cc13613369b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZGVudGlzdCUyMHBhdGllbnQlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjE5ODQxN3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=700&amp;crop=entropy" width="900" height="700" loading="lazy" alt="Dentista revisando la boca de una paciente recostada"><div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.5-4.5M11 8.5v5M8.5 11h5"/></svg></span><h3>Muelas del juicio</h3><p>¿Le duele o le molesta? Agende una valoración para saber qué opción le conviene.</p><a class="ask" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20una%20valoraci%C3%B3n%20de%20muelas%20del%20juicio." target="_blank" rel="noopener">Preguntar precio<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+   </div>
+  </div>
+ </section>
+
+ <section id="promociones" style="padding-top:0">
+  <div class="wrap">
+   <div class="promo rv">
+    <div><h2>Promociones que se renuevan cada mes</h2><p>Publicamos paquetes en nuestras redes: limpieza, valoración, resinas y blanqueamiento. Escríbanos para conocer la promoción vigente.</p><div class="cta" style="margin-top:22px"><a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20%C2%BFqu%C3%A9%20promoci%C3%B3n%20tienen%20este%20mes%3F" target="_blank" rel="noopener">¿Qué promoción hay este mes?</a></div></div>
+    <ul class="plist">
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20 4 12V4h8l8 8Z"/><circle cx="8.5" cy="8.5" r="1.5"/></svg>Paquete de limpieza con valoración</li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20 4 12V4h8l8 8Z"/><circle cx="8.5" cy="8.5" r="1.5"/></svg>Regreso a clases: limpieza, valoración y resinas</li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20 4 12V4h8l8 8Z"/><circle cx="8.5" cy="8.5" r="1.5"/></svg>Blanqueamiento con descuento de temporada</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section style="padding-top:0">
+  <div class="wrap fv">
+   <div class="duo rv"><img src="https://images.unsplash.com/photo-1642844771937-23accb161a3d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8ZGVudGlzdCUyMHBhdGllbnQlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjE5ODQxN3ww&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Sillón dental en un consultorio blanco"><img src="https://images.unsplash.com/photo-1643660527090-bea721ad71f8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTN8fGRlbnRpc3QlMjBwYXRpZW50JTIwY2xpbmljfGVufDF8MHx8fDE3OTYxOTg0MTd8MA&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=930&amp;crop=entropy" width="700" height="930" loading="lazy" alt="Espejo y exploradores dentales sobre una superficie clara"></div>
+   <div class="rv">
+    <div class="sh" style="margin-bottom:0"><h2>Su primera visita</h2></div>
+    <div class="steps">
+     <div class="st"><i>1</i><div><b>Agende por mensaje o WhatsApp</b><span>Le damos día y hora de lunes a sábado.</span></div></div>
+     <div class="st"><i>2</i><div><b>Valoración</b><span>Revisamos su boca y le explicamos lo que encontramos, sin prisas.</span></div></div>
+     <div class="st"><i>3</i><div><b>Plan y presupuesto</b><span>Sabe qué tratamiento necesita y cuánto cuesta antes de empezar.</span></div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+
+ <section id="ubicacion" style="padding-top:20px">
+  <div class="wrap">
+   <div class="sh rv"><h2>Horario y ubicación</h2></div>
+   <div class="vg">
+    <div class="card rv">
+     <h3>Horario</h3>
+     <ul class="hrs"><li><span>Lunes a viernes</span><b>9:00 – 20:00</b></li><li><span>Sábado</span><b>9:00 – 15:00</b></li><li><span>Domingo</span><b>Cerrado</b></li></ul>
+     <p style="margin:0 0 18px;color:var(--mut)">Ecatepec de Morelos, Estado de México. Pregunte por WhatsApp cómo llegar.</p>
+     <div class="cta">
+      <a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-s" href="https://www.google.com/maps/search/?api=1&amp;query=Elite%20Dental%20Ecatepec" target="_blank" rel="noopener">Ver opiniones en Google</a>
+     </div>
+    </div>
+    <div class="map rv"><iframe title="Mapa de Elite Dental en Ecatepec" loading="lazy" src="https://www.google.com/maps?q=19.5809%2C-99.0393&amp;z=16&amp;output=embed"></iframe></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="close">
+  <div class="wrap rv">
+   <img src="https://images.unsplash.com/photo-1769559893692-c6d0623bf8e4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZGVudGFsJTIwY2xpbmljJTIwc21pbGUlMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjE5ODQyNXww&amp;ixlib=rb-4.1.0&amp;w=1400&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=520&amp;crop=entropy" width="1400" height="520" loading="lazy" alt="Sonrisa blanca en primer plano" style="width:100%;aspect-ratio:1400/520;object-fit:cover;border-radius:28px;margin-bottom:40px">
+   <h2>Su próxima limpieza, esta semana.</h2>
+   <p>Escríbanos y le apartamos un lugar en la agenda.</p>
+   <a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20agendar%20una%20limpieza." target="_blank" rel="noopener">Agendar por WhatsApp</a>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap fg">
+  <div><a class="id" href="#inicio"><span class="logo-slot">Tu logo</span><span class="brand">Elite Dental<small>Ecatepec de Morelos</small></span></a></div>
+  <div>
+   <p style="margin:0 0 10px">Tel. 55 3938 0570 · WhatsApp 55 2675 0092 · Ecatepec, Estado de México.</p>
+   <p style="margin:0 0 10px">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+   <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@carocaro1987?utm_source=fixa_demos&amp;utm_medium=referral">Caroline LM</a>, <a href="https://unsplash.com/@xtrovarts?utm_source=fixa_demos&amp;utm_medium=referral">Shedrack Salami</a>, <a href="https://unsplash.com/@teravis_sk?utm_source=fixa_demos&amp;utm_medium=referral">Kamal Hoseinianzade</a>, <a href="https://unsplash.com/@dentistozkanguner?utm_source=fixa_demos&amp;utm_medium=referral">Ozkan Guner</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+ </div>
+</footer>
+<div class="mbar">
+ <a class="btn btn-s" href="tel:+525539380570">Llamar</a>
+ <a class="btn btn-p" href="https://wa.me/525526750092?text=Hola%20Elite%20Dental%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
