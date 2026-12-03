@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!--
+  Mini manual de marca · ORTEC | Ortopedia y Salud Integral (propuesta FixA)
+  Concepto: "Estructura que vuelve a moverse": la precisión de la ortopedia (eje, articulación, alineación)
+    con el impulso de la rehabilitación; una franja diagonal menta cruza la página como un vector de movimiento.
+  Paleta: marino profundo #0B1F33 (texto y bloques oscuros) · hueso frío #F2F3EF (fondo) ·
+    azul articulación #1D4E89 (primario, AA con blanco 8.3:1) · menta clínica #6FE0BD (acento: rellenos con texto marino 10:1, detalles sobre oscuro) ·
+    blanco #FFFFFF (superficies). Texto secundario #44546A sobre hueso (AA 7:1).
+  Tipografía: Antonio 600/700 (marca y titulares, condensada) + Hind 400/500/600 (texto e interfaz).
+  Logo: hueco rectangular con esquina recortada en diagonal, línea punteada menta sobre marino, "Tu logo". Favicon: inicial "O" en #1D4E89.
+  Íconos: SVG en línea, trazo 1.75, extremos redondeados, 24×24.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ORTEC · Ortopedia y Rehabilitación Física en Tecámac</title>
+<meta name="description" content="Clínica de Ortopedia y Rehabilitación Física Tecámac: consulta de ortopedia y traumatología con el Dr. Ricardo Robles Cruz, fracturas, fisioterapia, terapia ocupacional y fisioterapia a domicilio en Hacienda Ojo de Agua.">
+<meta property="og:title" content="ORTEC · Ortopedia y Rehabilitación Física Tecámac">
+<meta property="og:description" content="Ortopedia, traumatología y fisioterapia en Hacienda Ojo de Agua, Tecámac. Agenda por WhatsApp o llamada.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fG9ydGhvcGVkaWMlMjBkb2N0b3IlMjBrbmVlJTIwZXhhbXxlbnwxfDB8fHwxNzk2Mjg1MDM3fDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Arial Narrow,Arial,sans-serif' font-weight='700' font-size='52' fill='%231D4E89'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F33; --navy-2:#13304D; --bone:#F2F3EF; --blue:#1D4E89; --mint:#6FE0BD; --mint-soft:#D6F5EA;
+  --white:#FFFFFF; --muted:#44546A; --line:#D9DDD8;
+  --brand:"Antonio", "Arial Narrow", sans-serif; --text:"Hind", system-ui, sans-serif;
+  --r:6px; --gut:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bone);color:var(--navy);font-family:var(--text);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--brand);font-weight:700;line-height:1.06;letter-spacing:0;margin:0}
+p{margin:0}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Franja FixA */
+.fixa{background:var(--navy);color:#C9D3DE;font-size:13.5px;line-height:1.4;padding:9px var(--gut);text-align:center;border-bottom:1px solid #1E3A57}
+.fixa a{color:var(--mint);font-weight:600;text-underline-offset:3px}
+
+/* Encabezado */
+.hd{position:sticky;top:0;z-index:40;background:rgba(242,243,239,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:14px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-slot{width:46px;height:46px;flex:none;display:grid;place-items:center;border:1.5px dashed var(--blue);color:var(--blue);font-size:10.5px;font-weight:600;line-height:1.05;text-align:center;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%);border-radius:4px;background:repeating-linear-gradient(135deg,transparent 0 7px,rgba(29,78,137,.06) 7px 8px)}
+.brand-txt{display:flex;flex-direction:column;min-width:0}
+.brand-name{font-family:var(--brand);font-weight:700;font-size:30px;line-height:.95;letter-spacing:.05em}
+.brand-sub{font-size:12px;color:var(--muted);line-height:1.25;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
+.nav{display:none;margin-left:auto;gap:26px;font-weight:500;font-size:15.5px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+.nav a:hover,.nav a:focus-visible{border-color:var(--mint)}
+.hd .btn{margin-left:auto;display:none}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 22px;border-radius:var(--r);font-family:var(--text);font-weight:600;font-size:16.5px;text-decoration:none;border:2px solid transparent;transition:transform .18s ease,background-color .18s,box-shadow .18s,color .18s;cursor:pointer;line-height:1.2}
+.btn:focus-visible,.svc-link:focus-visible,.nav a:focus-visible,.link:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.btn-mint{background:var(--mint);color:var(--navy)}
+.btn-mint:hover{background:#8BEACB;transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(111,224,189,.8)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:#163E6E;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-line{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-line:hover{background:var(--navy);color:#fff}
+
+/* Hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;inset:0;z-index:-2}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,31,51,.35) 0%,rgba(11,31,51,.55) 38%,rgba(11,31,51,.96) 74%)}
+.hero-in{min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;padding-bottom:96px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:500;color:var(--mint);margin-bottom:16px}
+.kicker::before{content:"";width:30px;height:2px;background:var(--mint)}
+.hero h1{font-size:clamp(46px,12.4vw,96px);font-weight:700;line-height:1;max-width:12ch}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero-sub{margin-top:20px;font-size:18px;line-height:1.55;color:#DCE4EC;max-width:36rem}
+.hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14.5px;color:#BFCAD6}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{width:18px;height:18px;color:var(--mint)}
+/* franja diagonal de firma */
+.slash{position:relative;z-index:2;margin-top:-46px;background:var(--mint);color:var(--navy);transform:skewY(-3deg);transform-origin:left;padding:16px 0}
+.slash-in{transform:skewY(3deg);display:flex;gap:28px;white-space:nowrap;font-family:var(--brand);font-weight:600;font-size:22px;letter-spacing:.02em;overflow:hidden}
+.slash-track{display:flex;gap:28px;animation:run 38s linear infinite}
+.slash-track span{display:inline-flex;align-items:center;gap:28px}
+.slash-track span::after{content:"";width:9px;height:9px;background:var(--navy);transform:rotate(45deg)}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* Secciones */
+section{scroll-margin-top:76px}
+.sec{padding:84px 0}
+.eyebrow{font-weight:600;color:var(--blue);font-size:15px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+.h2{font-size:clamp(40px,10vw,68px);max-width:16ch}
+.lead{margin-top:16px;color:var(--muted);font-size:18px;max-width:40rem}
+
+/* Médico */
+.doc{padding-top:110px}
+.doc-grid{display:grid;gap:36px}
+.doc-card{background:var(--white);border-radius:var(--r);padding:28px 24px;border-left:6px solid var(--blue);box-shadow:0 1px 0 var(--line)}
+.doc-card h3{font-size:34px}
+.doc-card .role{color:var(--blue);font-weight:600;margin-top:6px}
+.stars{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.stars b{font-family:var(--brand);font-size:46px;line-height:1}
+.stars small{display:block;color:var(--muted);font-size:14.5px;line-height:1.35}
+.stars .row{display:flex;gap:2px;color:var(--blue)}
+.stars .row svg{width:18px;height:18px;fill:currentColor;stroke:none}
+.doc-card .btns{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.modes{display:grid;gap:12px;margin-top:28px}
+.mode{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.mode .ic{width:44px;height:44px;border-radius:50%;background:var(--mint-soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.mode strong{display:block;font-size:17.5px}
+.mode span{color:var(--muted);font-size:15.5px}
+
+/* Servicios */
+.svc{background:var(--white)}
+.svc-head{display:grid;gap:18px;margin-bottom:44px}
+.svc-feature{display:grid;gap:22px}
+.sf{position:relative;background:var(--bone);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.sf figure{margin:0;aspect-ratio:4/3;overflow:hidden;position:relative}
+.sf figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.sf:hover figure img{transform:scale(1.04)}
+.sf .num{position:absolute;left:0;bottom:0;background:var(--navy);color:var(--mint);font-family:var(--brand);font-weight:600;font-size:20px;padding:8px 16px 6px 14px;clip-path:polygon(0 0,82% 0,100% 100%,0 100%);padding-right:26px}
+.sf-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sf h3{font-size:30px}
+.sf p{color:var(--muted);font-size:16px}
+.svc-link{margin-top:auto;padding-top:8px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--blue);text-decoration:none;border-bottom:2px solid var(--mint);padding-bottom:2px;transition:gap .2s,color .2s}
+.svc-link:hover{gap:13px;color:var(--navy)}
+.svc-link svg{width:18px;height:18px}
+.svc-list{margin-top:22px;display:grid;gap:0;border-top:2px solid var(--navy)}
+.sl{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}
+.sl .ic{width:44px;height:44px;border-radius:var(--r);background:var(--navy);color:var(--mint);display:grid;place-items:center}
+.sl h3{font-size:26px}
+.sl p{color:var(--muted);font-size:16px;margin-top:4px}
+.sl .svc-link{margin-top:10px}
+
+/* Domicilio */
+.home{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+.home::before{content:"";position:absolute;z-index:-1;right:-30%;top:-20%;width:90%;height:140%;background:var(--navy-2);transform:skewX(-14deg)}
+.home::after{content:"";position:absolute;z-index:-1;right:12%;top:-10%;width:14px;height:130%;background:var(--mint);transform:skewX(-14deg);opacity:.9}
+.home .wrap{display:grid;gap:30px;padding-top:80px;padding-bottom:80px}
+.home .eyebrow{color:var(--mint)}
+.home .h2{color:#fff}
+.home .lead{color:#C9D3DE}
+.kit{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.kit li{display:flex;align-items:center;gap:14px;background:#16365A;border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:16px 18px;font-weight:500}
+.kit svg{color:var(--mint)}
+.home .note{font-size:15px;color:#AEBBC9;margin-top:4px}
+.home .btns{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+
+/* Proceso */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;gap:0;counter-reset:s}
+.step{position:relative;padding:0 0 34px 72px;counter-increment:s}
+.step::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:-4px;font-family:var(--brand);font-weight:700;font-size:38px;color:var(--blue);line-height:1}
+.step::after{content:"";position:absolute;left:21px;top:46px;bottom:6px;width:2px;background:linear-gradient(var(--mint),var(--mint)) left/2px 100% no-repeat}
+.step:last-child::after{display:none}
+.step h3{font-size:27px}
+.step p{color:var(--muted);margin-top:6px;font-size:16.5px}
+
+/* Galería */
+.gal{padding:0 0 84px}
+.gal-grid{display:grid;gap:12px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r);background:#dfe3df}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--navy);color:#fff;font-size:14px;padding:6px 12px;border-radius:4px}
+.g1{aspect-ratio:4/3}.g2{aspect-ratio:4/3}.g3{aspect-ratio:4/3}
+
+/* Ubicación */
+.loc{background:var(--white)}
+.loc-grid{display:grid;gap:30px;margin-top:36px}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:320px;background:#e6e9e6}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.info{display:grid;gap:22px}
+.info-block{display:flex;gap:14px}
+.info-block .ic{color:var(--blue);margin-top:2px}
+.info-block h3{font-family:var(--text);font-weight:600;font-size:17.5px;line-height:1.3}
+.info-block p,.info-block a{color:var(--muted);font-size:16.5px}
+.hours{width:100%;border-collapse:collapse;margin-top:6px;font-size:16px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:500;color:var(--navy)}
+.hours tr.closed td:last-child{color:var(--muted);font-weight:400}
+.loc .btns{display:flex;flex-direction:column;gap:10px}
+
+/* Cierre */
+.close{position:relative;background:var(--blue);color:#fff;overflow:hidden;isolation:isolate}
+.close::before{content:"";position:absolute;z-index:-1;left:-10%;bottom:-40%;width:70%;height:180%;background:rgba(11,31,51,.35);transform:skewX(-14deg)}
+.close .wrap{padding-top:80px;padding-bottom:84px}
+.close h2{font-size:clamp(44px,11vw,80px);max-width:14ch}
+.close p{margin-top:16px;font-size:18px;color:#DCE6F2;max-width:34rem}
+.close .btns{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+
+/* Pie */
+.ft{background:var(--navy);color:#C2CDD8;font-size:15px;padding:56px 0 120px}
+.ft-top{display:grid;gap:26px;padding-bottom:28px;border-bottom:1px solid #1F3A56}
+.ft .brand{color:#fff}
+.ft .logo-slot{border-color:var(--mint);color:var(--mint);background:repeating-linear-gradient(135deg,transparent 0 7px,rgba(111,224,189,.08) 7px 8px)}
+.ft .brand-sub{color:#9FB0C2;max-width:none;white-space:normal}
+.ft a{color:#E5ECF2;text-underline-offset:3px}
+.ft a:hover{color:var(--mint)}
+.ft-cols{display:grid;gap:6px}
+.credits{margin-top:24px;font-size:13px;color:#8FA1B4;line-height:1.55}
+.credits a{color:#C2CDD8}
+.made{margin-top:10px;font-size:13.5px;color:#C2CDD8}
+
+/* Barra móvil */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,31,51,.97);border-top:1px solid #23405E}
+.mbar .btn{min-height:48px;font-size:16px;padding:10px 12px}
+
+/* Animación */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .slash-track{animation:none}
+  .btn,.sf figure img,.svc-link{transition:none}
+}
+
+/* Escritorio */
+@media (min-width:720px){
+  :root{--gut:32px}
+  .hero-cta,.doc-card .btns,.home .btns,.close .btns,.loc .btns{flex-direction:row;flex-wrap:wrap}
+  .svc-feature{grid-template-columns:1fr 1fr}
+  .svc-list{grid-template-columns:1fr 1fr;column-gap:40px}
+  .gal-grid{grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr}
+  .g1{grid-row:span 2;aspect-ratio:auto;min-height:520px}
+  .g2,.g3{aspect-ratio:auto}
+  .kit{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1024px){
+  body{font-size:17.5px}
+  .nav{display:flex}
+  .hd .btn{display:inline-flex;margin-left:12px;min-height:44px;padding:9px 18px;font-size:15.5px}
+  .brand-sub{max-width:none}
+  .hero::before{background:linear-gradient(90deg,rgba(11,31,51,.97) 0%,rgba(11,31,51,.86) 38%,rgba(11,31,51,.2) 70%,rgba(11,31,51,.05) 100%)}
+  .hero-img img{object-position:70% 40%}
+  .hero-in{min-height:700px;padding-top:110px;padding-bottom:140px}
+  .hero-sub{font-size:19.5px}
+  .hero h1{max-width:13ch}
+  .hero-in > *{max-width:640px}
+  .slash-in{font-size:26px}
+  .doc-grid{grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+  .modes{grid-template-columns:1fr 1fr 1fr;gap:24px}
+  .mode{flex-direction:column}
+  .svc-head{grid-template-columns:1fr 1fr;align-items:end}
+  .svc-feature{grid-template-columns:repeat(4,1fr)}
+  .svc-list{grid-template-columns:repeat(3,1fr)}
+  .home .wrap{grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+  .proc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .steps{margin-top:0}
+  .loc-grid{grid-template-columns:1.25fr .75fr;gap:48px}
+  .map,.map iframe{min-height:480px}
+  .close .wrap{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:48px}
+  .close .btns{justify-content:flex-end;margin-top:0}
+  .ft-top{grid-template-columns:1.3fr 1fr 1fr}
+  .ft{padding-bottom:56px}
+  .mbar{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="fixa">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="ORTEC, inicio">
+      <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+      <span class="brand-txt">
+        <span class="brand-name">ORTEC</span>
+        <span class="brand-sub">Clínica de Ortopedia y Rehabilitación Física Tecámac</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#medico">El médico</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#domicilio">A domicilio</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn btn-mint" href="https://wa.me/525513204840?text=Hola%20ORTEC%2C%20quiero%20agendar%20una%20consulta.">
+      <svg class="i" viewBox="0 0 24 24"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20l1.1-3.9A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.9 2.5 5.3 5.4 5.6l1-1.2-1.6-.9-.8.6c-.9-.4-1.6-1.1-2-2l.6-.8-.9-1.6-1.2 1Z"/></svg>
+      Agendar
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" aria-labelledby="h-hero">
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fG9ydGhvcGVkaWMlMjBkb2N0b3IlMjBrbmVlJTIwZXhhbXxlbnwxfDB8fHwxNzk2Mjg1MDM3fDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Especialista revisa la flexión de rodilla de un paciente recostado en camilla" width="1600" height="1067" fetchpriority="high">
+  </div>
+  <div class="wrap hero-in">
+    <p class="kicker">Ortopedia · Traumatología · Rehabilitación</p>
+    <h1 id="h-hero">Que tus huesos&nbsp;y articulaciones <em>vuelvan a moverse</em> sin dolor</h1>
+    <p class="hero-sub">Consulta de ortopedia y traumatología con el Dr. Ricardo Robles Cruz, fisioterapia y terapia ocupacional en Hacienda Ojo de Agua, Tecámac, Estado de México.</p>
+    <div class="hero-cta">
+      <a class="btn btn-mint" href="https://wa.me/525513204840?text=Hola%20ORTEC%2C%20quiero%20agendar%20una%20consulta%20de%20ortopedia.">
+        <svg class="i" viewBox="0 0 24 24"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20l1.1-3.9A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.9 2.5 5.3 5.4 5.6l1-1.2-1.6-.9-.8.6c-.9-.4-1.6-1.1-2-2l.6-.8-.9-1.6-1.2 1Z"/></svg>
+        Agendar por WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="tel:+525513204840">
+        <svg class="i" viewBox="0 0 24 24"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>
+        Llamar (55) 1320-4840
+      </a>
+    </div>
+    <div class="hero-meta">
+      <span><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Paseo de la Escondida, Hacienda Ojo de Agua</span>
+      <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Lun a vie 9–14 y 16–19 h · Sáb 9–14 h</span>
+    </div>
+  </div>
+</section>
+
+<div class="slash" aria-hidden="true">
+  <div class="slash-in">
+    <div class="slash-track">
+      <span>Lumbalgia</span><span>Nervio ciático</span><span>Hernias discales</span><span>Fracturas</span><span>Luxaciones</span><span>Tensión muscular</span><span>Plantillas</span>
+      <span>Lumbalgia</span><span>Nervio ciático</span><span>Hernias discales</span><span>Fracturas</span><span>Luxaciones</span><span>Tensión muscular</span><span>Plantillas</span>
+    </div>
+  </div>
+</div>
+
+<section class="sec doc" id="medico" aria-labelledby="h-doc">
+  <div class="wrap doc-grid">
+    <div class="rv">
+      <p class="eyebrow">El médico</p>
+      <h2 class="h2" id="h-doc">Un especialista en hueso, articulación y músculo</h2>
+      <p class="lead">La atención en ORTEC la encabeza el Dr. Ricardo Robles Cruz, ortopedista y traumatólogo. Valora tu lesión o dolor, define el tratamiento y te acompaña durante la rehabilitación, todo en un mismo lugar.</p>
+      <div class="modes">
+        <div class="mode">
+          <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M8 3v4M16 3v4M4 9h16"/><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M12 12.5v4M10 14.5h4"/></svg></span>
+          <div><strong>Primera vez</strong><span>Valoración completa de tu caso.</span></div>
+        </div>
+        <div class="mode">
+          <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+          <div><strong>Subsecuente</strong><span>Seguimiento de tu evolución.</span></div>
+        </div>
+        <div class="mode">
+          <span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="2.2"/><path d="M8.5 15a3.8 3.8 0 0 1 7 0"/></svg></span>
+          <div><strong>En línea</strong><span>Consulta a distancia cuando aplica.</span></div>
+        </div>
+      </div>
+    </div>
+    <aside class="doc-card rv" aria-label="Datos del médico">
+      <h3>Dr. Ricardo Robles Cruz</h3>
+      <p class="role">Ortopedista y traumatólogo</p>
+      <div class="stars">
+        <b>5/5</b>
+        <div>
+          <div class="row" aria-label="5 de 5 estrellas">
+            <svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8Z"/></svg>
+          </div>
+          <small>24 opiniones de pacientes en su perfil de Doctoralia</small>
+        </div>
+      </div>
+      <div class="btns">
+        <a class="btn btn-blue" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20agendar%20una%20consulta%20con%20el%20Dr.%20Ricardo%20Robles%20Cruz.">Agendar con el doctor</a>
+        <a class="btn btn-line" href="https://www.doctoralia.com.mx/perfil/ricardo-robles-cruz" target="_blank" rel="noopener">Ver opiniones en Doctoralia</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="sec svc" id="servicios" aria-labelledby="h-svc">
+  <div class="wrap">
+    <div class="svc-head rv">
+      <div>
+        <p class="eyebrow">Servicios</p>
+        <h2 class="h2" id="h-svc">De la lesión a la recuperación</h2>
+      </div>
+      <p class="lead">Desde la urgencia de una fractura hasta el dolor de espalda que no se quita. Pregunta por WhatsApp el costo del servicio que necesitas.</p>
+    </div>
+
+    <div class="svc-feature">
+      <article class="sf rv">
+        <figure><img src="https://images.unsplash.com/photo-1559123633-d373e3384f08?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTV8fG9ydGhvcGVkaWMlMjBkb2N0b3IlMjBrbmVlJTIwZXhhbXxlbnwxfDB8fHwxNzk2Mjg1MDM3fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Colocación de vendaje y férula en el pie de un paciente" width="900" height="675" loading="lazy"><span class="num">01</span></figure>
+        <div class="sf-body">
+          <h3>Fracturas y luxaciones</h3>
+          <p>Reducción ortopédica e inmovilización para que el hueso o la articulación vuelvan a su lugar y sanen bien.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20la%20atenci%C3%B3n%20de%20fracturas%20y%20luxaciones.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="sf rv">
+        <figure><img src="https://images.unsplash.com/photo-1645005513713-9e2b92a687d3?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8cGh5c2ljYWwlMjB0aGVyYXB5JTIwcmVoYWJpbGl0YXRpb24lMjBleGVyY2lzZXxlbnwxfDB8fHwxNzk2Mjg1MDM4fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Fisioterapeuta guía a una paciente en ejercicios con mancuernas ligeras" width="900" height="675" loading="lazy"><span class="num">02</span></figure>
+        <div class="sf-body">
+          <h3>Fisioterapia</h3>
+          <p>Ejercicio terapéutico y técnicas de rehabilitación para recuperar fuerza, movilidad y confianza.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20las%20sesiones%20de%20fisioterapia.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="sf rv">
+        <figure><img src="https://images.unsplash.com/photo-1706353399656-210cca727a33?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8cGh5c2lvdGhlcmFweSUyMGNsaW5pY3xlbnwxfDB8fHwxNzk2Mjg1MDM2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Terapeuta trabaja el hombro y la espalda de una paciente en camilla" width="900" height="675" loading="lazy"><span class="num">03</span></figure>
+        <div class="sf-body">
+          <h3>Masoterapia</h3>
+          <p>Masaje terapéutico para aliviar la tensión muscular y complementar tu rehabilitación.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20la%20masoterapia.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="sf rv">
+        <figure><img src="https://images.unsplash.com/photo-1706777193603-76c3e9613553?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8b3J0aG9wZWRpYyUyMGRvY3RvciUyMGtuZWUlMjBleGFtfGVufDF8MHx8fDE3OTYyODUwMzd8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Especialista ajusta una órtesis en la pierna de una paciente" width="900" height="675" loading="lazy"><span class="num">04</span></figure>
+        <div class="sf-body">
+          <h3>Valoración ortopédica y plantillas</h3>
+          <p>Revisión de postura, pisada y articulaciones para indicar plantillas cuando las necesitas.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20la%20valoraci%C3%B3n%20ortop%C3%A9dica%20y%20plantillas.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="svc-list">
+      <article class="sl rv">
+        <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M9.5 6.5h5M9 10h6M9.5 13.5h5M9 17h6M10 20.5h4"/><path d="M12 3v18"/></svg></span>
+        <div>
+          <h3>Consulta de ortopedia y traumatología</h3>
+          <p>Primera vez, subsecuente o en línea, con el Dr. Ricardo Robles Cruz.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20la%20consulta%20de%20ortopedia%20y%20traumatolog%C3%ADa.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="sl rv">
+        <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c-2 3-2 5 0 7s2 4 0 7"/><path d="M8 6.5h8M7.5 13.5h9"/><path d="M5 20c2.5-1.2 4.5-1.6 7-1.6s4.5.4 7 1.6"/></svg></span>
+        <div>
+          <h3>Dolor de espalda y ciático</h3>
+          <p>Atención de lumbalgia, compresión del nervio ciático, hernias discales y tensión muscular.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20tengo%20dolor%20de%20espalda%20y%20quiero%20preguntar%20por%20la%20consulta%20y%20su%20precio.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="sl rv">
+        <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V11M11 11V4.5a1.5 1.5 0 0 1 3 0V11M14 11V6.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.4a5.4 5.4 0 0 1-4.8-3l-1.6-3.3a1.5 1.5 0 0 1 2.6-1.5L8 15"/></svg></span>
+        <div>
+          <h3>Terapia ocupacional</h3>
+          <p>Ejercicios para recuperar la función de manos, brazos y movimientos de la vida diaria.</p>
+          <a class="svc-link" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20la%20terapia%20ocupacional.">Preguntar precio <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="home" id="domicilio" aria-labelledby="h-home">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow">Fisioterapia a domicilio</p>
+      <h2 class="h2" id="h-home">Si moverte cuesta, la terapia va a tu casa</h2>
+      <p class="lead">Para quien está recién operado, inmovilizado o no puede trasladarse con facilidad: la sesión llega con el equipo necesario.</p>
+    </div>
+    <div class="rv">
+      <ul class="kit">
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M3 11h18v3H3z"/><path d="M6 14v5M18 14v5M3 11l2-3h14l2 3"/></svg>Camilla portátil</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 8-11h-6Z"/></svg>Electroterapia</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M6.5 8v8M17.5 8v8M3.5 10v4M20.5 10v4M6.5 12h11"/></svg>Material de ejercicio</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Consulta cobertura en tu zona</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-mint" href="https://wa.me/525513204840?text=Hola%2C%20quiero%20fisioterapia%20a%20domicilio.%20%C2%BFLlegan%20a%20mi%20colonia%20y%20cu%C3%A1l%20es%20el%20precio%3F">Cotizar terapia a domicilio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap proc-grid">
+    <div class="rv">
+      <p class="eyebrow">Cómo es la atención</p>
+      <h2 class="h2" id="h-proc">Del dolor al movimiento, paso a paso</h2>
+      <p class="lead">Una lesión ortopédica rara vez se resuelve en una sola visita. Así suele avanzar tu recuperación.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rv"><h3>Agenda por WhatsApp o llamada</h3><p>Cuéntanos qué te pasa y elige horario. Si no puedes venir, pregunta por la consulta en línea o la terapia a domicilio.</p></li>
+      <li class="step rv"><h3>Valoración ortopédica</h3><p>El especialista revisa tu lesión o dolor y te explica el diagnóstico y las opciones de tratamiento.</p></li>
+      <li class="step rv"><h3>Tratamiento</h3><p>Reducción e inmovilización si hay fractura o luxación; fisioterapia, terapia ocupacional o masoterapia según tu caso.</p></li>
+      <li class="step rv"><h3>Seguimiento</h3><p>En la consulta subsecuente se mide tu avance y se ajusta el plan hasta que recuperes tu movimiento.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="gal" aria-labelledby="h-gal">
+  <div class="wrap">
+    <h2 class="sr" id="h-gal">Así se vive la rehabilitación</h2>
+    <div class="gal-grid">
+      <figure class="g1 rv"><img src="https://images.unsplash.com/photo-1630226040750-d934f017f0e4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8cGh5c2lvdGhlcmFweSUyMGNsaW5pY3xlbnwxfDB8fHwxNzk2Mjg1MDM2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1100&amp;crop=entropy" alt="Sala de terapia con camilla clínica y ventanal" width="900" height="1100" loading="lazy"><figcaption>Así se vive la rehabilitación</figcaption></figure>
+      <figure class="g2 rv"><img src="https://images.unsplash.com/photo-1645005513709-77336f075dc8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cGh5c2ljYWwlMjB0aGVyYXB5JTIwcmVoYWJpbGl0YXRpb24lMjBleGVyY2lzZXxlbnwxfDB8fHwxNzk2Mjg1MDM4fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Paciente aprieta un rodillo de agarre guiada por su terapeuta" width="900" height="600" loading="lazy"><figcaption>Fuerza de agarre</figcaption></figure>
+      <figure class="g3 rv"><img src="https://images.unsplash.com/photo-1649751361457-01d3a696c7e6?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fG9ydGhvcGVkaWMlMjBkb2N0b3IlMjBrbmVlJTIwZXhhbXxlbnwxfDB8fHwxNzk2Mjg1MDM3fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Movilización de rodilla en camilla" width="900" height="600" loading="lazy"><figcaption>Movilidad articular</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec loc" id="ubicacion" aria-labelledby="h-loc">
+  <div class="wrap">
+    <p class="eyebrow rv">Ubicación y horario</p>
+    <h2 class="h2 rv" id="h-loc">En Hacienda Ojo de Agua, Tecámac</h2>
+    <div class="loc-grid">
+      <div class="map rv">
+        <iframe title="Mapa de ORTEC en Hacienda Ojo de Agua, Tecámac" src="https://www.google.com/maps?q=Paseo%20de%20la%20Escondida%20Mz%2038%20Lt%2039%2C%20Fracc.%20Hacienda%20Ojo%20de%20Agua%2C%2055767%20Tec%C3%A1mac%2C%20M%C3%A9x.&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="info rv">
+        <div class="info-block">
+          <svg class="i ic" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div><h3>Dirección</h3><p>Paseo de la Escondida Mz 38 Lt 39, Fracc. Hacienda Ojo de Agua, Tecámac, Edo. Méx., C.P. 55767</p></div>
+        </div>
+        <div class="info-block">
+          <svg class="i ic" viewBox="0 0 24 24"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>
+          <div><h3>WhatsApp y teléfono</h3><a href="tel:+525513204840">(55) 1320-4840</a></div>
+        </div>
+        <div class="info-block">
+          <svg class="i ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          <div style="flex:1">
+            <h3>Horario</h3>
+            <table class="hours">
+              <tr><td>Lunes a viernes</td><td>9:00–14:00 · 16:00–19:00</td></tr>
+              <tr><td>Sábado</td><td>9:00–14:00</td></tr>
+              <tr class="closed"><td>Domingo</td><td>Cerrado</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20de%20Ortopedia%20y%20Rehabilitaci%C3%B3n%20F%C3%ADsica%20Tec%C3%A1mac%20Hacienda%20Ojo%20de%20Agua%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+          <a class="btn btn-line" href="https://www.doctoralia.com.mx/perfil/ricardo-robles-cruz" target="_blank" rel="noopener">Ver opiniones en Doctoralia</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="h-close">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="h-close">No dejes que el dolor decida por ti</h2>
+      <p>Agéndate por WhatsApp o llamada al (55) 1320-4840. Te respondemos en horario de consulta.</p>
+    </div>
+    <div class="btns rv">
+      <a class="btn btn-mint" href="https://wa.me/525513204840?text=Hola%20ORTEC%2C%20quiero%20agendar%20una%20cita.">
+        <svg class="i" viewBox="0 0 24 24"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20l1.1-3.9A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.9 2.5 5.3 5.4 5.6l1-1.2-1.6-.9-.8.6c-.9-.4-1.6-1.1-2-2l.6-.8-.9-1.6-1.2 1Z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="tel:+525513204840">Llamar ahora</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <a class="brand" href="#inicio" aria-label="ORTEC, volver al inicio">
+          <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+          <span class="brand-txt"><span class="brand-name">ORTEC</span><span class="brand-sub">Ortopedia y Salud Integral</span></span>
+        </a>
+        <p style="margin-top:14px;max-width:26rem">Clínica de Ortopedia y Rehabilitación Física Tecámac.</p>
+      </div>
+      <div class="ft-cols">
+        <strong style="color:#fff">Contacto</strong>
+        <a href="tel:+525513204840">(55) 1320-4840</a>
+        <a href="https://wa.me/525513204840?text=Hola%20ORTEC%2C%20quiero%20informaci%C3%B3n.">WhatsApp</a>
+        <a href="https://www.doctoralia.com.mx/perfil/ricardo-robles-cruz" target="_blank" rel="noopener">Perfil en Doctoralia</a>
+      </div>
+      <div class="ft-cols">
+        <strong style="color:#fff">Dirección</strong>
+        <span>Paseo de la Escondida Mz 38 Lt 39, Fracc. Hacienda Ojo de Agua, Tecámac, Edo. Méx., C.P. 55767</span>
+      </div>
+    </div>
+    <p class="credits">Fotografías ilustrativas de <a href='https://unsplash.com/@relievemassage?utm_source=fixa_demos&amp;utm_medium=referral'>yury kirillov</a>, <a href='https://unsplash.com/@darekczapski?utm_source=fixa_demos&amp;utm_medium=referral'>Dariusz Czapski</a>, <a href='https://unsplash.com/@sincerelymedia?utm_source=fixa_demos&amp;utm_medium=referral'>Sincerely Media</a>, <a href='https://unsplash.com/@der_zeman?utm_source=fixa_demos&amp;utm_medium=referral'>Marc Zeman</a>, <a href='https://unsplash.com/@tomspentys?utm_source=fixa_demos&amp;utm_medium=referral'>Tom Claes</a>, <a href='https://unsplash.com/@nightingaledxb?utm_source=fixa_demos&amp;utm_medium=referral'>Nightingale Home nurse</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+    <p class="made">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="btn btn-ghost" href="tel:+525513204840">
+    <svg class="i" viewBox="0 0 24 24"><path d="M5 4h3.5l1.6 4.2-2.2 1.4a11 11 0 0 0 5.5 5.5l1.4-2.2L19 14.5V18a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg>Llamar
+  </a>
+  <a class="btn btn-mint" href="https://wa.me/525513204840?text=Hola%20ORTEC%2C%20quiero%20agendar%20una%20consulta.">
+    <svg class="i" viewBox="0 0 24 24"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20l1.1-3.9A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.9 2.5 5.3 5.4 5.6l1-1.2-1.6-.9-.8.6c-.9-.4-1.6-1.1-2-2l.6-.8-.9-1.6-1.2 1Z"/></svg>WhatsApp
+  </a>
+</nav>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

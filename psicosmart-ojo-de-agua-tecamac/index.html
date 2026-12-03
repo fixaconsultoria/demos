@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<!--
+  MINI MANUAL DE MARCA · Psicosmart Ojo de Agua (propuesta FixA)
+  Concepto: "un lugar para hablar con calma": aire, luz de ventana y acompañamiento sin prisa; la página respira como una sesión tranquila.
+  Paleta: niebla #F3F6F7 (fondo) · tinta #1E2A2C (texto, 14:1 sobre fondo) · salvia profundo #2F4A40 (primario: botones, titulares, secciones oscuras; texto blanco 9.6:1) · azul niebla #D5E2E8 (superficies y marcos) · ámbar suave #E2A65A (acento decorativo: puntos, subrayados, numeración; solo con texto tinta encima).
+  Tipografía: Gelasio 500/600 + itálica (marca y titulares) + Wix Madefor Text 400/500/600 (texto).
+  Logo: hueco punteado "Tu logo" con marco redondeado asimétrico (mismo gesto que el marco de la foto del hero), línea salvia. Favicon: inicial "P" en salvia.
+  Íconos: SVG lineales, trazo 1.6, extremos redondeados, sin relleno.
+  Recurso gráfico: marcos redondeados asimétricos (una esquina amplia, tres cerradas) y un pequeño punto ámbar como "luz de ventana".
+-->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Psicosmart Ojo de Agua · Terapia psicológica en Tecámac</title>
+<meta name="description" content="Psicosmart Ojo de Agua, Clínica Psicológica y Holística CECAP A.C. Terapia psicológica e infantil, terapias complementarias y diplomados en Col. Ojo de Agua, Tecámac. Informes y citas por WhatsApp.">
+<meta property="og:title" content="Psicosmart Ojo de Agua · Terapia psicológica en Tecámac">
+<meta property="og:description" content="Terapia psicológica e infantil, terapias complementarias y diplomados en Ojo de Agua, Tecámac. Informes y citas por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1758273241086-f3585ef8c2f8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8dGhlcmFweSUyMHNlc3Npb24lMjBjYWxtJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTYyODUwMzJ8MA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='48' font-family='Georgia,serif' font-weight='700' font-size='48' text-anchor='middle' fill='%232F4A40'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,500;0,600;1,500&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --niebla:#F3F6F7;
+  --tinta:#1E2A2C;
+  --tinta-2:#4A5A5D;
+  --salvia:#2F4A40;
+  --salvia-2:#3E5F53;
+  --azul:#D5E2E8;
+  --azul-2:#E7EFF2;
+  --ambar:#E2A65A;
+  --blanco:#FFFFFF;
+  --wa:#1F7A4D;
+  --r-big:120px;
+  --r-sm:18px;
+  --serif:"Gelasio",Georgia,serif;
+  --sans:"Wix Madefor Text",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--niebla);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;padding-bottom:76px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;color:var(--salvia);letter-spacing:-.01em}
+h2{font-size:clamp(30px,6.4vw,46px)}
+h3{font-size:23px}
+em{font-style:italic}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Franja FixA */
+.fixa{background:var(--tinta);color:#E6ECEC;font-size:13px;text-align:center;padding:8px 16px;line-height:1.45}
+.fixa a{color:#F2C68E;font-weight:600}
+
+/* Encabezado */
+header{position:sticky;top:0;z-index:30;background:rgba(243,246,247,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(47,74,64,.1)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-slot{width:46px;height:46px;flex:none;border:1.6px dashed var(--salvia);border-radius:22px 6px 6px 6px;display:grid;place-items:center;font-size:9.5px;font-weight:600;color:var(--salvia);line-height:1.05;text-align:center;background:rgba(255,255,255,.6)}
+.brand-name{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--salvia);line-height:1.1}
+.brand-name small{display:block;font-family:var(--sans);font-weight:500;font-size:11.5px;color:var(--tinta-2);letter-spacing:.01em;margin-top:2px}
+nav.main{display:none}
+nav.main a{text-decoration:none;font-size:15px;color:var(--tinta-2);padding:6px 2px;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--salvia);border-color:var(--ambar);outline:none}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:16px;text-decoration:none;border-radius:999px;padding:14px 24px;transition:transform .2s,background .2s,box-shadow .2s,color .2s;border:1.6px solid transparent;cursor:pointer;line-height:1.2}
+.btn:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.btn-pri{background:var(--salvia);color:#fff}
+.btn-pri:hover{background:var(--salvia-2);transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(47,74,64,.7)}
+.btn-sec{border-color:rgba(47,74,64,.35);color:var(--salvia);background:transparent}
+.btn-sec:hover{border-color:var(--salvia);background:#fff}
+.btn-sm{padding:10px 18px;font-size:15px}
+.head .btn{display:none}
+.link-q{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--salvia);text-decoration:none;border-bottom:1.5px solid var(--ambar);padding-bottom:2px;transition:gap .2s,color .2s}
+.link-q:hover,.link-q:focus-visible{gap:12px;outline:none;color:var(--tinta)}
+.link-q .ico{width:18px;height:18px}
+
+/* Hero */
+.hero{padding:36px 0 64px}
+.hero-grid{display:grid;gap:36px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--tinta-2);margin-bottom:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--ambar);flex:none;box-shadow:0 0 0 5px rgba(226,166,90,.22)}
+.hero h1{font-size:clamp(38px,10.4vw,64px);margin-bottom:20px}
+.hero h1 em{color:var(--salvia-2)}
+.hero .lead{font-size:18px;color:var(--tinta-2);max-width:34ch;margin-bottom:28px}
+.hero .lead strong{color:var(--tinta);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14.5px;color:var(--tinta-2)}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta .ico{width:18px;height:18px;color:var(--salvia)}
+.hero-fig{position:relative;margin:0 4px 0 0}
+.hero-fig::before{content:"";position:absolute;inset:18px -10px -14px 22px;background:var(--azul);border-radius:var(--r-sm) var(--r-big) var(--r-sm) var(--r-sm);z-index:0}
+.hero-fig img{position:relative;z-index:1;width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:40% 50%;border-radius:var(--r-big) var(--r-sm) var(--r-sm) var(--r-sm)}
+.hero-note{position:absolute;z-index:2;left:-2px;bottom:-26px;background:#fff;border-radius:16px 16px 16px 4px;padding:14px 18px;box-shadow:0 18px 40px -22px rgba(30,42,44,.45);display:flex;gap:12px;align-items:center;max-width:270px;font-size:14px;line-height:1.4}
+.hero-note .ico{color:var(--salvia);width:28px;height:28px}
+.hero-note b{display:block;font-family:var(--serif);font-weight:600;font-size:16px;color:var(--salvia)}
+.credit-tag{position:absolute;z-index:2;right:2px;top:-24px;font-size:11.5px;color:var(--tinta-2)}
+
+/* Secciones */
+section{scroll-margin-top:80px}
+.sec{padding:80px 0}
+.sec-head{max-width:640px;margin-bottom:44px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--salvia-2);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:var(--ambar)}
+.sec-head p{color:var(--tinta-2);margin-top:16px;font-size:17.5px}
+
+/* Terapia */
+.therapy{background:#fff;border-radius:40px 40px 0 0}
+.t-grid{display:grid;gap:28px}
+.t-card{display:grid;background:var(--niebla);border-radius:var(--r-sm);overflow:hidden}
+.t-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.t-card:nth-child(1) img{border-radius:0 0 0 0}
+.t-body{padding:26px 24px 30px}
+.t-body h3{margin-bottom:10px}
+.t-body p{color:var(--tinta-2);margin-bottom:18px}
+.t-list{list-style:none;display:grid;gap:10px;margin-bottom:24px}
+.t-list li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.t-list .ico{width:20px;height:20px;color:var(--salvia);margin-top:3px}
+
+/* Proceso */
+.process{background:var(--azul-2)}
+.steps{display:grid;gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:var(--r-sm);padding:26px 24px;position:relative}
+.step:first-child{border-top-left-radius:56px}
+.step-n{font-family:var(--serif);font-style:italic;font-size:38px;line-height:1;color:var(--salvia);display:flex;align-items:baseline;gap:8px;margin-bottom:12px}
+.step-n::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ambar)}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--tinta-2);font-size:16px}
+.process-cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.process-cta p{font-size:15px;color:var(--tinta-2)}
+
+/* Complementarias */
+.comp-grid{display:grid;gap:40px}
+.comp-photos{position:relative;padding-bottom:70px}
+.comp-photos .p1{width:88%;aspect-ratio:4/3.3;object-fit:cover;border-radius:var(--r-sm) var(--r-sm) var(--r-big) var(--r-sm)}
+.comp-photos .p2{position:absolute;right:0;bottom:0;width:42%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r-sm);border:6px solid var(--niebla)}
+.comp-list{list-style:none;border-top:1px solid rgba(47,74,64,.18)}
+.comp-list li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(47,74,64,.18)}
+.comp-list .name{display:flex;align-items:center;gap:14px;font-size:17px;font-weight:500}
+.comp-list .name .ico{color:var(--salvia)}
+.comp-list .link-q{font-size:14px;white-space:nowrap}
+.note{margin-top:22px;font-size:14.5px;color:var(--tinta-2);background:var(--azul-2);border-radius:12px;padding:14px 16px;display:flex;gap:10px}
+.note .ico{width:20px;height:20px;color:var(--salvia);margin-top:2px}
+
+/* Formación */
+.form{background:var(--salvia);color:#E9F0EC;border-radius:0 var(--r-big) 0 0}
+.form h2{color:#fff}
+.form .eyebrow{color:#F2C68E}
+.form .sec-head p{color:#CFDDD6}
+.dip-grid{display:grid;gap:14px}
+.dip{border:1.4px solid rgba(255,255,255,.22);border-radius:var(--r-sm);padding:24px 22px;display:flex;gap:16px;align-items:flex-start;transition:background .25s,border-color .25s}
+.dip:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.4)}
+.dip .ico{width:30px;height:30px;color:var(--ambar)}
+.dip h3{color:#fff;font-size:21px;margin-bottom:4px}
+.dip p{font-size:15px;color:#CFDDD6}
+.form-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn-amb{background:var(--ambar);color:var(--tinta)}
+.btn-amb:hover{background:#ECB673;transform:translateY(-2px)}
+.form-cta small{color:#CFDDD6;font-size:14px}
+
+/* Franja de fotos */
+.strip{padding:80px 0 0}
+.strip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.strip-grid img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-sm)}
+.strip-grid .s1{grid-column:1/-1;aspect-ratio:16/9;border-top-left-radius:80px}
+.strip-grid .s2,.strip-grid .s3{aspect-ratio:1/1}
+.strip-cap{margin-top:14px;font-size:14px;color:var(--tinta-2)}
+
+/* Ubicación */
+.loc-grid{display:grid;gap:28px}
+.loc-card{background:#fff;border-radius:var(--r-sm);padding:28px 24px;display:grid;gap:22px;align-content:start}
+.loc-row{display:flex;gap:14px}
+.loc-row .ico{color:var(--salvia);margin-top:2px}
+.loc-row h3{font-size:18px;margin-bottom:4px;font-family:var(--sans);font-weight:600;color:var(--tinta)}
+.loc-row p,.loc-row a{font-size:16px;color:var(--tinta-2)}
+.loc-row a{text-decoration:none;border-bottom:1px solid rgba(47,74,64,.3)}
+.loc-row a:hover{color:var(--salvia);border-color:var(--salvia)}
+.hours{display:flex;justify-content:space-between;gap:12px;font-size:16px;color:var(--tinta-2)}
+.hours b{color:var(--tinta);font-weight:600}
+.loc-btns{display:flex;flex-wrap:wrap;gap:10px}
+.map{border-radius:var(--r-sm) var(--r-big) var(--r-sm) var(--r-sm);overflow:hidden;min-height:340px;background:var(--azul)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+/* Cierre */
+.close{padding:90px 0;text-align:left}
+.close-box{background:var(--azul);border-radius:var(--r-big) var(--r-sm) var(--r-sm) var(--r-sm);padding:56px 26px 44px;position:relative;overflow:hidden}
+.close-box::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(226,166,90,.45),rgba(226,166,90,0) 70%);right:-60px;top:-60px}
+.close-box h2{max-width:16ch;margin-bottom:16px;position:relative;z-index:1}
+.close-box p{color:var(--tinta-2);max-width:46ch;margin-bottom:28px;position:relative;z-index:1}
+.close-box .hero-ctas{position:relative;z-index:1;margin:0}
+
+/* Pie */
+footer{background:var(--tinta);color:#C9D3D4;padding:56px 0 30px;font-size:14.5px}
+.foot-grid{display:grid;gap:30px}
+footer .brand-name{color:#fff}
+footer .brand-name small{color:#AEBBBC}
+footer .logo-slot{border-color:#9FBDB0;color:#CFE0D8;background:transparent}
+footer h4{font-family:var(--sans);font-weight:600;color:#fff;font-size:15px;margin-bottom:10px}
+footer a{color:#E6ECEC}
+footer ul{list-style:none;display:grid;gap:6px}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:10px;font-size:13px;color:#AEBBBC}
+.foot-bottom a{color:#F2C68E}
+
+/* Barra móvil */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(47,74,64,.12)}
+.mbar .btn{padding:13px 10px;font-size:15.5px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#196640}
+
+/* Animaciones */
+.rev{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rev.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rev{opacity:1;transform:none;transition:none}
+  .btn,.link-q,.dip{transition:none}
+}
+
+/* Escritorio */
+@media (min-width:720px){
+  .t-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .dip-grid{grid-template-columns:1fr 1fr}
+  .strip-grid{grid-template-columns:1.6fr 1fr 1fr}
+  .strip-grid .s1{grid-column:auto;aspect-ratio:auto;height:340px}
+  .strip-grid .s2,.strip-grid .s3{aspect-ratio:auto;height:340px}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .close-box{padding:72px 64px 64px}
+}
+@media (min-width:980px){
+  body{padding-bottom:0}
+  .mbar{display:none}
+  .wrap{padding:0 32px}
+  nav.main{display:flex;gap:28px}
+  .head{height:78px}
+  .head .btn{display:inline-flex}
+  .hero{padding:64px 0 110px}
+  .hero-grid{grid-template-columns:1.02fr 1fr;align-items:center;gap:64px}
+  .hero-fig img{aspect-ratio:1.12/1;object-position:40% 50%}
+  .hero-note{left:-48px;bottom:44px}
+  .sec{padding:112px 0}
+  .therapy{border-radius:64px 64px 0 0}
+  .t-grid{gap:32px}
+  .comp-grid{grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
+  .loc-grid{grid-template-columns:.9fr 1.1fr}
+  .map,.map iframe{min-height:460px}
+  .t-body{padding:30px 32px 34px}
+}
+</style>
+</head>
+<body>
+
+<div class="fixa">Propuesta de diseño hecha por FixA Consultoría. No es el sitio oficial del negocio. <a href="https://fixaconsultoria.com">fixaconsultoria.com</a></div>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#inicio" aria-label="Psicosmart Ojo de Agua, inicio">
+      <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+      <span class="brand-name">Psicosmart Ojo de Agua<small>Clínica Psicológica y Holística CECAP A.C.</small></span>
+    </a>
+    <nav class="main" aria-label="Principal">
+      <a href="#terapia">Terapia</a>
+      <a href="#complementarias">Complementarias</a>
+      <a href="#formacion">Diplomados</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn btn-pri btn-sm" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20para%20agendar%20una%20cita%20en%20Psicosmart%20Ojo%20de%20Agua." target="_blank" rel="noopener">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+      Informes y citas
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="rev">
+        <p class="kicker"><span class="dot"></span>Col. Ojo de Agua · Tecámac, Edo. Méx.</p>
+        <h1>Un lugar tranquilo para hablar de <em>lo que te pesa</em>.</h1>
+        <p class="lead"><strong>Terapia psicológica e infantil</strong> en Ojo de Agua, Tecámac, con terapias complementarias y formación en un mismo espacio.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-pri" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20para%20agendar%20una%20cita%20de%20terapia%20psicol%C3%B3gica." target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+            Agenda por WhatsApp
+          </a>
+          <a class="btn btn-sec" href="tel:+525591319890">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.3a10 10 0 0 0 6.7 6.7L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A15.5 15.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>
+            55 9131 9890
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Lunes a sábado, 9:00 a 19:00</span>
+          <span><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>Calzada de la Hacienda, entre Fresas y Limones</span>
+        </div>
+      </div>
+      <figure class="hero-fig rev">
+        <img src="https://images.unsplash.com/photo-1758273241086-f3585ef8c2f8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8dGhlcmFweSUyMHNlc3Npb24lMjBjYWxtJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTYyODUwMzJ8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" width="1600" height="900" alt="Una terapeuta escucha y toma notas mientras una joven le cuenta algo en una sala luminosa" fetchpriority="high">
+        <div class="hero-note">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg>
+          <span><b>Informes y citas</b>Escríbenos por WhatsApp al 55 4021 2623</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TERAPIA -->
+  <section class="sec therapy" id="terapia">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <p class="eyebrow">Atención psicológica</p>
+        <h2>Terapia para cada etapa, <em>a tu ritmo</em></h2>
+        <p>La terapia es un espacio confidencial para ordenar lo que sientes, entender lo que te pasa y encontrar nuevas formas de enfrentarlo, acompañado por un profesional.</p>
+      </div>
+      <div class="t-grid">
+        <article class="t-card rev">
+          <img src="https://images.unsplash.com/photo-1765447041709-9f1efbc81606?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MjB8fHRoZXJhcHklMjBzZXNzaW9uJTIwY2FsbSUyMG9mZmljZXxlbnwxfDB8fHwxNzk2Mjg1MDMyfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="563" loading="lazy" alt="Dos sillones frente a frente en una sala tranquila con luz de tarde entrando por la ventana">
+          <div class="t-body">
+            <h3>Terapia psicológica</h3>
+            <p>Sesiones para hablar con calma de lo que hoy te preocupa: emociones, relaciones, cambios o momentos difíciles.</p>
+            <ul class="t-list">
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Un espacio confidencial para hablar</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Puedes preguntar todo antes de agendar</li>
+            </ul>
+            <a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20pueden%20dar%20precio%20e%20informes%20de%20la%20terapia%20psicol%C3%B3gica%3F" target="_blank" rel="noopener">Preguntar precio <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="t-card rev">
+          <img src="https://images.unsplash.com/photo-1758273240331-745ccab011a2?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MjZ8fGNvdW5zZWxpbmclMjBjb252ZXJzYXRpb258ZW58MXwwfHx8MTc5NjI4NTAzM3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="563" loading="lazy" alt="Una psicóloga conversa con una adolescente sentada en un sillón azul claro">
+          <div class="t-body">
+            <h3>Terapia infantil</h3>
+            <p>Acompañamiento para niñas, niños y sus familias, con un lenguaje y unas herramientas adecuadas a su edad.</p>
+            <ul class="t-list">
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pregunta cómo se trabaja según la edad</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Citas de lunes a sábado</li>
+            </ul>
+            <a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20pueden%20dar%20precio%20e%20informes%20de%20la%20terapia%20infantil%3F" target="_blank" rel="noopener">Preguntar precio <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="sec process" id="proceso">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <p class="eyebrow">Cómo empezar</p>
+        <h2>Dar el primer paso puede ser <em>sencillo</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step rev">
+          <p class="step-n">1</p>
+          <h3>Escríbenos</h3>
+          <p>Mándanos un WhatsApp con tus dudas. Puedes preguntar todo antes de agendar: modalidad, costo y disponibilidad.</p>
+        </div>
+        <div class="step rev">
+          <p class="step-n">2</p>
+          <h3>Elige día y hora</h3>
+          <p>Atendemos de lunes a sábado de 9:00 a 19:00, así que es más fácil acomodarlo a tu semana.</p>
+        </div>
+        <div class="step rev">
+          <p class="step-n">3</p>
+          <h3>Primera sesión</h3>
+          <p>Te conocemos, cuentas qué te trae y juntos definen cómo seguir. Sin prisa y a tu ritmo.</p>
+        </div>
+      </div>
+      <div class="process-cta rev">
+        <a class="btn btn-pri" href="https://wa.me/525540212623?text=Hola%2C%20es%20mi%20primera%20vez%20y%20quisiera%20informes%20para%20agendar%20una%20cita." target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+          Quiero agendar
+        </a>
+        <p>O llama al <a href="tel:+525591319890">55 9131 9890</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPLEMENTARIAS -->
+  <section class="sec" id="complementarias">
+    <div class="wrap comp-grid">
+      <div class="comp-photos rev">
+        <img class="p1" src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8bWFzc2FnZSUyMHRoZXJhcHklMjB3ZWxsbmVzc3xlbnwxfDB8fHwxNzk2Mjg1MDMzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="600" loading="lazy" alt="Manos dando un masaje relajante en la espalda de una persona recostada">
+        <img class="p2" src="https://images.unsplash.com/photo-1611073615830-9f76902c10fe?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8bWFzc2FnZSUyMHRoZXJhcHklMjB3ZWxsbmVzc3xlbnwxfDB8fHwxNzk2Mjg1MDMzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="600" height="600" loading="lazy" alt="Manos de una terapeuta sobre la mano de una persona, sobre una toalla suave">
+      </div>
+      <div class="rev">
+        <p class="eyebrow">Terapias complementarias</p>
+        <h2>Pausas para el cuerpo, <em>junto con la terapia</em></h2>
+        <p style="color:var(--tinta-2);margin:16px 0 26px">Como clínica psicológica y holística, también organizan jornadas y servicios complementarios. Pregunta cuáles están disponibles y sus fechas.</p>
+        <ul class="comp-list">
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><path d="M7 11c0-3 2-5 5-5s5 2 5 5"/><path d="M4 15c2 0 3-1 4-2M20 15c-2 0-3-1-4-2"/><path d="M4 19h16"/></svg>Masaje relajante</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20del%20masaje%20relajante%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v13"/><circle cx="12" cy="18.5" r="2.5"/><path d="M8 7h8"/></svg>Acupuntura</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20de%20acupuntura%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0v6H7z"/><path d="M5 19h14M12 4V2.5"/></svg>Ventosas</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20de%20ventosas%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><path d="M7 4v8a5 5 0 0 0 10 0V4"/><path d="M7 4h3v8M17 4h-3v8"/></svg>Biomagnetismo</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20de%20biomagnetismo%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg>Terapia neural</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20de%20terapia%20neural%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="6.5" ry="8.5"/><path d="M9.5 10h.01M14.5 10h.01M10 15c1.2.8 2.8.8 4 0"/></svg>Tratamiento facial</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20%C2%BFme%20dan%20informes%20y%20precio%20del%20tratamiento%20facial%3F" target="_blank" rel="noopener">Preguntar precio</a></li>
+          <li><span class="name"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.2"/><circle cx="6" cy="17.5" r="2.2"/><circle cx="18" cy="17.5" r="2.2"/><path d="M11 7.5l-4 8M13 7.5l4 8M8.2 17.5h7.6"/></svg>Constelaciones familiares</span><a class="link-q" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20sobre%20las%20constelaciones%20familiares." target="_blank" rel="noopener">Pedir informes</a></li>
+        </ul>
+        <p class="note"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg>Son terapias complementarias: acompañan, no sustituyen, la atención médica o psicológica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMACIÓN -->
+  <section class="sec form" id="formacion">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <p class="eyebrow">Formación</p>
+        <h2>Diplomados presenciales en Ojo de Agua</h2>
+        <p>Además de atender pacientes, Psicosmart abre espacios de formación presencial. Pregunta por las próximas fechas, requisitos y cupo.</p>
+      </div>
+      <div class="dip-grid">
+        <div class="dip rev"><svg class="ico" viewBox="0 0 24 24"><path d="M7 4v8a5 5 0 0 0 10 0V4"/><path d="M7 4h3v8M17 4h-3v8"/></svg><div><h3>Biomagnetismo</h3><p>Diplomado presencial.</p></div></div>
+        <div class="dip rev"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg><div><h3>Terapia Neural</h3><p>Diplomado presencial.</p></div></div>
+        <div class="dip rev"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20c-4-2.5-7-5.5-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5c0 4-3 7-7 9.5z"/><path d="M9 12h6"/></svg><div><h3>Biodescodificación</h3><p>Diplomado presencial.</p></div></div>
+        <div class="dip rev"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="16.5" cy="10.5" r="2.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M14 19a3.5 3.5 0 0 1 7 0"/></svg><div><h3>Terapia Infantil</h3><p>Diplomado que ya han impartido; pregunta por nuevas generaciones.</p></div></div>
+      </div>
+      <div class="form-cta rev">
+        <a class="btn btn-amb" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20de%20los%20pr%C3%B3ximos%20diplomados%20presenciales." target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+          Pedir fechas y costos
+        </a>
+        <small>Fechas y costos se confirman por WhatsApp.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRANJA DE FOTOS -->
+  <section class="strip" aria-label="Así se vive">
+    <div class="wrap">
+      <div class="strip-grid">
+        <img class="s1" src="https://images.unsplash.com/photo-1765447041709-9f1efbc81606?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MjB8fHRoZXJhcHklMjBzZXNzaW9uJTIwY2FsbSUyMG9mZmljZXxlbnwxfDB8fHwxNzk2Mjg1MDMyfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=560&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="560" loading="lazy" alt="Luz de tarde sobre dos sillones y una mesita en una sala de espera">
+        <img class="s2" src="https://images.unsplash.com/photo-1758273241086-f3585ef8c2f8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8dGhlcmFweSUyMHNlc3Npb24lMjBjYWxtJTIwb2ZmaWNlfGVufDF8MHx8fDE3OTYyODUwMzJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="600" height="600" loading="lazy" alt="Una terapeuta toma notas durante una conversación">
+        <img class="s3" src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8bWFzc2FnZSUyMHRoZXJhcHklMjB3ZWxsbmVzc3xlbnwxfDB8fHwxNzk2Mjg1MDMzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="600" height="600" loading="lazy" alt="Detalle de un masaje relajante en la espalda">
+      </div>
+      <p class="strip-cap">Así se vive: conversación, calma y cuidado. Fotografías ilustrativas.</p>
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section class="sec" id="ubicacion">
+    <div class="wrap">
+      <div class="sec-head rev">
+        <p class="eyebrow">Ubicación y horario</p>
+        <h2>Sobre Calzada de la Hacienda, en Ojo de Agua</h2>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-card rev">
+          <div class="loc-row">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <div><h3>Dirección</h3><p>Av. Calzada de la Hacienda Mz 94 Lt 2 (entre Fresas y Limones), Col. Ojo de Agua, Tecámac, Edo. Méx., C.P. 55770</p></div>
+          </div>
+          <div class="loc-row">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+            <div style="flex:1"><h3>Horario</h3>
+              <p class="hours"><span>Lunes a sábado</span><b>9:00 – 19:00</b></p>
+              <p class="hours"><span>Domingo</span><span>Cerrado</span></p>
+            </div>
+          </div>
+          <div class="loc-row">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.3a10 10 0 0 0 6.7 6.7L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A15.5 15.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>
+            <div><h3>Contacto</h3><p>WhatsApp: <a href="https://wa.me/525540212623" target="_blank" rel="noopener">55 4021 2623</a><br>Teléfono: <a href="tel:+525591319890">55 9131 9890</a></p></div>
+          </div>
+          <div class="loc-row">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/></svg>
+            <div><h3>Otra sede</h3><p>Psicosmart también tiene sede en Tecámac.</p></div>
+          </div>
+          <div class="loc-btns">
+            <a class="btn btn-pri btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Psicosmart%20Ojo%20de%20Agua%20Tec%C3%A1mac" target="_blank" rel="noopener">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 4l2.5 5.2 5.5.7-4 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4-3.9 5.5-.7z"/></svg>
+              Ver opiniones en Google
+            </a>
+            <a class="btn btn-sec btn-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.%20Calzada%20de%20la%20Hacienda%20Mz%2094%20Lt%202%2C%20Ojo%20de%20Agua%2C%20Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico%2055770" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+        </div>
+        <div class="map rev">
+          <iframe title="Mapa de Psicosmart Ojo de Agua" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.%20Calzada%20de%20la%20Hacienda%20Mz%2094%20Lt%202%2C%20Ojo%20de%20Agua%2C%20Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico%2055770&amp;z=16&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section class="close">
+    <div class="wrap">
+      <div class="close-box rev">
+        <p class="eyebrow">Informes y citas</p>
+        <h2>Cuando estés listo, <em>aquí te escuchamos</em>.</h2>
+        <p>Escríbenos sin compromiso. Te respondemos tus dudas y te ayudamos a encontrar un horario de lunes a sábado.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-pri" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20para%20agendar%20una%20cita%20en%20Psicosmart%20Ojo%20de%20Agua." target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <a class="btn btn-sec" href="tel:+525591319890">Llamar al 55 9131 9890</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#inicio">
+          <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+          <span class="brand-name">Psicosmart Ojo de Agua<small>Clínica Psicológica y Holística CECAP A.C.</small></span>
+        </a>
+        <p style="margin-top:16px;max-width:36ch">Terapia psicológica e infantil, terapias complementarias y diplomados presenciales en Ojo de Agua, Tecámac.</p>
+      </div>
+      <div>
+        <h4>Visítanos</h4>
+        <p>Av. Calzada de la Hacienda Mz 94 Lt 2, entre Fresas y Limones, Col. Ojo de Agua, Tecámac, Edo. Méx., C.P. 55770</p>
+        <p style="margin-top:8px">Lunes a sábado, 9:00 a 19:00</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/525540212623" target="_blank" rel="noopener">55 4021 2623</a></li>
+          <li>Teléfono: <a href="tel:+525591319890">55 9131 9890</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>Fotografías ilustrativas de <a href="https://unsplash.com/@silverkblack?utm_source=fixa_demos&amp;utm_medium=referral">Vitaly Gariev</a>, <a href="https://unsplash.com/@hypernature?utm_source=fixa_demos&amp;utm_medium=referral">Maximilian Bungart</a>, <a href="https://unsplash.com/@heftiba?utm_source=fixa_demos&amp;utm_medium=referral">Toa Heftiba</a> y <a href="https://unsplash.com/@thlt_lcx?utm_source=fixa_demos&amp;utm_medium=referral">THLT LCX</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+      <p>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-sec" href="tel:+525591319890">
+    <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4-2 1.3a10 10 0 0 0 6.7 6.7L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A15.5 15.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>
+    Llamar
+  </a>
+  <a class="btn btn-wa" href="https://wa.me/525540212623?text=Hola%2C%20quisiera%20informes%20para%20agendar%20una%20cita%20en%20Psicosmart%20Ojo%20de%20Agua." target="_blank" rel="noopener">
+    <svg class="ico" viewBox="0 0 24 24"><path d="M4.5 19.5l1.1-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.3 1.6 1.9 3.6 3.9 4.6l1.1-1 1.6.8c-.2 1-1 1.6-2 1.4-2.5-.5-5.1-3-5.6-5.6-.2-1 .4-1.8 1.4-2l.8 1.6z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rev');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
