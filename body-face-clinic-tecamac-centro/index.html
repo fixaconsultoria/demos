@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<!--
+  MINI MANUAL DE MARCA · Body & Face Clinic, Clínica Especialista en Medicina Estética (propuesta FixA)
+  Concepto: "precisión con luz suave": una sala de valoración en penumbra, con un solo destello champán.
+  Líneas finas y numeración como ficha clínica; nada de brillos ni excesos.
+  Paleta:
+    grafito #141B22 (fondo oscuro / texto) · niebla #EEF1F2 (fondo claro) · pizarra #4C5A63 (texto secundario)
+    champán #CDB27A (acento y botones, con texto grafito 8.9:1) · salvia gris #9DB0AF (líneas y detalles)
+  Tipografía: "Gilda Display" (marca y titulares) + "Raleway" (texto).
+  Logotipo: hueco punteado "Tu logo" en champán, cuadrado con radio 2px, junto al nombre (encabezado y pie).
+  Favicon: inicial "B" en grafito. Íconos: SVG lineales, trazo 1.3, extremos redondeados.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body &amp; Face Clinic · Medicina estética en Tecámac Centro</title>
+<meta name="description" content="Clínica especialista en medicina estética en Plaza Elit, Tecámac Centro: MiniLipo 360, lipotransferencia, bótox, rellenos, rinomodelación y perfilado facial. Agende su valoración por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Body &amp; Face Clinic · Tecámac Centro">
+<meta property="og:description" content="Medicina estética facial y corporal en Tecámac. Agende su valoración por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1670201203208-055d6d79db4a?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8aHlhbHVyb25pYyUyMGZhY2lhbCUyMGNvbnRvdXJpbmd8ZW58MXwwfHx8MTc5NjM3MTk5OXww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141B22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23141B22'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23CDB27A' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --grafito:#141B22; --grafito-2:#1E2831; --niebla:#EEF1F2; --pizarra:#4C5A63; --champan:#CDB27A; --champan-2:#E2CC98;
+  --salvia:#9DB0AF; --linea:#D3DBDC; --blanco:#fff;
+  --titulo:"Gilda Display",Georgia,serif; --texto:"Raleway",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texto);background:var(--niebla);color:var(--grafito);font-size:17px;line-height:1.65;overflow-x:hidden;padding-bottom:74px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.1}
+h2{font-size:clamp(2rem,5.6vw,3.1rem)}
+.aviso{background:#0B1015;color:#D9DFE2;font-size:.8rem;text-align:center;padding:8px 16px}
+.aviso a{color:var(--champan);font-weight:600}
+header.top{position:sticky;top:0;z-index:20;background:rgba(20,27,34,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(205,178,122,.25)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:70px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-hueco{width:46px;height:46px;border:1.5px dashed var(--champan);border-radius:2px;display:grid;place-items:center;font-size:.6rem;font-weight:600;color:var(--champan);text-align:center;line-height:1.05;flex:none}
+.marca b{font-family:var(--titulo);font-weight:400;font-size:1.3rem;display:block;line-height:1}
+.marca small{font-size:.72rem;color:#AEB9BE;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:2px;padding:14px 22px;font-size:.98rem;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;cursor:pointer}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-champan{background:var(--champan);color:var(--grafito)}
+.btn-champan:hover{background:var(--champan-2)}
+.btn-linea{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-linea:hover{border-color:var(--champan);color:var(--champan)}
+.btn-oscuro{background:var(--grafito);color:#fff}
+.btn-oscuro:hover{background:var(--grafito-2);color:var(--champan)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--champan);outline-offset:3px}
+.top .btn{padding:10px 16px;font-size:.9rem}
+@media(max-width:620px){.top .btn span{display:none}.top .btn{padding:10px}}
+/* Hero */
+.hero{background:var(--grafito);color:#fff;position:relative;overflow:hidden}
+.hero-foto{position:relative;height:56vh;min-height:330px}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,27,34,0) 45%,var(--grafito) 100%)}
+.hero-texto{position:relative;padding:4px 0 56px}
+.hero .linea{display:flex;align-items:center;gap:12px;color:var(--champan);font-size:.9rem;font-weight:500}
+.hero .linea::before{content:"";width:36px;height:1px;background:var(--champan)}
+.hero h1{font-size:clamp(2.5rem,9.4vw,4.6rem);margin:14px 0 16px;max-width:640px}
+.hero p.sub{color:#C5CED2;max-width:500px;font-size:1.06rem}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(min-width:920px){
+  .hero{min-height:640px;display:flex;align-items:center}
+  .hero-foto{position:absolute;inset:0 0 0 42%;height:auto}
+  .hero-foto::after{background:linear-gradient(90deg,var(--grafito) 0%,rgba(20,27,34,.35) 30%,rgba(20,27,34,0) 60%)}
+  .hero-texto{padding:80px 0}
+}
+.ficha{background:var(--grafito-2);color:#D6DDE0;border-top:1px solid rgba(205,178,122,.25)}
+.ficha .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.ficha div{padding:18px 0;display:flex;gap:12px;align-items:center;border-bottom:1px solid rgba(255,255,255,.08)}
+.ficha svg{width:24px;height:24px;color:var(--champan);flex:none}
+.ficha b{color:#fff;font-weight:600;display:block;font-size:.95rem}
+.ficha small{font-size:.85rem}
+section{padding:80px 0}
+.intro{max-width:640px;margin-bottom:38px}
+.intro p{color:var(--pizarra);margin-top:12px}
+.num{font-family:var(--titulo);color:var(--champan);font-size:1rem}
+/* Carta de tratamientos */
+.carta{border-top:1px solid var(--linea)}
+.trat{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--linea);align-items:center}
+.trat img{width:96px;height:96px;object-fit:cover;border-radius:2px}
+.trat h3{font-size:1.5rem}
+.trat p{color:var(--pizarra);font-size:.95rem}
+.trat .btn{grid-column:1/-1;justify-self:start;padding:10px 18px;font-size:.92rem}
+@media(min-width:760px){.trat{grid-template-columns:40px 120px 1fr auto;gap:24px}.trat img{width:120px;height:90px}.trat .btn{grid-column:auto}}
+.trat .num{display:none}
+@media(min-width:760px){.trat .num{display:block}}
+/* Rostro y cuerpo */
+.areas{display:grid;gap:18px}
+.area{position:relative;min-height:380px;border-radius:2px;overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,27,34,0) 30%,rgba(20,27,34,.88) 100%)}
+.area div{position:relative;z-index:1;padding:24px}
+.area h3{font-size:2rem}
+.area p{color:#D6DDE0;font-size:.95rem}
+@media(min-width:860px){.areas{grid-template-columns:1fr 1fr}.area{min-height:460px}}
+/* Valoración */
+.val{background:var(--grafito);color:#fff}
+.val .intro p{color:#C5CED2}
+.pasos{display:grid;gap:0}
+.paso{padding:24px 0;border-top:1px solid rgba(205,178,122,.35)}
+.paso h3{font-size:1.5rem;margin:6px 0}
+.paso p{color:#C5CED2;font-size:.96rem;max-width:340px}
+@media(min-width:860px){.pasos{grid-template-columns:repeat(3,1fr);gap:36px}}
+/* Franja de fotos */
+.franja{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.franja img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px}
+@media(min-width:860px){.franja{grid-template-columns:1.4fr 1fr 1fr}.franja img{aspect-ratio:4/5}.franja img:first-child{aspect-ratio:auto;height:100%}}
+.nota{font-size:.85rem;color:var(--pizarra);margin-top:10px}
+/* Ubicación */
+.ubic{display:grid;gap:26px}
+.ubic iframe{width:100%;height:360px;border:0;border-radius:2px;filter:grayscale(.35)}
+.dato{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--linea)}
+.dato svg{width:22px;height:22px;color:var(--grafito);flex:none;margin-top:3px}
+.ubic .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ubic .btn-linea{border-color:var(--grafito);color:var(--grafito)}
+.ubic .btn-linea:hover{background:var(--grafito);color:#fff}
+@media(min-width:860px){.ubic{grid-template-columns:1fr 1.15fr;align-items:center;gap:56px}}
+.cierre{background:var(--grafito);color:#fff;text-align:center;padding:90px 0}
+.cierre h2{max-width:720px;margin:0 auto 14px}
+.cierre p{color:#C5CED2;max-width:520px;margin:0 auto 26px}
+footer{background:#0B1015;color:#AEB9BE;padding:44px 0 30px;font-size:.92rem}
+footer .marca b{color:#fff}
+footer .fila{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center;margin-bottom:22px}
+footer small{display:block;font-size:.78rem;opacity:.9;margin-top:8px}
+footer a{color:#fff}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px;background:var(--grafito);border-top:1px solid rgba(205,178,122,.35)}
+.barra .btn{padding:12px 10px}
+@media(min-width:920px){.barra{display:none}body{padding-bottom:0}}
+.rev{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rev.ver{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Body and Face Clinic, inicio">
+      <span class="logo-hueco">Tu<br>logo</span>
+      <span><b>Body &amp; Face Clinic</b><small>Medicina estética · Tecámac</small></span>
+    </a>
+    <a class="btn btn-champan" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n." aria-label="Agendar valoración por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg><span>Agendar valoración</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="hero-foto"><img src="https://images.unsplash.com/photo-1670201203208-055d6d79db4a?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8aHlhbHVyb25pYyUyMGZhY2lhbCUyMGNvbnRvdXJpbmd8ZW58MXwwfHx8MTc5NjM3MTk5OXww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&h=1200&crop=entropy" width="1600" height="1200" alt="Mujer tocando su rostro con piel luminosa" fetchpriority="high"></div>
+  <div class="wrap hero-texto">
+    <span class="linea">Clínica especialista en medicina estética</span>
+    <h1>Resultados naturales, con criterio médico</h1>
+    <p class="sub">Tratamientos faciales y corporales en Plaza Elit, Tecámac Centro, Estado de México. Todo empieza con una valoración.</p>
+    <div class="acciones">
+      <a class="btn btn-champan" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n.">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg>
+        Agendar valoración por WhatsApp</a>
+      <a class="btn btn-linea" href="#tratamientos">Ver tratamientos</a>
+    </div>
+  </div>
+</section>
+<div class="ficha">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Plaza Elit, Tecámac Centro</b><small>Calle 5 de Febrero 123</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Lunes a sábado</b><small>9:00 a 20:00 h</small></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/></svg><span><b>WhatsApp</b><small>55 8530 1025</small></span></div>
+  </div>
+</div>
+
+<section id="tratamientos">
+  <div class="wrap">
+    <div class="intro rev">
+      <h2>Tratamientos</h2>
+      <p>Cada procedimiento se indica después de valorarle. Pregunte precio, duración y promociones del mes por WhatsApp.</p>
+    </div>
+    <div class="carta">
+      <div class="trat rev"><span class="num">01</span><img src="https://images.unsplash.com/photo-1761819922058-d15028ed9817?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8Ym9keSUyMGNvbnRvdXJpbmclMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjM3MTk1NHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Tratamiento corporal en abdomen con equipo y gel"><div><h3>MiniLipo 360</h3><p>Procedimiento corporal para moldear abdomen, espalda y contorno.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20la%20MiniLipo%20360%3F">Preguntar precio</a></div>
+      <div class="trat rev"><span class="num">02</span><img src="https://images.unsplash.com/photo-1717500251557-65d384bec73b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8Ym9keSUyMGNvbnRvdXJpbmclMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjM3MTk1NHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Especialista aplicando un tratamiento con equipo en la pierna de una paciente"><div><h3>Lipotransferencia de glúteos</h3><p>Se usa grasa propia para dar volumen y forma a los glúteos.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20informes%20de%20lipotransferencia%20de%20gl%C3%BAteos.">Preguntar precio</a></div>
+      <div class="trat rev"><span class="num">03</span><img src="https://images.unsplash.com/photo-1667513149021-ebbde2c416bd?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8Ym90b3glMjBpbmplY3Rpb24lMjBmYWNlfGVufDF8MHx8fDE3OTYzNzE5NTR8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Especialista con bata y guantes mostrando una jeringa"><div><h3>Bótox</h3><p>Suaviza líneas de expresión en frente, entrecejo y patas de gallo.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20la%20aplicaci%C3%B3n%20de%20b%C3%B3tox%3F">Preguntar precio</a></div>
+      <div class="trat rev"><span class="num">04</span><img src="https://images.unsplash.com/photo-1598300188904-6287d52746ad?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8Ym90b3glMjBpbmplY3Rpb24lMjBmYWNlfGVufDF8MHx8fDE3OTYzNzE5NTR8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Aplicación con aguja fina en el contorno de los labios"><div><h3>Rellenos con ácido hialurónico</h3><p>Labios, ojeras y pómulos; también rinomodelación sin cirugía.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20informes%20de%20rellenos%20con%20%C3%A1cido%20hialur%C3%B3nico.">Preguntar precio</a></div>
+      <div class="trat rev"><span class="num">05</span><img src="https://images.unsplash.com/photo-1598300195951-8667fec6f769?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Nnx8Ym9keSUyMGNvbnRvdXJpbmclMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjM3MTk1NHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Equipo de radiofrecuencia sobre la piel"><div><h3>Perfilado facial</h3><p>Con láser o con ácido hialurónico, para definir mandíbula y papada.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20el%20perfilado%20facial%3F">Preguntar precio</a></div>
+      <div class="trat rev"><span class="num">06</span><img src="https://images.unsplash.com/photo-1606878862321-cef047940a0c?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8aHlhbHVyb25pYyUyMGZhY2lhbCUyMGNvbnRvdXJpbmd8ZW58MXwwfHx8MTc5NjM3MTk5OXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=600" width="900" height="600" loading="lazy" alt="Brocha aplicando un producto sobre la piel del rostro"><div><h3>Bioplastia</h3><p>Pregunte en qué zonas se aplica y si es para usted.</p></div><a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20informes%20de%20bioplastia.">Preguntar precio</a></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap areas">
+    <div class="area rev"><img src="https://images.unsplash.com/photo-1746017062285-13c77e29fc25?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8Ym90b3glMjBpbmplY3Rpb24lMjBmYWNlfGVufDF8MHx8fDE3OTYzNzE5NTR8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=1000" width="900" height="1000" loading="lazy" alt="Aplicación de relleno en labios"><div><span class="num">Rostro</span><h3>Armonía, no exceso</h3><p>Bótox, rellenos, rinomodelación y perfilado para verse descansada y natural.</p></div></div>
+    <div class="area rev"><img src="https://images.unsplash.com/photo-1761819922058-d15028ed9817?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8Ym9keSUyMGNvbnRvdXJpbmclMjB0cmVhdG1lbnR8ZW58MXwwfHx8MTc5NjM3MTk1NHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=1000" width="900" height="1000" loading="lazy" alt="Tratamiento corporal en abdomen con equipo"><div><span class="num">Cuerpo</span><h3>Contorno definido</h3><p>MiniLipo 360 y lipotransferencia para moldear con un plan a su medida.</p></div></div>
+  </div>
+</section>
+
+<section class="val">
+  <div class="wrap">
+    <div class="intro rev">
+      <h2>Así es su valoración</h2>
+      <p>Antes de cualquier procedimiento se revisa qué quiere lograr y qué le conviene.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso rev"><span class="num">01</span><h3>Escriba por WhatsApp</h3><p>Cuéntenos qué zona le interesa y elija día y hora.</p></div>
+      <div class="paso rev"><span class="num">02</span><h3>Valoración en clínica</h3><p>Se revisa su caso y se resuelven sus dudas con calma.</p></div>
+      <div class="paso rev"><span class="num">03</span><h3>Plan y cuidados</h3><p>Recibe la propuesta de tratamiento y las indicaciones antes y después.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap ubic">
+    <div class="rev">
+      <h2>Visítenos en Tecámac Centro</h2>
+      <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>Calle 5 de Febrero 123–125, Plaza Elit, Tecámac Centro, Estado de México, C.P. 55740.</p></div>
+      <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p>Lunes a sábado de 9:00 a 20:00 h.</p></div>
+      <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg><p>Tel. fijo 55 5934 4203 · WhatsApp 55 8530 1025. También ofrecen odontología.</p></div>
+      <div class="acciones">
+        <a class="btn btn-oscuro" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n.">WhatsApp</a>
+        <a class="btn btn-linea" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Especialista%20en%20Medicina%20Est%C3%A9tica%20Plaza%20Elit%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+      </div>
+    </div>
+    <iframe class="rev" title="Mapa: Calle 5 de Febrero 123, Tecámac Centro" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle%205%20de%20Febrero%20123%2C%20Tec%C3%A1mac%20Centro%2C%20Estado%20de%20M%C3%A9xico%2055740&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>Su valoración es el primer paso</h2>
+    <p>Escríbanos qué le gustaría mejorar y le damos horario en Tecámac Centro.</p>
+    <a class="btn btn-champan" href="https://wa.me/525585301025?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20tienen%3F">Agendar por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fila">
+      <span class="marca"><span class="logo-hueco">Tu<br>logo</span><span><b>Body &amp; Face Clinic</b><small>Clínica Especialista en Medicina Estética</small></span></span>
+      <span>WhatsApp <a href="https://wa.me/525585301025">55 8530 1025</a> · Tel. <a href="tel:+525559344203">55 5934 4203</a></span>
+    </div>
+    <p>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+    <small>Fotografías ilustrativas de <a href="https://unsplash.com/@lvjart?utm_source=fixa_demos&amp;utm_medium=referral">Laura Jaeger</a>, <a href="https://unsplash.com/@miinrad?utm_source=fixa_demos&amp;utm_medium=referral">Mina Rad</a>, <a href="https://unsplash.com/@patientperfect?utm_source=fixa_demos&amp;utm_medium=referral">Patient Perfect</a>, <a href="https://unsplash.com/@sammoghadam?utm_source=fixa_demos&amp;utm_medium=referral">Sam Moghadam</a>, <a href="https://unsplash.com/@melanfolia?utm_source=fixa_demos&amp;utm_medium=referral">melanfolia меланфолія</a>, <a href="https://unsplash.com/@ahmetkurt?utm_source=fixa_demos&amp;utm_medium=referral">Ahmet Kurt</a>, <a href="https://unsplash.com/@gordova_photo?utm_source=fixa_demos&amp;utm_medium=referral">Daria Gordova</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido">
+  <a class="btn btn-linea" href="tel:+525559344203">Llamar</a>
+  <a class="btn btn-champan" href="https://wa.me/525585301025?text=Hola%2C%20quiero%20informes.">WhatsApp</a>
+</nav>
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('ver')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ver');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

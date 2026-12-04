@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<!--
+  MINI MANUAL DE MARCA · Nutriólogo Armando Esparza (propuesta FixA)
+  Concepto: "la transformación por etapas": energía de entrenamiento y plato bien armado.
+  Todo se lee como un plan en marcha: pasos numerados, cortes diagonales que empujan hacia adelante.
+  Paleta:
+    hoja clara #F4F7F0 (fondo) · tinta #13201A (texto) · verde hoja #1D6843 (primario, texto blanco 6.5:1)
+    verde profundo #134A2F (hover/secciones) · mandarina #F59A4B (acento, solo con texto tinta 7.9:1) · lima suave #DCEFC8 (superficies)
+  Tipografía: "Kanit" (marca y titulares, atlética) + "Asap" (texto).
+  Logotipo: hueco punteado "Tu logo" verde hoja, radio 10px, junto al nombre (encabezado y pie).
+  Favicon: inicial "A" en verde hoja. Íconos: SVG lineales, trazo 1.8, extremos redondeados.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutriólogo Armando Esparza · Nutrición en Tecámac</title>
+<meta name="description" content="Asesoría nutricional, estética corporal y farmacología deportiva en Tecámac, Edo. Méx. Consulta en línea o presencial. Agende por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Nutriólogo Armando Esparza · Tecámac">
+<meta property="og:description" content="Planes de alimentación con acompañamiento paso a paso, en línea o presencial. Agende por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMG1lYWwlMjBib3dsfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1D6843">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D6843'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Asap:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#F4F7F0; --tinta:#13201A; --suave:#44544B; --verde:#1D6843; --verde-2:#134A2F;
+  --mandarina:#F59A4B; --lima:#DCEFC8; --linea:#CBD8C6; --blanco:#fff;
+  --display:"Kanit",system-ui,sans-serif; --texto:"Asap",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:17px;line-height:1.6;overflow-x:hidden;padding-bottom:74px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,5.2vw,2.9rem)}
+.aviso{background:var(--tinta);color:#E7EFE4;font-size:.8rem;text-align:center;padding:8px 16px}
+.aviso a{color:var(--mandarina);font-weight:600}
+/* Encabezado */
+header.top{position:sticky;top:0;z-index:20;background:rgba(244,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-hueco{width:46px;height:46px;border:2px dashed var(--verde);border-radius:10px;display:grid;place-items:center;font-size:.6rem;font-weight:600;color:var(--verde);text-align:center;line-height:1.05;flex:none;background:rgba(220,239,200,.45)}
+.marca b{font-family:var(--display);font-weight:600;font-size:1.06rem;line-height:1.05;display:block}
+.marca small{font-size:.76rem;color:var(--suave)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:1rem;border:2px solid transparent;transition:background .2s,transform .2s,box-shadow .2s;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-verde{background:var(--verde);color:#fff}
+.btn-verde:hover{background:var(--verde-2);transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(19,74,47,.7)}
+.btn-borde{border-color:var(--tinta);color:var(--tinta);background:transparent}
+.btn-borde:hover{background:var(--tinta);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--mandarina);outline-offset:3px}
+.top .btn{padding:10px 16px;font-size:.92rem}
+@media(max-width:620px){.top .btn span{display:none}.top .btn{padding:10px}}
+/* Hero */
+.hero{position:relative;padding:34px 0 0}
+.hero-grid{display:grid;gap:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--lima);color:var(--verde-2);font-weight:600;font-size:.86rem;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(2.4rem,9vw,4.4rem);margin:14px 0 14px}
+.hero h1 em{font-style:normal;color:var(--verde);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--mandarina);z-index:-1;border-radius:4px;opacity:.85}
+.hero p.sub{font-size:1.1rem;color:var(--suave);max-width:520px}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.hero-foto{position:relative;min-height:360px}
+.hero-foto img{width:100%;height:100%;min-height:360px;object-fit:cover;clip-path:polygon(0 0,100% 0,100% 100%,12% 100%);border-radius:0 var(--r) var(--r) 0}
+.plan-card{position:absolute;left:0;bottom:22px;background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px -20px rgba(19,32,26,.45);width:min(270px,78%)}
+.plan-card b{font-family:var(--display);font-weight:600;display:block;margin-bottom:6px}
+.plan-card ol{list-style:none;display:grid;gap:6px;font-size:.9rem}
+.plan-card li{display:flex;gap:8px;align-items:center}
+.plan-card li i{width:20px;height:20px;border-radius:50%;background:var(--lima);color:var(--verde-2);font-style:normal;font-size:.74rem;font-weight:700;display:grid;place-items:center;flex:none}
+.plan-card li.ok i{background:var(--verde);color:#fff}
+@media(min-width:900px){
+  .hero{padding-top:56px}
+  .hero-grid{grid-template-columns:1.05fr 1fr;align-items:stretch}
+  .hero-texto{padding:30px 0 70px}
+  .hero-foto{min-height:540px;margin-right:calc((100vw - min(1160px,100vw - 32px))/-2)}
+  .hero-foto img{border-radius:0;min-height:540px}
+  .plan-card{left:-34px;bottom:48px}
+}
+/* Franja de datos */
+.franja{background:var(--verde-2);color:#EAF3E6;margin-top:0}
+.franja .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0}
+.franja div.it{display:flex;gap:12px;align-items:center;padding:18px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+.franja svg{width:26px;height:26px;color:var(--mandarina);flex:none}
+.franja b{display:block;font-family:var(--display);font-weight:500}
+.franja small{opacity:.8}
+section{padding:72px 0}
+.intro{max-width:640px;margin-bottom:34px}
+.intro p{color:var(--suave);margin-top:12px}
+/* Servicios */
+.servicios{display:grid;gap:22px}
+.serv{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--linea);transition:transform .25s,box-shadow .25s}
+.serv:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(19,32,26,.55)}
+.serv img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.serv .cuerpo{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.serv h3{font-size:1.4rem}
+.serv p{color:var(--suave);flex:1}
+.serv .btn{align-self:flex-start;padding:10px 18px;font-size:.94rem}
+@media(min-width:760px){.servicios{grid-template-columns:repeat(3,1fr)}}
+/* Pasos */
+.pasos-sec{background:var(--lima)}
+.pasos{display:grid;gap:16px;counter-reset:p}
+.paso{background:var(--fondo);border-radius:var(--r);padding:22px;position:relative;clip-path:polygon(0 0,94% 0,100% 50%,94% 100%,0 100%)}
+.paso .n{font-family:var(--display);font-weight:700;font-size:2.6rem;color:var(--verde);line-height:1}
+.paso h3{font-size:1.2rem;margin:8px 0 6px}
+.paso p{color:var(--suave);font-size:.96rem;padding-right:18px}
+@media(min-width:860px){.pasos{grid-template-columns:repeat(4,1fr);gap:8px}}
+/* Modalidad */
+.modal{display:grid;gap:22px;align-items:center}
+.modal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.dos{display:grid;gap:14px;margin-top:22px}
+.dos div{border-left:4px solid var(--mandarina);background:#fff;border-radius:0 12px 12px 0;padding:14px 16px}
+.dos b{font-family:var(--display);font-weight:600;font-size:1.1rem;display:flex;gap:8px;align-items:center}
+.dos svg{width:22px;height:22px;color:var(--verde)}
+.dos p{color:var(--suave);font-size:.95rem}
+@media(min-width:860px){.modal{grid-template-columns:1fr 1fr;gap:48px}.dos{grid-template-columns:1fr 1fr}}
+/* Galería */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.galeria img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.galeria img:first-child{grid-column:span 2;aspect-ratio:16/9}
+@media(min-width:860px){.galeria{grid-template-columns:2fr 1fr 1fr}.galeria img:first-child{grid-column:auto;aspect-ratio:4/3}.galeria img{aspect-ratio:3/4}}
+.galeria-nota{font-size:.85rem;color:var(--suave);margin-top:10px}
+/* Ubicación */
+.ubic{display:grid;gap:24px}
+.ubic iframe{width:100%;height:340px;border:0;border-radius:var(--r)}
+.datos{display:grid;gap:14px}
+.datos div{display:flex;gap:12px}
+.datos svg{width:24px;height:24px;color:var(--verde);flex:none;margin-top:2px}
+.datos .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+@media(min-width:860px){.ubic{grid-template-columns:1fr 1.2fr;align-items:center}}
+/* Cierre */
+.cierre{background:var(--verde);color:#fff;text-align:center;clip-path:polygon(0 6%,100% 0,100% 100%,0 100%);padding:96px 0 80px}
+.cierre h2{max-width:700px;margin:0 auto 14px}
+.cierre p{opacity:.9;max-width:560px;margin:0 auto 26px}
+.cierre .btn{background:var(--mandarina);color:var(--tinta)}
+.cierre .btn:hover{background:#fff}
+footer{background:var(--tinta);color:#C9D6CD;padding:44px 0 30px;font-size:.92rem}
+footer .marca b{color:#fff}
+footer .logo-hueco{border-color:#8FC4A3;color:#8FC4A3;background:transparent}
+footer .fila{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center;margin-bottom:22px}
+footer small{display:block;font-size:.78rem;opacity:.85;margin-top:8px}
+footer a{color:#fff}
+/* Barra móvil */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid var(--linea)}
+.barra .btn{padding:12px 10px;font-size:.95rem}
+@media(min-width:900px){.barra{display:none}body{padding-bottom:0}}
+/* Animación */
+.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rev.ver{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}.serv,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Nutriólogo Armando Esparza, inicio">
+      <span class="logo-hueco">Tu<br>logo</span>
+      <span><b>Armando Esparza</b><small>Nutriólogo · Tecámac</small></span>
+    </a>
+    <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20informes%20para%20empezar%20mi%20plan%20de%20nutrici%C3%B3n." aria-label="Escribir por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg><span>Agendar</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div class="hero-texto">
+      <span class="chip">Consulta en línea o presencial</span>
+      <h1>Su cambio, <em>paso a paso</em>, con un plan hecho para usted</h1>
+      <p class="sub">Asesoría nutricional, estética corporal y farmacología deportiva en Tecámac, Estado de México. Empiece con un mensaje.</p>
+      <div class="acciones">
+        <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20agendar%20mi%20primera%20consulta%20de%20nutrici%C3%B3n.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg>
+          Agendar por WhatsApp</a>
+        <a class="btn btn-borde" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8aGVhbHRoeSUyMG1lYWwlMjBib3dsfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&h=1300&crop=entropy" width="1600" height="1300" alt="Platos con ensaladas, verduras frescas y aguacate sobre una mesa blanca" fetchpriority="high">
+      <div class="plan-card" aria-hidden="true">
+        <b>Su plan, por etapas</b>
+        <ol>
+          <li class="ok"><i>1</i>Valoración y objetivos</li>
+          <li class="ok"><i>2</i>Plan de alimentación</li>
+          <li><i>3</i>Seguimiento y ajustes</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="franja">
+  <div class="wrap">
+    <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>Tecámac, Edo. Méx.</b><small>Calle Prof. Carlos Hank González 102</small></span></div>
+    <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><b>También en línea</b><small>Consulta desde su casa</small></span></div>
+    <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/></svg><span><b>Citas por WhatsApp</b><small>55 4699 7647</small></span></div>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="intro rev">
+      <h2>Lo que puede trabajar con él</h2>
+      <p>Cada plan se arma según su objetivo, su rutina y lo que de verdad come en casa. Pregunte precios y disponibilidad directo por WhatsApp.</p>
+    </div>
+    <div class="servicios">
+      <article class="serv rev">
+        <img src="https://images.unsplash.com/photo-1675270360889-2c850358e364?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8bnV0cml0aW9uaXN0JTIwY29uc3VsdGF0aW9ufGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=560" width="900" height="560" loading="lazy" alt="Nutrióloga escribiendo un plan junto a un plato de fruta">
+        <div class="cuerpo">
+          <h3>Asesoría nutricional</h3>
+          <p>Plan de alimentación personalizado para bajar de peso, ganar masa muscular o comer mejor, con acompañamiento paso a paso.</p>
+          <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20la%20asesor%C3%ADa%20nutricional%3F">Preguntar precio</a>
+        </div>
+      </article>
+      <article class="serv rev">
+        <img src="https://images.unsplash.com/photo-1758875569612-94d5e0f1a35f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8Zml0bmVzcyUyMHdvbWFuJTIwdHJhaW5pbmclMjBneW18ZW58MXwwfHx8MTc5NjM3MTk0M3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=560" width="900" height="560" loading="lazy" alt="Personas entrenando con cuerdas de batalla en un gimnasio luminoso">
+        <div class="cuerpo">
+          <h3>Estética corporal</h3>
+          <p>Orientación para moldear y definir su figura combinando alimentación y entrenamiento, con metas claras y medibles.</p>
+          <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20informes%20de%20est%C3%A9tica%20corporal.">Preguntar precio</a>
+        </div>
+      </article>
+      <article class="serv rev">
+        <img src="https://images.unsplash.com/photo-1543353071-c953d88f7033?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8bWVhbCUyMHByZXAlMjBjb250YWluZXJzfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=560" width="900" height="560" loading="lazy" alt="Recipientes con comida preparada: garbanzos, arroz y aguacate">
+        <div class="cuerpo">
+          <h3>Farmacología deportiva</h3>
+          <p>Asesoría responsable para quien entrena: suplementación y estrategia de alimentación de acuerdo con su objetivo.</p>
+          <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20informes%20de%20asesor%C3%ADa%20en%20farmacolog%C3%ADa%20deportiva.">Preguntar precio</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pasos-sec">
+  <div class="wrap">
+    <div class="intro rev">
+      <h2>Cómo funciona</h2>
+      <p>Sin dietas de moda: un proceso claro para que sepa en qué etapa va y qué sigue.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso rev"><div class="n">01</div><h3>Escríbale</h3><p>Cuéntele su objetivo por WhatsApp y elijan día y modalidad.</p></div>
+      <div class="paso rev"><div class="n">02</div><h3>Valoración</h3><p>Revisan sus hábitos, horarios y punto de partida.</p></div>
+      <div class="paso rev"><div class="n">03</div><h3>Su plan</h3><p>Recibe un plan hecho para su rutina y sus gustos.</p></div>
+      <div class="paso rev"><div class="n">04</div><h3>Seguimiento</h3><p>Ajustes según su avance, hasta llegar a la meta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap modal">
+    <img class="rev" src="https://images.unsplash.com/photo-1758523417626-c0b174f7a536?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTB8fG51dHJpdGlvbmlzdCUyMGNvbnN1bHRhdGlvbnxlbnwxfDB8fHwxNzk2MzcxOTQzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=680" width="900" height="680" loading="lazy" alt="Pareja preparando comida saludable en la cocina de su casa">
+    <div class="rev">
+      <h2>En línea o en consultorio, usted elige</h2>
+      <p style="color:var(--suave);margin-top:12px">La agenda está abierta para ambas modalidades. Si es su primera vez, pregunte por la promoción para nuevos asesorados.</p>
+      <div class="dos">
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Presencial</b><p>En Tecámac, sobre Carlos Hank González, entre Guanajuato y Chihuahua.</p></div>
+        <div><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>En línea</b><p>Desde donde esté, con el mismo seguimiento.</p></div>
+      </div>
+      <a class="btn btn-verde" style="margin-top:22px" href="https://wa.me/525546997647?text=Hola%2C%20%C2%BFqu%C3%A9%20promoci%C3%B3n%20tienen%20para%20nuevos%20asesorados%3F">Preguntar por la promoción</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="galeria rev">
+      <img src="https://images.unsplash.com/photo-1555243896-c709bfa0b564?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8aGVhbHRoeSUyMG1lYWwlMjBib3dsfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Tazón con salmón, arroz, edamames y algas">
+      <img src="https://images.unsplash.com/photo-1654923064926-be7e64267a31?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Nnx8aGVhbHRoeSUyMG1lYWwlMjBib3dsfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Tazón de fruta con fresas, moras y plátano">
+      <img src="https://images.unsplash.com/photo-1606858374191-c18040e98ad7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8bWVhbCUyMHByZXAlMjBjb250YWluZXJzfGVufDF8MHx8fDE3OTYzNzE5NDN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Comida preparada con salmón, quinoa y verduras de hoja">
+    </div>
+    <p class="galeria-nota">Así se vive un plan bien armado. Fotografías ilustrativas.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap ubic">
+    <div class="datos rev">
+      <h2>Dónde encontrarlo</h2>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>Calle Prof. Carlos Hank González 102, entre Calle Guanajuato y Calle Chihuahua, Tecámac, Estado de México, C.P. 55748.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p>Horario con cita. Pregunte disponibilidad por WhatsApp.</p></div>
+      <div class="acciones">
+        <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20agendar%20una%20cita.">WhatsApp</a>
+        <a class="btn btn-borde" href="https://www.google.com/maps/search/?api=1&query=Nutri%C3%B3logo%20Armando%20Esparza%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+      </div>
+    </div>
+    <iframe class="rev" title="Mapa: Calle Prof. Carlos Hank González 102, Tecámac" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle%20Prof.%20Carlos%20Hank%20Gonz%C3%A1lez%20102%2C%20Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico%2055748&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>La primera etapa empieza con un mensaje</h2>
+    <p>Escríbale su objetivo y le dice cómo arrancar, en línea o en Tecámac.</p>
+    <a class="btn" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20empezar%20mi%20plan.%20%C2%BFC%C3%B3mo%20le%20hago%3F">Empezar por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fila">
+      <span class="marca"><span class="logo-hueco">Tu<br>logo</span><span><b>Armando Esparza</b><small style="color:#C9D6CD">Nutriólogo · Tecámac</small></span></span>
+      <span>WhatsApp <a href="https://wa.me/525546997647">55 4699 7647</a> · Tel. <a href="tel:+525625801939">56 2580 1939</a></span>
+    </div>
+    <p>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+    <small>Fotografías ilustrativas de <a href="https://unsplash.com/@ellaolsson?utm_source=fixa_demos&amp;utm_medium=referral">Ella Olsson</a>, <a href="https://unsplash.com/@silverkblack?utm_source=fixa_demos&amp;utm_medium=referral">Vitaly Gariev</a>, <a href="https://unsplash.com/@beyzahzah?utm_source=fixa_demos&amp;utm_medium=referral">B Y G</a>, <a href="https://unsplash.com/@louishansel?utm_source=fixa_demos&amp;utm_medium=referral">Louis Hansel</a>, <a href="https://unsplash.com/@shootdelicious?utm_source=fixa_demos&amp;utm_medium=referral">Eiliv Aceron</a>, <a href="https://unsplash.com/@elloproducts?utm_source=fixa_demos&amp;utm_medium=referral">Ello</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</small>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contacto rápido">
+  <a class="btn btn-borde" href="tel:+525625801939">Llamar</a>
+  <a class="btn btn-verde" href="https://wa.me/525546997647?text=Hola%2C%20quiero%20informes%20de%20nutrici%C3%B3n.">WhatsApp</a>
+</nav>
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('ver')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ver');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

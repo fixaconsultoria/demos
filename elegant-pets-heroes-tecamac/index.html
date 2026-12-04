@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<!--
+  MINI MANUAL DE MARCA · Elegant Pet's, peluquería canina y felina (propuesta FixA)
+  Concepto: "el tocador del salón": un salón de belleza para mascotas, elegante y juguetón.
+  Fotos enmarcadas en arcos como espejos de tocador; bordes festoneados como toalla de salón.
+  Paleta:
+    rosa nube #FFF6F3 (fondo) · ciruela tinta #2A1A2B (texto) · ciruela #6A2C5B (primario, texto blanco 9.4:1)
+    rosa salón #F4B9C8 (acento/superficies, con texto ciruela) · menta #CDEBDF (detalles) · línea #EBDAE0
+  Tipografía: "Playfair Display" (marca y titulares) + "Cabin" (texto).
+  Logotipo: hueco punteado "Tu logo" en ciruela, forma de arco, junto al nombre (encabezado y pie).
+  Favicon: inicial "E" en ciruela. Íconos: SVG lineales, trazo 1.7, extremos redondeados.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elegant Pet's · Peluquería canina y felina en Los Héroes Tecámac</title>
+<meta name="description" content="Peluquería canina y felina en Los Héroes Tecámac, Ojo de Agua. Baño, corte y arreglo para perros y gatos. Pregunte precio y agende por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Elegant Pet's · Peluquería canina y felina">
+<meta property="og:description" content="Baño, corte y arreglo para perros y gatos en Los Héroes Tecámac. Agende por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZG9nJTIwZ3Jvb21lcnxlbnwxfDB8fHwxNzk2MzcxOTY0fDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6A2C5B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236A2C5B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Cabin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#FFF6F3; --tinta:#2A1A2B; --suave:#5B4A5A; --ciruela:#6A2C5B; --ciruela-2:#4F1F44;
+  --rosa:#F4B9C8; --rosa-2:#FBE3EA; --menta:#CDEBDF; --linea:#EBDAE0;
+  --titulo:"Playfair Display",Georgia,serif; --texto:"Cabin",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texto);background:var(--fondo);color:var(--tinta);font-size:17px;line-height:1.6;overflow-x:hidden;padding-bottom:74px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.12}
+h2{font-size:clamp(2rem,5.6vw,3rem)}
+h2 i,h1 i{font-style:italic;font-weight:600;color:var(--ciruela)}
+.aviso{background:var(--ciruela-2);color:#F7E6EE;font-size:.8rem;text-align:center;padding:8px 16px}
+.aviso a{color:#fff;font-weight:600}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,246,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:70px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-hueco{width:44px;height:50px;border:2px dashed var(--ciruela);border-radius:22px 22px 8px 8px;display:grid;place-items:center;font-size:.6rem;font-weight:600;color:var(--ciruela);text-align:center;line-height:1.05;flex:none;background:var(--rosa-2)}
+.marca b{font-family:var(--titulo);font-size:1.25rem;display:block;line-height:1}
+.marca small{font-size:.76rem;color:var(--suave)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:1rem;border:2px solid transparent;transition:background .2s,color .2s,transform .2s;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-ciruela{background:var(--ciruela);color:#fff}
+.btn-ciruela:hover{background:var(--ciruela-2);transform:translateY(-2px)}
+.btn-linea{border-color:var(--ciruela);color:var(--ciruela)}
+.btn-linea:hover{background:var(--ciruela);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+.top .btn{padding:10px 16px;font-size:.92rem}
+@media(max-width:620px){.top .btn span{display:none}.top .btn{padding:10px}}
+/* Hero */
+.hero{padding:34px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--rosa-2);right:-160px;top:-120px;z-index:-1}
+.hero-grid{display:grid;gap:30px;align-items:center}
+.estrellas{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--linea);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--ciruela)}
+.estrellas svg{width:16px;height:16px;fill:#E0A11B}
+.hero h1{font-size:clamp(2.4rem,9.4vw,4.3rem);margin:16px 0 14px}
+.hero p.sub{color:var(--suave);font-size:1.1rem;max-width:500px}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.arco{position:relative;justify-self:center;width:min(100%,440px)}
+.arco .marco{border-radius:220px 220px 22px 22px;overflow:hidden;border:10px solid #fff;box-shadow:0 30px 60px -36px rgba(74,28,64,.6);aspect-ratio:4/5}
+.arco .marco img{width:100%;height:100%;object-fit:cover}
+.arco .mini{position:absolute;width:38%;left:-3%;bottom:-6%;border-radius:999px;border:6px solid #fff;overflow:hidden;aspect-ratio:1;box-shadow:0 16px 30px -18px rgba(74,28,64,.6)}
+.arco .mini img{width:100%;height:100%;object-fit:cover}
+.arco .sello{position:absolute;right:-4%;top:12%;background:var(--menta);color:var(--ciruela-2);font-weight:600;font-size:.86rem;border-radius:999px;padding:10px 14px;transform:rotate(6deg)}
+@media(min-width:900px){.hero{padding:64px 0 90px}.hero-grid{grid-template-columns:1.1fr 1fr}}
+/* Festón */
+.feston{height:22px;background:radial-gradient(circle at 11px 0,transparent 11px,var(--ciruela) 11.5px) 0 0/22px 22px repeat-x}
+/* Menú de servicios */
+.menu-sec{background:var(--ciruela);color:#fff;padding:64px 0 76px}
+.menu-sec h2 i{color:var(--rosa)}
+.menu-sec .intro p{color:#EBD7E3}
+.intro{max-width:620px;margin-bottom:34px}
+.intro p{margin-top:12px;color:var(--suave)}
+.menu{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.2)}
+.item{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.item .ic{width:64px;height:64px;border-radius:50%;background:rgba(244,185,200,.18);display:grid;place-items:center}
+.item .ic svg{width:30px;height:30px;color:var(--rosa)}
+.item h3{font-size:1.35rem}
+.item p{color:#EBD7E3;font-size:.96rem}
+.item .btn{grid-column:2;justify-self:start;background:var(--rosa);color:var(--ciruela-2);padding:9px 16px;font-size:.92rem}
+.item .btn:hover{background:#fff}
+@media(min-width:860px){.menu{grid-template-columns:1fr 1fr;column-gap:48px}.item{grid-template-columns:64px 1fr auto}.item .btn{grid-column:auto}}
+/* Fotos con texto */
+.dupla{display:grid;gap:26px;align-items:center}
+.dupla .fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dupla .fotos img{border-radius:160px 160px 16px 16px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.dupla .fotos img:last-child{margin-top:40px}
+@media(min-width:900px){.dupla{grid-template-columns:1fr 1fr;gap:60px}}
+section{padding:76px 0}
+/* Visita */
+.visita{display:grid;gap:14px;margin-top:22px;counter-reset:v}
+.visita li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.visita li::before{counter-increment:v;content:counter(v);width:44px;height:44px;border-radius:50%;background:var(--rosa);color:var(--ciruela-2);display:grid;place-items:center;font-family:var(--titulo);font-weight:700;font-size:1.15rem}
+.visita b{display:block;font-size:1.05rem}
+.visita span{color:var(--suave);font-size:.96rem}
+/* Galería */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.galeria figure{border-radius:18px;overflow:hidden;position:relative}
+.galeria img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figure:first-child{grid-column:span 2}
+.galeria figure:first-child img{aspect-ratio:16/9}
+@media(min-width:860px){.galeria{grid-template-columns:2fr 1fr 1fr}.galeria figure:first-child{grid-column:auto}.galeria figure:first-child img,.galeria img{aspect-ratio:4/5}}
+.nota{font-size:.85rem;color:var(--suave);margin-top:10px}
+/* Canal */
+.canal{background:var(--menta);border-radius:28px;padding:30px 24px;display:grid;gap:16px;align-items:center}
+.canal h3{font-size:1.6rem}
+.canal p{color:var(--suave)}
+@media(min-width:860px){.canal{grid-template-columns:auto 1fr auto;padding:34px 40px;gap:28px}}
+.canal .ic{width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.canal .ic svg{width:32px;height:32px;color:var(--ciruela)}
+/* Ubicación */
+.ubic{display:grid;gap:24px}
+.ubic iframe{width:100%;height:360px;border:0;border-radius:200px 200px 20px 20px}
+.dato{display:flex;gap:12px;margin-top:14px}
+.dato svg{width:24px;height:24px;color:var(--ciruela);flex:none;margin-top:2px}
+.ubic .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media(min-width:860px){.ubic{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+.cierre{text-align:center;padding:84px 0;background:var(--rosa-2)}
+.cierre h2{max-width:720px;margin:0 auto 14px}
+.cierre p{color:var(--suave);max-width:540px;margin:0 auto 24px}
+footer{background:var(--tinta);color:#D9C8D4;padding:44px 0 30px;font-size:.92rem}
+footer .marca b{color:#fff}
+footer .logo-hueco{border-color:var(--rosa);color:var(--rosa);background:transparent}
+footer .fila{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center;margin-bottom:22px}
+footer small{display:block;font-size:.78rem;opacity:.85;margin-top:8px}
+footer a{color:#fff}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid var(--linea)}
+.barra .btn{padding:12px 10px;font-size:.95rem}
+@media(min-width:900px){.barra{display:none}body{padding-bottom:0}}
+.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rev.ver{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}.galeria img,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Elegant Pet's, inicio">
+      <span class="logo-hueco">Tu<br>logo</span>
+      <span><b>Elegant Pet's</b><small>Peluquería canina y felina</small></span>
+    </a>
+    <a class="btn btn-ciruela" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota." aria-label="Agendar por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg><span>Agendar cita</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9Z"/></svg>4.9 en Google · más de 200 opiniones</span>
+      <h1>Su mejor amigo, <i>consentido</i> y bien arreglado</h1>
+      <p class="sub">Peluquería canina y felina en Los Héroes Tecámac, Ojo de Agua. Baño, corte y arreglo con calma y cariño, para perros y gatos.</p>
+      <div class="acciones">
+        <a class="btn btn-ciruela" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20agendar%20ba%C3%B1o%20y%20corte%20para%20mi%20mascota.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-3.5A8.4 8.4 0 1 1 20 11.6Z"/><path d="M9 8.6c.2 2.6 1.9 4.6 4.6 5.6l1.1-1.2 1.7.8-.3 1.5c-3.6.3-7.7-3.4-7.6-7.1l1.5-.3.8 1.7Z"/></svg>
+          Agendar por WhatsApp</a>
+        <a class="btn btn-linea" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div class="arco">
+      <div class="marco"><img src="https://images.unsplash.com/photo-1719464454959-9cf304ef4774?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZG9nJTIwZ3Jvb21lcnxlbnwxfDB8fHwxNzk2MzcxOTY0fDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&h=2000&crop=entropy" width="1600" height="2000" alt="Perrito blanco recibiendo un corte con tijeras en una mesa de estética" fetchpriority="high"></div>
+      <div class="mini"><img src="https://images.unsplash.com/photo-1625279138876-8910c2af9a30?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8Y2F0JTIwZ3Jvb21pbmd8ZW58MXwwfHx8MTc5NjM3MTk0N3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" alt="Gato de pelo largo recibiendo arreglo"></div>
+      <span class="sello">Perros y gatos</span>
+    </div>
+  </div>
+</section>
+
+<div class="feston" aria-hidden="true"></div>
+<section class="menu-sec" id="servicios">
+  <div class="wrap">
+    <div class="intro rev">
+      <h2>Menú del <i>salón</i></h2>
+      <p>Cada mascota es distinta. Pregunte el precio según tamaño, raza y tipo de pelo, y le confirman horario por WhatsApp.</p>
+    </div>
+    <div class="menu">
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M8 19l-1 2M16 19l1 2"/></svg></span>
+        <div><h3>Baño completo</h3><p>Shampoo, secado y cepillado para que llegue a casa limpio y suave.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20el%20ba%C3%B1o%20para%20mi%20perro%3F">Preguntar precio</a>
+      </div>
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="M8.5 8.5 20 18M8.5 15.5 20 6"/></svg></span>
+        <div><h3>Corte y arreglo</h3><p>Corte de raza o corte práctico, según lo que usted prefiera.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20el%20corte%20para%20mi%20mascota%3F">Preguntar precio</a>
+      </div>
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20c0-6 3-11 7-14 4 3 7 8 7 14"/><path d="M9 20v-4M12 20v-6M15 20v-4"/></svg></span>
+        <div><h3>Cepillado y deslanado</h3><p>Ayuda a retirar el pelo muerto y evitar nudos en temporada de muda.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20%C2%BFhacen%20deslanado%3F%20%C2%BFQu%C3%A9%20precio%20tiene%3F">Preguntar precio</a>
+      </div>
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4c2 0 3 3 3 6s-1 4-3 4-3-1-3-4 1-6 3-6Z"/><path d="M17 4c2 0 3 3 3 6s-1 4-3 4-3-1-3-4 1-6 3-6Z"/><path d="M8 20c1-2 2.5-3 4-3s3 1 4 3"/></svg></span>
+        <div><h3>Arreglo para gatos</h3><p>Peluquería felina con manejo tranquilo y paciente.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20informes%20de%20arreglo%20para%20mi%20gato.">Preguntar precio</a>
+      </div>
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15a6 6 0 0 1 12 0v3H6Z"/><path d="M9 9V5M12 8V4M15 9V5"/></svg></span>
+        <div><h3>Uñas y oídos</h3><p>Corte de uñas y limpieza de oídos como parte del cuidado.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20%C2%BFqu%C3%A9%20precio%20tiene%20el%20corte%20de%20u%C3%B1as%3F">Preguntar precio</a>
+      </div>
+      <div class="item rev">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M6 7v12h12V7"/><path d="M9 11h6"/></svg></span>
+        <div><h3>Paquetes y temporadas</h3><p>Pregunte por promociones del mes y fechas especiales.</p></div>
+        <a class="btn" href="https://wa.me/525575848518?text=Hola%2C%20%C2%BFtienen%20alguna%20promoci%C3%B3n%20este%20mes%3F">Preguntar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap dupla">
+    <div class="fotos rev">
+      <img src="https://images.unsplash.com/photo-1611173622933-91942d394b04?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8ZG9nJTIwZ3Jvb21lcnxlbnwxfDB8fHwxNzk2MzcxOTY0fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=1200" width="900" height="1200" loading="lazy" alt="Pomerania con una toalla rosa sobre la cabeza después del baño">
+      <img src="https://images.unsplash.com/photo-1597603413826-cd1c06b05222?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8ZG9nJTIwZ3Jvb21lcnxlbnwxfDB8fHwxNzk2MzcxOTY0fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=1200" width="900" height="1200" loading="lazy" alt="Perrito mojado durante su baño">
+    </div>
+    <div class="rev">
+      <h2>Así es una <i>visita</i></h2>
+      <ol class="visita">
+        <li><div><b>Agenda por WhatsApp</b><span>Diga tamaño y raza de su mascota y elija horario.</span></div></li>
+        <li><div><b>Recepción sin prisas</b><span>Le cuenta cómo quiere el corte y cualquier detalle de su mascota.</span></div></li>
+        <li><div><b>Baño, secado y arreglo</b><span>Con productos para mascotas y trato cuidadoso.</span></div></li>
+        <li><div><b>Listo para volver a casa</b><span>Le avisan por WhatsApp cuando puede pasar por él.</span></div></li>
+      </ol>
+      <a class="btn btn-ciruela" style="margin-top:24px" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20agendar%20una%20visita.">Apartar mi lugar</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="galeria rev">
+      <figure><img src="https://images.unsplash.com/photo-1560132248-d946352460e3?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8aGFwcHklMjBzbWFsbCUyMGRvZ3xlbnwxfDB8fHwxNzk2MzcxOTQ3fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Perrito blanco y esponjado sonriendo"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1586796314073-c9b40efb3d15?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8aGFwcHklMjBzbWFsbCUyMGRvZ3xlbnwxfDB8fHwxNzk2MzcxOTQ3fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Cachorro blanco con pañoleta naranja en el pasto"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1657558776616-e75205b2d866?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8aGFwcHklMjBzbWFsbCUyMGRvZ3xlbnwxfDB8fHwxNzk2MzcxOTQ3fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&h=900" width="900" height="900" loading="lazy" alt="Perrito gris de pelo rizado recién arreglado"></figure>
+    </div>
+    <p class="nota">Así se ven después del salón. Fotografías ilustrativas.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="canal rev">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l5 4V6L7 10Z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></span>
+      <div><h3>Consejos en su canal de WhatsApp</h3><p>Tips de cuidado, novedades del salón y datos curiosos de perros y gatos.</p></div>
+      <a class="btn btn-ciruela" href="https://whatsapp.com/channel/0029Va4Rybz545uz1i2e0w3O" target="_blank" rel="noopener">Seguir el canal</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap ubic">
+    <div class="rev">
+      <h2>Visítenos en <i>Los Héroes</i></h2>
+      <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>Sección 54, Calle 2, Mz 171 Lt 25, 4a sección, Los Héroes Tecámac, Ojo de Agua, Estado de México, C.P. 55763.</p></div>
+      <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p>Atención con cita. Pregunte horarios disponibles por WhatsApp.</p></div>
+      <div class="acciones">
+        <a class="btn btn-ciruela" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20agendar%20una%20cita.">WhatsApp</a>
+        <a class="btn btn-linea" href="https://www.google.com/maps/search/?api=1&query=Elegant%20Pet%27s%20Peluquer%C3%ADa%20Canina%20y%20Felina%20Ojo%20de%20Agua" target="_blank" rel="noopener">Ver opiniones en Google</a>
+      </div>
+    </div>
+    <iframe class="rev" title="Mapa: Los Héroes Tecámac, 4a sección" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Elegant%20Pet%27s%20Peluquer%C3%ADa%20Canina%20y%20Felina%2C%20Calle%202%20Mz%20171%20Lt%2025%2C%20Los%20H%C3%A9roes%20Tec%C3%A1mac%2C%2055763%20Ojo%20de%20Agua%2C%20M%C3%A9x.&z=16&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>¿Le toca su <i>día de salón</i>?</h2>
+    <p>Mande foto de su mascota por WhatsApp y le dicen precio y horario.</p>
+    <a class="btn btn-ciruela" href="https://wa.me/525575848518?text=Hola%2C%20le%20mando%20foto%20de%20mi%20mascota%20para%20cotizar%20ba%C3%B1o%20y%20corte.">Cotizar por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fila">
+      <span class="marca"><span class="logo-hueco">Tu<br>logo</span><span><b>Elegant Pet's</b><small style="color:#D9C8D4">Los Héroes Tecámac · Ojo de Agua</small></span></span>
+      <span>WhatsApp <a href="https://wa.me/525575848518">55 7584 8518</a></span>
+    </div>
+    <p>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+    <small>Fotografías ilustrativas de <a href="https://unsplash.com/@stbuddyp?utm_source=fixa_demos&amp;utm_medium=referral">Buddy AN</a>, <a href="https://unsplash.com/@hayffield?utm_source=fixa_demos&amp;utm_medium=referral">Hayffield L</a>, <a href="https://unsplash.com/@abject?utm_source=fixa_demos&amp;utm_medium=referral">benjamin lehman</a>, <a href="https://unsplash.com/@lnicolern?utm_source=fixa_demos&amp;utm_medium=referral">Lesli Whitecotton</a>, <a href="https://unsplash.com/@rebaspike?utm_source=fixa_demos&amp;utm_medium=referral">Reba Spike</a>, <a href="https://unsplash.com/@mattyfours?utm_source=fixa_demos&amp;utm_medium=referral">Matthew Fournier</a>, <a href="https://unsplash.com/@pupscruffs?utm_source=fixa_demos&amp;utm_medium=referral">Katie Bernotsky</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido">
+  <a class="btn btn-linea" href="tel:+525575848518">Llamar</a>
+  <a class="btn btn-ciruela" href="https://wa.me/525575848518?text=Hola%2C%20quiero%20informes%20para%20mi%20mascota.">WhatsApp</a>
+</nav>
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('ver')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ver');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
