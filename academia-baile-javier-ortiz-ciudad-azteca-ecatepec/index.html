@@ -1,0 +1,307 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Academia de Baile Javier Ortiz (Ciudad Azteca, Ecatepec)
+  Concepto: "Noche de gala": la pista a media luz, el reflector y el vestido que gira; la academia como el lugar donde se ensaya ese momento.
+  Paleta: Noche #14162B (fondo) · Pista #1E2242 (superficies) · Marfil #F5EDE4 (texto sobre oscuro) · Rubor #E8B4BF (primario) · Oro viejo #C9A56A (acento, líneas finas)
+  Tipografía: Rozha One (titulares y nombre, contraste de escenario) + Hedvig Letters Sans (texto)
+  Logo: hueco punteado "Tu logo" en Rubor, esquinas redondeadas 10px. Favicon: inicial J en Rubor.
+  Íconos: SVG lineales, trazo 1.6, extremos redondeados.
+  Forma del hero: fotografía dentro de un arco (como un telón/ventanal de salón), texto grande a un lado.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Academia de Baile Javier Ortiz · Coreografías de XV años en Ciudad Azteca, Ecatepec</title>
+<meta name="description" content="Clases de baile y coreografías de XV años en Ciudad Azteca, Ecatepec. Vals, baile sorpresa, eventos y presentaciones. Escríbenos por WhatsApp.">
+<meta property="og:title" content="Academia de Baile Javier Ortiz · Ciudad Azteca, Ecatepec">
+<meta property="og:description" content="Coreografías de XV años y clases de baile en Ciudad Azteca. Cotiza por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1731470943056-5f4e39cf8ab4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8cXVpbmNlYW5lcmElMjB3YWx0eiUyMHBhcnR5fGVufDF8MHx8fDE3OTY2MzA4MTN8MA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=630">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314162B'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23E8B4BF'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hedvig+Letters+Sans&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#14162B;--pista:#1E2242;--marfil:#F5EDE4;--rubor:#E8B4BF;--oro:#C9A56A;--suave:#B9B6C8;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noche);color:var(--marfil);font-family:"Hedvig Letters Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.aviso{background:var(--oro);color:#1b1407;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.aviso a{font-weight:700}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:54px;height:54px;border:1.6px dashed var(--rubor);border-radius:10px;display:grid;place-items:center;font-size:10.5px;color:var(--rubor);letter-spacing:.02em;flex:none;text-align:center;line-height:1.1}
+.marca b{font-family:"Rozha One",serif;font-weight:400;font-size:21px;line-height:1.05;display:block}
+.marca small{font-size:12.5px;color:var(--suave)}
+nav.menu{display:none;gap:26px;font-size:15px}
+nav.menu a{text-decoration:none;color:var(--suave)}
+nav.menu a:hover{color:var(--marfil)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .2s,background .2s,box-shadow .2s;border:1.6px solid transparent;cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn-wa{background:var(--rubor);color:#2a1220}
+.btn-wa:hover{background:#f2c9d1;transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(232,180,191,.6)}
+.btn-line{border-color:rgba(245,237,228,.35);color:var(--marfil)}
+.btn-line:hover{border-color:var(--oro);color:var(--oro)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.top .btn{display:none}
+
+/* HERO */
+.hero{display:grid;gap:34px;padding:10px 0 70px}
+.arco{position:relative;aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);overflow:hidden;border:1px solid rgba(201,165,106,.55);box-shadow:0 0 0 10px var(--noche),0 0 0 11px rgba(201,165,106,.25)}
+.arco img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.arco::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,22,43,.55))}
+.hero-txt .eyebrow{color:var(--oro);font-size:14px;letter-spacing:.04em}
+.hero h1{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(40px,9.5vw,76px);line-height:1.02;margin:12px 0 18px}
+.hero h1 em{font-style:normal;color:var(--rubor)}
+.hero p.lead{color:var(--suave);font-size:18px;max-width:34ch}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.datos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;color:var(--suave)}
+.datos span{display:flex;align-items:center;gap:8px}
+.datos svg{width:18px;height:18px;color:var(--oro)}
+
+/* SECCIONES */
+section{padding:72px 0}
+.titulo{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(32px,6.4vw,52px);line-height:1.08;max-width:18ch}
+.sub{color:var(--suave);max-width:56ch;margin-top:12px}
+.linea{width:64px;height:1px;background:var(--oro);margin-bottom:18px}
+
+.servicios{background:var(--marfil);color:#1a1b2e}
+.servicios .sub{color:#4a4b60}
+.serv-grid{display:grid;gap:22px;margin-top:40px}
+.serv{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(20,22,43,.06),0 20px 40px -30px rgba(20,22,43,.4)}
+.serv img{aspect-ratio:3/2;width:100%;object-fit:cover}
+.serv .c{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.serv h3{font-family:"Rozha One",serif;font-weight:400;font-size:25px;line-height:1.15}
+.serv p{color:#4a4b60;font-size:16px;flex:1}
+.serv a{align-self:flex-start;margin-top:6px;font-weight:600;font-size:15px;color:#7a2f45;text-decoration:none;display:inline-flex;gap:8px;align-items:center;border-bottom:1.6px solid #e8b4bf;padding-bottom:2px}
+.serv a:hover{color:#14162B;border-color:#14162B}
+.serv a svg{width:18px;height:18px}
+
+.proceso .pasos{display:grid;gap:16px;margin-top:40px;counter-reset:p}
+.paso{border:1px solid rgba(201,165,106,.35);border-radius:var(--r);padding:24px;background:var(--pista);position:relative}
+.paso::before{counter-increment:p;content:counter(p,decimal-leading-zero);font-family:"Rozha One",serif;color:var(--oro);font-size:30px;display:block;line-height:1;margin-bottom:12px}
+.paso h3{font-size:19px;margin-bottom:6px}
+.paso p{color:var(--suave);font-size:15.5px}
+
+.galeria{padding-top:0}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:36px}
+.gal figure{border-radius:14px;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.gal figure:first-child{grid-column:span 2}
+.gal figure:first-child img{aspect-ratio:16/9}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,22,43,.78);font-size:12.5px;padding:4px 10px;border-radius:99px}
+
+.cita{background:var(--pista);border-block:1px solid rgba(201,165,106,.25)}
+.cita-grid{display:grid;gap:28px;align-items:center}
+.cita blockquote{font-family:"Rozha One",serif;font-size:clamp(28px,5.6vw,44px);line-height:1.15}
+.cita blockquote span{color:var(--rubor)}
+.cita ul{list-style:none;display:grid;gap:14px}
+.cita li{display:flex;gap:12px;align-items:flex-start;color:var(--suave)}
+.cita li svg{width:22px;height:22px;flex:none;color:var(--oro);margin-top:2px}
+
+.ubic-grid{display:grid;gap:28px;margin-top:36px}
+.mapa{border-radius:var(--r);overflow:hidden;border:1px solid rgba(201,165,106,.35);min-height:320px}
+.mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block;filter:grayscale(.2)}
+.info{display:grid;gap:20px}
+.info h3{font-size:14px;color:var(--oro);letter-spacing:.04em;font-weight:400;margin-bottom:4px}
+.horario{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;font-size:16px}
+.horario dt{color:var(--suave)}
+
+.cierre{text-align:center;position:relative;overflow:hidden}
+.cierre .titulo{margin-inline:auto;max-width:20ch}
+.cierre .sub{margin-inline:auto}
+.cierre .acciones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+
+footer{border-top:1px solid rgba(245,237,228,.12);padding:40px 0 120px;font-size:14px;color:var(--suave)}
+.pie{display:grid;gap:20px}
+.pie .marca b{font-size:19px;color:var(--marfil)}
+.creditos{font-size:12.5px;line-height:1.5}
+.creditos a{color:var(--marfil)}
+
+.barra{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(20,22,43,.94);backdrop-filter:blur(8px);border-top:1px solid rgba(201,165,106,.3);z-index:20}
+.barra .btn{padding:13px 10px;font-size:15px}
+
+.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rev.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn{transition:none}}
+
+@media (min-width:760px){
+ .serv-grid{grid-template-columns:repeat(2,1fr)}
+ .proceso .pasos{grid-template-columns:repeat(2,1fr)}
+ .gal{grid-template-columns:repeat(4,1fr)}
+ .gal figure:first-child{grid-column:span 2;grid-row:span 2}
+ .gal figure:first-child img{aspect-ratio:auto}
+ .ubic-grid{grid-template-columns:1.3fr 1fr}
+ .cita-grid{grid-template-columns:1.2fr 1fr}
+ .pie{grid-template-columns:1fr 1.4fr;align-items:start}
+}
+@media (min-width:980px){
+ nav.menu{display:flex}.top .btn{display:inline-flex}
+ .hero{grid-template-columns:1.1fr .9fr;align-items:center;padding:30px 0 90px}
+ .hero-txt{order:-1}
+ .serv-grid{grid-template-columns:repeat(4,1fr)}
+ .proceso .pasos{grid-template-columns:repeat(4,1fr)}
+ .barra{display:none}
+ footer{padding-bottom:48px}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+
+<div class="wrap">
+ <header class="top">
+  <a class="marca" href="#inicio" aria-label="Academia de Baile Javier Ortiz, inicio">
+   <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+   <span><b>Academia de Baile<br>Javier Ortiz</b><small>Ciudad Azteca · Ecatepec</small></span>
+  </a>
+  <nav class="menu" aria-label="Secciones">
+   <a href="#servicios">Servicios</a><a href="#proceso">Tu coreografía</a><a href="#galeria">Galería</a><a href="#ubicacion">Ubicación</a>
+  </nav>
+  <a class="btn btn-wa" href="https://wa.me/525643374040?text=Hola%2C%20quiero%20informes%20de%20coreograf%C3%ADas%20de%20XV%20a%C3%B1os" target="_blank" rel="noopener">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.8c0 3 2.4 5.9 5.6 6.4l1.1-1.3-1.6-.9-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-.8-1.6L9.4 9"/></svg>
+   WhatsApp
+  </a>
+ </header>
+
+ <main id="inicio">
+ <section class="hero" style="padding-top:10px">
+  <div class="arco"><img src="https://images.unsplash.com/photo-1731470943056-5f4e39cf8ab4?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8cXVpbmNlYW5lcmElMjB3YWx0eiUyMHBhcnR5fGVufDF8MHx8fDE3OTY2MzA4MTN8MA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Quinceañera bailando el vals en una pista iluminada" width="1600" height="2000" fetchpriority="high"></div>
+  <div class="hero-txt">
+   <p class="eyebrow">Coreografías de XV años · Clases de baile</p>
+   <h1>Tu vals, ensayado paso a paso para que <em>brille</em> esa noche</h1>
+   <p class="lead">Academia de baile en Ciudad Azteca 1a Sección, Ecatepec. Coreografías para la quinceañera y sus chambelanes, clases y presentaciones.</p>
+   <div class="acciones">
+    <a class="btn btn-wa" href="https://wa.me/525643374040?text=Hola%2C%20quiero%20cotizar%20mi%20paquete%20de%20coreograf%C3%ADas%20de%20XV%20a%C3%B1os" target="_blank" rel="noopener">
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.8c0 3 2.4 5.9 5.6 6.4l1.1-1.3-1.6-.9-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-.8-1.6L9.4 9"/></svg>
+     Cotizar mis XV por WhatsApp</a>
+    <a class="btn btn-line" href="#servicios">Ver servicios</a>
+   </div>
+   <div class="datos">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Calle Tenoch y Av. Quinto Sol</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Lun a sáb, desde la 1 pm</span>
+   </div>
+  </div>
+ </section>
+ </main>
+</div>
+
+<section class="servicios" id="servicios">
+ <div class="wrap">
+  <div class="linea"></div>
+  <h2 class="titulo">Lo que preparamos contigo</h2>
+  <p class="sub">Cada familia llega con una idea distinta. Escríbenos y te decimos qué incluye cada opción y cuánto cuesta.</p>
+  <div class="serv-grid">
+   <article class="serv rev"><img src="https://images.unsplash.com/photo-1566699265033-ad62ebca60ee?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fHF1aW5jZWFuZXJhJTIwd2FsdHolMjBwYXJ0eXxlbnwxfDB8fHwxNzk2NjMwODEzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Quinceañera con vestido rosa girando en un pasillo" loading="lazy" width="900" height="600">
+    <div class="c"><h3>Vals de XV años</h3><p>Coreografía del vals para la quinceañera y su corte de chambelanes, con ensayos hasta que salga natural.</p>
+    <a href="https://wa.me/525643374040?text=Hola%2C%20quiero%20preguntar%20el%20precio%20del%20vals%20de%20XV%20a%C3%B1os" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+   <article class="serv rev"><img src="https://images.unsplash.com/photo-1558411358-3b80314466db?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cXVpbmNlYW5lcmElMjB3YWx0eiUyMHBhcnR5fGVufDF8MHx8fDE3OTY2MzA4MTN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Siluetas de una quinceañera y chambelanes en un escenario con luces" loading="lazy" width="900" height="600">
+    <div class="c"><h3>Baile sorpresa</h3><p>Una segunda coreografía con música actual para cambiar de ritmo a media fiesta.</p>
+    <a href="https://wa.me/525643374040?text=Hola%2C%20quiero%20preguntar%20el%20precio%20del%20baile%20sorpresa" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+   <article class="serv rev"><img src="https://images.unsplash.com/photo-1767784097441-217557272ef5?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8YmFsbHJvb20lMjBkYW5jZSUyMGNvdXBsZXxlbnwxfDB8fHwxNzk2NjMwNzg1fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Parejas practicando baile de salón en una clase" loading="lazy" width="900" height="600">
+    <div class="c"><h3>Clases de baile</h3><p>Clases para aprender a bailar o perderle el miedo a la pista. Pregunta por los horarios disponibles.</p>
+    <a href="https://wa.me/525643374040?text=Hola%2C%20quiero%20informes%20de%20las%20clases%20de%20baile" target="_blank" rel="noopener">Preguntar horarios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+   <article class="serv rev"><img src="https://images.unsplash.com/photo-1775467542780-7db6f6f30301?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTd8fGJhbGxyb29tJTIwZGFuY2UlMjBjb3VwbGV8ZW58MXwwfHx8MTc5NjYzMDc4NXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Pareja de baile en una presentación" loading="lazy" width="900" height="600">
+    <div class="c"><h3>Eventos y presentaciones</h3><p>Shows para eventos privados, escenarios y presentaciones con bailarines.</p>
+    <a href="https://wa.me/525643374040?text=Hola%2C%20quiero%20cotizar%20una%20presentaci%C3%B3n%20para%20un%20evento" target="_blank" rel="noopener">Cotizar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="proceso" id="proceso">
+ <div class="wrap">
+  <div class="linea"></div>
+  <h2 class="titulo">De la primera llamada a la noche de tus XV</h2>
+  <div class="pasos">
+   <div class="paso rev"><h3>Nos cuentas tu idea</h3><p>Fecha del evento, música que te gusta y cuántos chambelanes participan.</p></div>
+   <div class="paso rev"><h3>Armamos la coreografía</h3><p>Se elige el estilo del vals y del baile sorpresa según tu gusto.</p></div>
+   <div class="paso rev"><h3>Ensayos</h3><p>Ensayas con tu corte en la academia hasta que todos se sientan seguros.</p></div>
+   <div class="paso rev"><h3>¡A la pista!</h3><p>Llegas a tu fiesta sabiendo cada paso, para disfrutarla en lugar de preocuparte.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="galeria" id="galeria">
+ <div class="wrap">
+  <div class="linea"></div>
+  <h2 class="titulo">Así se vive</h2>
+  <div class="gal">
+   <figure><img src="https://images.unsplash.com/photo-1776013836730-a532b0796974?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8cXVpbmNlYW5lcmElMjBkcmVzcyUyMGRhbmNlfGVufDF8MHx8fDE3OTY2MzA3ODZ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Quinceañera con vestido azul y ramo en un jardín" loading="lazy" width="900" height="900"><figcaption>Foto ilustrativa</figcaption></figure>
+   <figure><img src="https://images.unsplash.com/photo-1745282794676-5760fcdf127d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTZ8fHF1aW5jZWFuZXJhJTIwd2FsdHolMjBwYXJ0eXxlbnwxfDB8fHwxNzk2NjMwODEzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Bailarinas preparándose tras bambalinas" loading="lazy" width="900" height="900"></figure>
+   <figure><img src="https://images.unsplash.com/photo-1558411358-3b80314466db?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cXVpbmNlYW5lcmElMjB3YWx0eiUyMHBhcnR5fGVufDF8MHx8fDE3OTY2MzA4MTN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Escenario con luces y siluetas de bailarines" loading="lazy" width="900" height="900"></figure>
+   <figure><img src="https://images.unsplash.com/photo-1775467542780-7db6f6f30301?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTd8fGJhbGxyb29tJTIwZGFuY2UlMjBjb3VwbGV8ZW58MXwwfHx8MTc5NjYzMDc4NXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Pareja bailando de cerca" loading="lazy" width="900" height="900"></figure>
+   <figure><img src="https://images.unsplash.com/photo-1566699265033-ad62ebca60ee?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fHF1aW5jZWFuZXJhJTIwd2FsdHolMjBwYXJ0eXxlbnwxfDB8fHwxNzk2NjMwODEzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Vestido de XV años en movimiento" loading="lazy" width="900" height="900"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="cita">
+ <div class="wrap cita-grid">
+  <blockquote class="rev">El vals dura unos minutos; <span>las fotos y el recuerdo</span>, toda la vida.</blockquote>
+  <ul class="rev">
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>Coreografías para quinceañera y chambelanes</li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.5l-5.3 2.8 1.1-5.9L3.4 9.3l6-.8Z"/></svg>Bailarines profesionales para presentaciones</li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Promociones de temporada en paquetes de XV: pregunta por la vigente</li>
+  </ul>
+ </div>
+</section>
+
+<section id="ubicacion">
+ <div class="wrap">
+  <div class="linea"></div>
+  <h2 class="titulo">Visítanos en Ciudad Azteca</h2>
+  <div class="ubic-grid">
+   <div class="mapa"><iframe src="https://www.google.com/maps?q=Calle%20Tenoch%20y%20Avenida%20Quinto%20Sol%2C%20Ciudad%20Azteca%201a%20Secci%C3%B3n%2C%20Ecatepec%20de%20Morelos%2C%2055120&z=16&output=embed" loading="lazy" title="Mapa de la Academia de Baile Javier Ortiz" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+   <div class="info">
+    <div><h3>Dirección</h3><p>Calle Tenoch y Av. Quinto Sol, Mz 408 Lt 31, Cd. Azteca 1a Sección, Ecatepec de Morelos, Méx. C.P. 55120</p></div>
+    <div><h3>Horario</h3>
+     <dl class="horario"><dt>Lunes a jueves</dt><dd>1:00 pm – 9:00 pm</dd><dt>Viernes</dt><dd>1:00 pm – 7:30 pm</dd><dt>Sábado</dt><dd>11:00 am – 6:30 pm</dd></dl></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+     <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Academia%20de%20Baile%20Javier%20Ortiz%20Ciudad%20Azteca%20Ecatepec" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.5l-5.3 2.8 1.1-5.9L3.4 9.3l6-.8Z"/></svg>Ver opiniones en Google</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cierre">
+ <div class="wrap">
+  <h2 class="titulo">¿Ya tienes fecha para tus XV?</h2>
+  <p class="sub">Mándanos un mensaje con la fecha y te contamos qué paquete te conviene.</p>
+  <div class="acciones">
+   <a class="btn btn-wa" href="https://wa.me/525643374040?text=Hola%2C%20mis%20XV%20son%20el%20d%C3%ADa%3A%20" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.8c0 3 2.4 5.9 5.6 6.4l1.1-1.3-1.6-.9-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-.8-1.6L9.4 9"/></svg>
+    Escribir por WhatsApp</a>
+   <a class="btn btn-line" href="tel:+525568942649">Llamar 55 6894 2649</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap pie">
+  <div class="marca"><span class="logo-slot" aria-hidden="true">Tu<br>logo</span><span><b>Academia de Baile Javier Ortiz</b><small>Ciudad Azteca, Ecatepec</small></span></div>
+  <div>
+   <p>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+   <p class="creditos" style="margin-top:10px">Fotografías ilustrativas de <a href="https://unsplash.com/@lolindo?utm_source=fixa_demos&amp;utm_medium=referral">lo lindo</a>, <a href="https://unsplash.com/@holawalterlee?utm_source=fixa_demos&amp;utm_medium=referral">Walter O</a>, <a href="https://unsplash.com/@itsmeoswaldo?utm_source=fixa_demos&amp;utm_medium=referral">Oswaldo Ibáñez</a>, <a href="https://unsplash.com/@quincesperfectos?utm_source=fixa_demos&amp;utm_medium=referral">QUINCES PERFECTOS</a>, <a href="https://unsplash.com/@kazuo513?utm_source=fixa_demos&amp;utm_medium=referral">Kazuo ota</a>, <a href="https://unsplash.com/@7seth?utm_source=fixa_demos&amp;utm_medium=referral">Preillumination SeTh</a>, <a href="https://unsplash.com/@c7arb?utm_source=fixa_demos&amp;utm_medium=referral">Christian Harb</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+ </div>
+</footer>
+
+<div class="barra">
+ <a class="btn btn-line" href="tel:+525568942649">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4.5 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z"/></svg>Llamar</a>
+ <a class="btn btn-wa" href="https://wa.me/525643374040?text=Hola%2C%20quiero%20informes" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.8c0 3 2.4 5.9 5.6 6.4l1.1-1.3-1.6-.9-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-.8-1.6L9.4 9"/></svg>WhatsApp</a>
+</div>
+
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
