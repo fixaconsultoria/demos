@@ -1,0 +1,313 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Bambú Spa / Centro Terapéutico Bambú (Col. Nuevo Laredo, Ecatepec)
+  Concepto: "Pausa verde": terapia del cuerpo con la firmeza y flexibilidad del bambú; alivio del dolor y descanso en el mismo lugar.
+  Paleta: Musgo claro #EEF0E6 (fondo) · Bosque #1F3326 (texto, bandas oscuras) · Bambú #3F6B35 (primario, botones) · Caña dorada #C9A23F (acento, precios y líneas) · Piedra #E2DACA (superficies cálidas)
+  Tipografía: Alegreya (titulares, serif caligráfica y serena) + Alegreya Sans (texto, humanista)
+  Logo: hueco punteado "Tu logo" con forma de hoja / gota (esquinas opuestas redondeadas) en caña dorada. Favicon: inicial B en caña dorada sobre bosque.
+  Íconos: SVG lineales trazo 1.6, extremos redondeados, formas orgánicas.
+  Forma del hero: foto a sangre con velo bosque y texto centrado, enmarcada por "cañas" verticales finas en los costados.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bambú Spa · Centro Terapéutico en Nuevo Laredo, Ecatepec</title>
+<meta name="description" content="Masajes, quiropráctica, osteopatía, fisioterapia y rehabilitación en Col. Nuevo Laredo, Ecatepec, cerca del Mexibús. Paquetes de sesiones. Agenda por WhatsApp.">
+<meta property="og:title" content="Bambú Spa · Centro Terapéutico en Ecatepec">
+<meta property="og:description" content="Masaje terapéutico, quiropráctica y rehabilitación. Agenda tu cita por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8bWFzc2FnZSUyMHRoZXJhcHl8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=630">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231F3326'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23C9A23F'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--musgo:#EEF0E6;--bosque:#1F3326;--bambu:#3F6B35;--cana:#C9A23F;--piedra:#E2DACA;--gris:#4F5C51}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--musgo);color:var(--bosque);font-family:"Alegreya Sans",system-ui,sans-serif;font-size:18.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.A{font-family:"Alegreya",Georgia,serif;font-weight:700;line-height:1.08}
+.aviso{background:#142219;color:#DCE5D8;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.aviso a{color:var(--cana);font-weight:700}
+.top{position:absolute;left:0;right:0;top:auto;z-index:5}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo-slot{width:54px;height:54px;border-radius:4px 26px 4px 26px;border:1.6px dashed var(--cana);display:grid;place-items:center;text-align:center;font-size:10.5px;line-height:1.1;color:var(--cana);flex:none}
+.marca b{font-family:"Alegreya",serif;font-size:24px;line-height:1;display:block}
+.marca small{display:block;font-size:13.5px;opacity:.85;margin-top:3px}
+nav.menu{display:none;gap:26px;color:#fff}
+nav.menu a{text-decoration:none;opacity:.88}nav.menu a:hover{opacity:1;color:var(--cana)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:6px 20px 6px 20px;font-weight:700;font-size:17px;text-decoration:none;border:1.6px solid transparent;transition:transform .2s,background .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-b{background:var(--bambu);color:#fff}.btn-b:hover{background:#335a2b;transform:translateY(-2px)}
+.btn-d{background:var(--cana);color:#21180a}.btn-d:hover{background:#d8b453;transform:translateY(-2px)}
+.btn-o{border-color:currentColor;color:var(--bambu)}.btn-o:hover{background:var(--bambu);color:#fff;border-color:var(--bambu)}
+.btn-ol{border-color:rgba(255,255,255,.8);color:#fff}.btn-ol:hover{background:#fff;color:var(--bosque)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--cana);outline-offset:3px}
+.top .btn{display:none}
+
+.hero{position:relative;min-height:640px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,34,25,.78),rgba(31,51,38,.62) 45%,rgba(20,34,25,.85));z-index:1}
+.canas{position:absolute;top:0;bottom:0;width:60px;z-index:2;display:flex;gap:10px;opacity:.5}
+.canas span{width:2px;background:repeating-linear-gradient(180deg,var(--cana) 0 90px,transparent 90px 96px)}
+.canas.i{left:14px}.canas.d{right:14px;justify-content:flex-end}
+.hero .c{position:relative;z-index:3;padding:130px 20px 70px;max-width:760px}
+.hero .sello{display:inline-block;font-size:15px;letter-spacing:.04em;color:var(--cana);font-weight:700;border-top:1px solid var(--cana);border-bottom:1px solid var(--cana);padding:4px 14px}
+.hero h1{font-size:clamp(40px,10vw,76px);margin-top:18px}
+.hero h1 em{font-style:italic;font-weight:500;color:#E9D48F}
+.hero p{font-size:19.5px;color:#E1E9DE;margin:16px auto 0;max-width:44ch}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .acc{justify-content:center}
+
+section{padding:68px 0}
+.ep{font-family:"Alegreya",serif;font-style:italic;color:var(--bambu);font-size:20px}
+h2.A{font-size:clamp(32px,6.6vw,50px);margin-top:4px;max-width:20ch}
+.intro{color:var(--gris);max-width:56ch;margin-top:12px}
+
+.alivio{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.alivio span{background:#fff;border-radius:999px;padding:8px 16px;font-weight:500;display:inline-flex;align-items:center;gap:8px;border:1px solid #D9DECF}
+.alivio svg{width:18px;height:18px;stroke:var(--bambu)}
+
+.terapias{display:grid;gap:18px;margin-top:32px}
+.te{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.te img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.te .t{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.te h3{font-family:"Alegreya",serif;font-size:25px;line-height:1.15}
+.te p{color:var(--gris);font-size:16.5px;flex:1}
+.te a{align-self:flex-start;color:var(--bambu);font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center;padding:6px 0;border-bottom:2px solid var(--cana)}
+.te a svg{width:16px;height:16px}
+.te a:hover{color:var(--bosque)}
+.mini{display:grid;gap:12px;margin-top:18px}
+.mi{background:var(--piedra);border-radius:18px;padding:18px 20px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.mi h3{font-family:"Alegreya",serif;font-size:21px}
+.mi p{font-size:15.5px;color:var(--gris)}
+.mi a{flex:none;color:var(--bambu);font-weight:700;text-decoration:none;border:1.6px solid var(--bambu);border-radius:6px 16px 6px 16px;padding:8px 14px;font-size:15.5px}
+.mi a:hover{background:var(--bambu);color:#fff}
+
+.paq{background:var(--bosque);color:#fff;border-radius:30px;padding:40px 22px;position:relative;overflow:hidden}
+.paq .ep{color:var(--cana)}
+.paq h2{color:#fff}
+.paq .intro{color:#C8D6C5}
+.planes{display:grid;gap:14px;margin-top:28px}
+.pl{border:1px solid rgba(201,162,63,.45);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px;background:rgba(255,255,255,.03)}
+.pl.des{background:var(--cana);color:#21180a;border-color:var(--cana)}
+.pl .n{font-size:15px;font-weight:700;letter-spacing:.04em;opacity:.85}
+.pl .p{font-family:"Alegreya",serif;font-size:44px;font-weight:700;line-height:1}
+.pl .s{font-size:15.5px;opacity:.85}
+.pl a{margin-top:12px;align-self:flex-start;font-weight:700;text-decoration:none;color:inherit;border-bottom:2px solid currentColor;padding-bottom:2px}
+.paq .nota{font-size:14px;color:#AFC0AB;margin-top:18px;line-height:1.45}
+
+.pasos{display:grid;gap:22px;margin-top:30px}
+.ps{display:flex;gap:16px;align-items:flex-start}
+.ps .ic{width:54px;height:54px;border-radius:4px 22px 4px 22px;background:#fff;display:grid;place-items:center;flex:none;border:1px solid #D9DECF}
+.ps .ic svg{width:26px;height:26px;stroke:var(--bambu)}
+.ps h3{font-family:"Alegreya",serif;font-size:22px}
+.ps p{color:var(--gris);font-size:16.5px}
+.dos{display:grid;gap:30px;align-items:center}
+.dos img{border-radius:200px 200px 24px 24px;width:100%;aspect-ratio:4/5;object-fit:cover}
+
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.galeria img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px}
+
+.ubic{display:grid;gap:22px;margin-top:28px}
+.mapa{border-radius:24px;overflow:hidden;min-height:320px;background:var(--piedra)}
+.mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.datos{background:#fff;border-radius:24px;padding:26px}
+.datos h3{font-family:"Alegreya",serif;font-size:22px}
+.datos p{color:var(--gris);margin-top:4px;font-size:16.5px}
+.datos .h{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #E5E8DD;font-size:16.5px}
+.datos .h b{font-weight:700}
+.datos .bl+.bl{margin-top:20px}
+
+.cierre{text-align:center;padding:56px 22px;border-radius:30px;background:var(--piedra)}
+.cierre h2{margin-inline:auto}.cierre .intro{margin-inline:auto}.cierre .acc{justify-content:center}
+
+footer{background:var(--bosque);color:#D3DDD0;padding:46px 0 120px;margin-top:40px;font-size:15.5px}
+footer .marca small{opacity:.8}
+.pie{display:grid;gap:22px}
+.creditos{grid-column:1/-1;font-size:13px;color:#A9BAA6;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;line-height:1.5}
+.creditos a{color:#EEF0E6}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(238,240,230,.96);backdrop-filter:blur(8px);border-top:1px solid #D9DECF}
+.barra .btn{padding:13px 10px}
+
+.rev{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rev.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media (max-width:520px){.mi{flex-direction:column;align-items:flex-start}}
+@media (min-width:720px){
+  .terapias{grid-template-columns:repeat(3,1fr)}
+  .mini{grid-template-columns:repeat(3,1fr)}
+  .mi{flex-direction:column;align-items:flex-start}
+  .planes{grid-template-columns:repeat(3,1fr)}
+  .galeria{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:960px){
+  nav.menu{display:flex}.top .btn{display:inline-flex}
+  .hero{min-height:700px}
+  .paq{padding:58px 54px}
+  .dos{grid-template-columns:1fr 1.2fr;gap:70px}
+  .ubic{grid-template-columns:1.3fr 1fr}
+  .barra{display:none}footer{padding-bottom:46px}
+  .pie{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+
+<header class="top">
+  <div class="wrap in">
+    <a class="marca" href="#inicio" aria-label="Bambú Spa, inicio"><span class="logo-slot">Tu<br>logo</span><span><b>Bambú Spa</b><small>Centro Terapéutico · Ecatepec</small></span></a>
+    <nav class="menu" aria-label="Secciones"><a href="#terapias">Terapias</a><a href="#paquetes">Paquetes</a><a href="#visita">Tu visita</a><a href="#ubicacion">Ubicación</a></nav>
+    <a class="btn btn-d" href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%20una%20sesi%C3%B3n.">Agendar</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" style="padding:0">
+    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8bWFzc2FnZSUyMHRoZXJhcHl8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=1067" width="1600" height="1067" alt="Masaje con piedras calientes sobre la espalda, con flores blancas en la camilla" fetchpriority="high">
+    <div class="canas i" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="canas d" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="c rev">
+      <span class="sello">Col. Nuevo Laredo · Ecatepec</span>
+      <h1 class="A">Suelta el dolor, <em>recupera el movimiento.</em></h1>
+      <p>Masajes, quiropráctica, osteopatía, fisioterapia y rehabilitación en un mismo centro, a unos pasos del Mexibús Nuevo Laredo.</p>
+      <div class="acc">
+        <a class="btn btn-d" href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%20una%20sesi%C3%B3n%20de%20masaje%20o%20quiropr%C3%A1ctica.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>
+          Agenda por WhatsApp</a>
+        <a class="btn btn-ol" href="#paquetes">Ver paquetes</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section id="terapias">
+      <div class="rev">
+        <p class="ep">Terapias</p>
+        <h2 class="A">Para la espalda cansada, el estrés y la ciática</h2>
+        <p class="intro">Cuéntanos qué te duele y te recomendamos la terapia adecuada. Pregunta precio de cualquier servicio por WhatsApp.</p>
+        <div class="alivio">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18M8 7c2 1 6 1 8 0M8 12c2 1 6 1 8 0M8 17c2 1 6 1 8 0"/></svg>Dolor de espalda</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M4 12h3l2-5 3 10 2-5h6"/></svg>Ciática</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M9 14c1.5 1.5 4.5 1.5 6 0M9 10h.01M15 10h.01"/></svg>Estrés</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M12 4a3 3 0 1 0 0 .01M8 21l2-8-3-2M16 21l-2-8 3-2M10 13h4"/></svg>Adultos mayores</span>
+        </div>
+      </div>
+      <div class="terapias">
+        <article class="te rev">
+          <img src="https://images.unsplash.com/photo-1617952986600-802f965dcdbc?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8bWFzc2FnZSUyMHRoZXJhcHl8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560" width="900" height="560" loading="lazy" alt="Terapeuta da masaje a la pierna de un paciente">
+          <div class="t"><h3>Masaje terapéutico</h3><p>Descarga muscular para dolor, tensión y contracturas.</p><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20masaje%20terap%C3%A9utico.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </article>
+        <article class="te rev">
+          <img src="https://images.unsplash.com/photo-1553267570-73887f15b17a?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8Y2hpcm9wcmFjdGljJTIwYWRqdXN0bWVudHxlbnwxfDB8fHwxNzk2NzE2NjgzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560" width="900" height="560" loading="lazy" alt="Cabina de terapia con camilla de quiropráctica">
+          <div class="t"><h3>Quiropráctica y osteopatía</h3><p>Ajustes y técnicas manuales para columna y articulaciones.</p><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20una%20sesi%C3%B3n%20de%20quiropr%C3%A1ctica.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </article>
+        <article class="te rev">
+          <img src="https://images.unsplash.com/photo-1645005512845-e6a21492ee29?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8Y2hpcm9wcmFjdGljJTIwYWRqdXN0bWVudHxlbnwxfDB8fHwxNzk2NzE2NjgzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=560" width="900" height="560" loading="lazy" alt="Fisioterapeuta guía un ejercicio de rehabilitación con banda">
+          <div class="t"><h3>Fisioterapia y rehabilitación</h3><p>Recuperación con ejercicios guiados y apoyo de equipo como electroterapia.</p><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20fisioterapia%20y%20rehabilitaci%C3%B3n.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </article>
+      </div>
+      <div class="mini">
+        <div class="mi rev"><div><h3>Masaje relajante</h3><p>Para soltar el estrés de la semana.</p></div><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%20un%20masaje%20relajante.">Agendar</a></div>
+        <div class="mi rev"><div><h3>Masaje geriátrico</h3><p>Pensado para adultos mayores.</p></div><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20masaje%20geri%C3%A1trico.">Preguntar</a></div>
+        <div class="mi rev"><div><h3>Manos, pies y facial</h3><p>Manicure, pedicure y faciales.</p></div><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%20manicure%2C%20pedicure%20o%20facial.">Agendar</a></div>
+      </div>
+    </section>
+
+    <section id="paquetes" style="padding-top:10px">
+      <div class="paq rev">
+        <p class="ep">Paquetes</p>
+        <h2 class="A">Mejor resultado con varias sesiones</h2>
+        <p class="intro">Paquetes de quiropráctica y masaje publicados por el centro.</p>
+        <div class="planes">
+          <div class="pl"><span class="n">1 SESIÓN</span><span class="p">$450</span><span class="s">Para conocer la terapia</span><a href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%201%20sesi%C3%B3n.">Apartar</a></div>
+          <div class="pl des"><span class="n">3 SESIONES</span><span class="p">$1,300</span><span class="s">Para un tratamiento corto</span><a href="https://wa.me/525545851714?text=Hola%2C%20me%20interesa%20el%20paquete%20de%203%20sesiones.">Me interesa</a></div>
+          <div class="pl"><span class="n">5 SESIONES</span><span class="p">$2,100</span><span class="s">Para un proceso completo</span><a href="https://wa.me/525545851714?text=Hola%2C%20me%20interesa%20el%20paquete%20de%205%20sesiones.">Me interesa</a></div>
+        </div>
+        <p class="nota">Precios publicados por el centro en junio de 2026. Además publican promociones mensuales; confirma precios y vigencia por WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="visita">
+      <div class="dos">
+        <img class="rev" src="https://images.unsplash.com/photo-1598901986949-f593ff2a31a6?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8bWFzc2FnZSUyMHRoZXJhcHl8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125" width="900" height="1125" loading="lazy" alt="Manos de terapeuta dan masaje facial en una cabina con luz cálida">
+        <div>
+          <div class="rev"><p class="ep">Tu visita</p><h2 class="A">Llegas tenso, sales ligero</h2></div>
+          <div class="pasos">
+            <div class="ps rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg></span><div><h3>Escríbenos</h3><p>Dinos qué te molesta y qué día puedes venir.</p></div></div>
+            <div class="ps rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-5-3-8-7-8-11a8 8 0 0 1 16 0c0 4-3 8-8 11z"/><path d="M12 8v6M9 11h6"/></svg></span><div><h3>Te orientamos</h3><p>Te recomendamos la terapia según lo que sientes.</p></div></div>
+            <div class="ps rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c4-1 6-4 8-8s4-6 8-6"/><path d="M4 12c3 0 5-2 6-4"/></svg></span><div><h3>Tu sesión</h3><p>Te atendemos con calma y te decimos cómo seguir.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="rev"><p class="ep">Así se vive</p><h2 class="A">Un rato para ti</h2></div>
+      <div class="galeria rev">
+        <img src="https://images.unsplash.com/photo-1656570788546-25ec2aaed5f5?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8c3BhJTIwYmFtYm9vJTIwc3RvbmVzfGVufDF8MHx8fDE3OTY3MTY2ODN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Canasta de bambú con piedras para masaje">
+        <img src="https://images.unsplash.com/photo-1688690321929-4ea62c7ddc39?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTJ8fHNwYSUyMGJhbWJvbyUyMHN0b25lc3xlbnwxfDB8fHwxNzk2NzE2NjgzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Rincón de bambú y piedras con luz cálida">
+        <img src="https://images.unsplash.com/photo-1630835425197-50feeba99ecd?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTJ8fG1hc3NhZ2UlMjB0aGVyYXB5fGVufDF8MHx8fDE3OTY3MTY2ODJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Cabina de masaje con camilla y decoración en tonos naturales">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8bWFzc2FnZSUyMHRoZXJhcHl8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Toalla enrollada, aceite y vela sobre una mesa de spa">
+      </div>
+    </section>
+
+    <section id="ubicacion">
+      <div class="rev"><p class="ep">Ubicación y horario</p><h2 class="A">Cerca del Mexibús Nuevo Laredo</h2></div>
+      <div class="ubic">
+        <div class="mapa rev"><iframe title="Mapa de Bambú Spa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle%202%20Poniente%2068%2C%20Nuevo%20Laredo%2C%2055080%20Ecatepec%20de%20Morelos%2C%20M%C3%A9x.&amp;z=16&amp;output=embed"></iframe></div>
+        <div class="datos rev">
+          <div class="bl"><h3>Dirección</h3><p>Calle 2 Poniente #68, esquina 2 Norte, Col. Nuevo Laredo, Ecatepec, Edo. Méx., C.P. 55080</p></div>
+          <div class="bl"><h3>Horario</h3>
+            <div class="h"><span>Lunes a viernes</span><b>10:00 a 20:00</b></div>
+            <div class="h"><span>Sábado</span><b>9:00 a 18:00</b></div>
+          </div>
+          <div class="acc">
+            <a class="btn btn-b" href="https://wa.me/525545851714?text=Hola%2C%20%C2%BFqu%C3%A9%20horarios%20tienen%20disponibles%20esta%20semana%3F">Ver horarios</a>
+            <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Bamb%C3%BA%20Spa%20Nuevo%20Laredo%20Ecatepec" target="_blank" rel="noopener">Ver opiniones en Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="cierre rev">
+        <p class="ep">Date la pausa</p>
+        <h2 class="A">¿Te apartamos tu sesión esta semana?</h2>
+        <p class="intro">Escríbenos y te confirmamos horario para masaje, quiropráctica o rehabilitación.</p>
+        <div class="acc"><a class="btn btn-b" href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20apartar%20una%20sesi%C3%B3n%20esta%20semana.">Agendar por WhatsApp</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <div>
+      <a class="marca" href="#inicio"><span class="logo-slot">Tu<br>logo</span><span><b>Bambú Spa</b><small>Centro Terapéutico · Nuevo Laredo, Ecatepec</small></span></a>
+      <p style="margin-top:16px;max-width:42ch">Masajes, quiropráctica, osteopatía, fisioterapia, rehabilitación, manos, pies y faciales.</p>
+    </div>
+    <div>
+      <p><b style="color:#fff">Propuesta de sitio elaborada por FixA Consultoría</b></p>
+      <p style="margin-top:6px">Diseño de muestra para presentar al negocio. <a href="https://fixaconsultoria.com" style="color:var(--cana)">fixaconsultoria.com</a></p>
+    </div>
+    <p class="creditos">Fotografías ilustrativas de <a href="https://unsplash.com/@enginakyurt?utm_source=fixa_demos&amp;utm_medium=referral">engin akyurt</a>, <a href="https://unsplash.com/@bastroloog?utm_source=fixa_demos&amp;utm_medium=referral">Bas Peperzak</a>, <a href="https://unsplash.com/@sincerelymedia?utm_source=fixa_demos&amp;utm_medium=referral">Sincerely Media</a>, <a href="https://unsplash.com/@stupox?utm_source=fixa_demos&amp;utm_medium=referral">Stuart Poulton</a>, <a href="https://unsplash.com/@b07sgn?utm_source=fixa_demos&amp;utm_medium=referral">Doan Anh</a>, <a href="https://unsplash.com/@amyhereandthere?utm_source=fixa_demos&amp;utm_medium=referral">Mihyun Ryu</a>, <a href="https://unsplash.com/@tinymountain?utm_source=fixa_demos&amp;utm_medium=referral">Katherine Hanlon</a>, <a href="https://unsplash.com/@cherosi?utm_source=fixa_demos&amp;utm_medium=referral">Cherosi</a>, <a href="https://unsplash.com/@kmile_ch?utm_source=fixa_demos&amp;utm_medium=referral">Camille Brodard</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn btn-o" href="tel:+525519701120">Llamar</a>
+  <a class="btn btn-b" href="https://wa.me/525545851714?text=Hola%2C%20quisiera%20agendar%20una%20sesi%C3%B3n."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

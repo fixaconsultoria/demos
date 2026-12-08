@@ -1,0 +1,287 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · D.Lashes Clinic (San Pedro Atzompa, Tecámac)
+  Concepto: "Precisión de pinza, calma de cabina": el detalle milimétrico de unas pestañas bien puestas y la tranquilidad de una hora para ti.
+  Paleta: Rosa niebla #FBF3F6 (fondo) · Tinta ciruela #2B1622 (texto) · Ciruela #8A2C5A (primario, botones) · Rubor #F1D3DF (superficies) · Cobre suave #B9774A (acento, numerales y líneas finas)
+  Tipografía: Prata (titulares y nombre, serif de alto contraste, editorial de belleza) + Mada (texto, sans limpia y ligera)
+  Logo: hueco punteado "Tu logo" en forma de óvalo vertical (eco de un ojo / espejo de tocador) con línea ciruela. Favicon: inicial D en rubor sobre ciruela.
+  Íconos: SVG lineales finos, trazo 1.5, extremos redondeados.
+  Forma del hero: fotografía a sangre con velo ciruela desde la izquierda y texto encima; en móvil la foto va arriba y el texto entra en una tarjeta que se monta sobre ella.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>D.Lashes Clinic · Pestañas, uñas y faciales en San Pedro Atzompa, Tecámac</title>
+<meta name="description" content="Pestañas, diseño de cejas, uñas, micropigmentación, faciales y nanoplastia en San Pedro Atzompa, Tecámac. También cursos. Agenda tu cita por WhatsApp.">
+<meta property="og:title" content="D.Lashes Clinic · San Pedro Atzompa, Tecámac">
+<meta property="og:description" content="Pestañas, cejas, uñas y faciales. Agenda tu cita por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1718720410649-7524fcb0f0a5?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8ZXllbGFzaCUyMGV4dGVuc2lvbnN8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=630">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%238A2C5A'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23F1D3DF'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Mada:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#FBF3F6;--tinta:#2B1622;--ciruela:#8A2C5A;--rubor:#F1D3DF;--cobre:#B9774A;--gris:#6B5562}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--tinta);font-family:"Mada",system-ui,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.P{font-family:"Prata",Georgia,serif;font-weight:400;line-height:1.1}
+.aviso{background:var(--tinta);color:#F7E8EF;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.aviso a{color:var(--rubor);font-weight:700}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:46px;height:60px;border-radius:50%;border:1.5px dashed var(--ciruela);display:grid;place-items:center;text-align:center;font-size:10px;line-height:1.1;color:var(--ciruela);flex:none;background:#fff}
+.marca b{font-family:"Prata",serif;font-weight:400;font-size:24px;line-height:1;letter-spacing:.01em}
+.marca small{display:block;color:var(--gris);font-size:13.5px;margin-top:4px}
+nav.menu{display:none;gap:28px;font-size:16px}
+nav.menu a{text-decoration:none;color:var(--gris)}nav.menu a:hover{color:var(--ciruela)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:16.5px;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s,color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-c{background:var(--ciruela);color:#fff}.btn-c:hover{background:#73224a;transform:translateY(-2px)}
+.btn-b{background:#fff;color:var(--ciruela)}.btn-b:hover{background:var(--rubor)}
+.btn-o{border-color:var(--ciruela);color:var(--ciruela)}.btn-o:hover{background:var(--ciruela);color:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--cobre);outline-offset:3px}
+.top .btn{display:none}
+
+.hero{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:60% 40%}
+.hero-txt{position:relative;margin:-60px 16px 0;background:#fff;border-radius:26px;padding:28px 22px;box-shadow:0 24px 50px -30px rgba(43,22,34,.5)}
+.hero-txt .linea{display:flex;align-items:center;gap:10px;color:var(--cobre);font-size:15px;font-weight:700}
+.hero-txt .linea::before{content:"";width:28px;height:1px;background:var(--cobre)}
+.hero h1{font-size:clamp(36px,9vw,64px);margin-top:12px}
+.hero h1 em{font-style:italic;color:var(--ciruela)}
+.hero p.lead{color:var(--gris);margin-top:14px;max-width:40ch}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+section{padding:68px 0}
+.sub{color:var(--cobre);font-weight:700;font-size:15px;display:flex;align-items:center;gap:10px}
+.sub::before{content:"";width:28px;height:1px;background:var(--cobre)}
+h2.P{font-size:clamp(30px,6.6vw,48px);margin-top:10px;max-width:20ch}
+.intro{color:var(--gris);max-width:56ch;margin-top:12px}
+
+.menu-serv{display:grid;gap:0;margin-top:30px;border-top:1px solid #E7CFDA}
+.it{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid #E7CFDA;align-items:start}
+.it .n{font-family:"Prata",serif;color:var(--cobre);font-size:24px;line-height:1}
+.it h3{font-family:"Prata",serif;font-weight:400;font-size:23px;line-height:1.2}
+.it p{color:var(--gris);font-size:16.5px;margin-top:4px}
+.it a{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:var(--ciruela);font-weight:700;font-size:15.5px;text-decoration:none;border-bottom:1px solid var(--ciruela);padding-bottom:2px}
+.it a:hover{color:var(--tinta);border-color:var(--tinta)}
+.it a svg{width:16px;height:16px}
+.serv-grid{display:grid;gap:30px}
+.serv-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.serv-fotos img{border-radius:200px 200px 18px 18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.serv-fotos img:nth-child(2){margin-top:40px}
+
+.cursos{background:var(--ciruela);color:#fff;border-radius:30px;overflow:hidden;display:grid}
+.cursos img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.cursos .c{padding:32px 24px}
+.cursos .sub{color:var(--rubor)}.cursos .sub::before{background:var(--rubor)}
+.cursos h2{color:#fff}
+.cursos .intro{color:#F3DCE7}
+.cursos ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.cursos li{display:flex;gap:10px;align-items:flex-start;color:#FCEFF5}
+.cursos li svg{width:20px;height:20px;stroke:var(--rubor);flex:none;margin-top:3px}
+
+.momentos{display:grid;gap:14px;margin-top:30px}
+.mo{background:#fff;border-radius:22px;padding:24px;border:1px solid #EFD9E3}
+.mo .ic{width:48px;height:48px;border-radius:50%;background:var(--rubor);display:grid;place-items:center}
+.mo .ic svg{width:24px;height:24px;stroke:var(--ciruela)}
+.mo h3{font-family:"Prata",serif;font-weight:400;font-size:21px;margin-top:14px}
+.mo p{color:var(--gris);font-size:16.5px;margin-top:4px}
+
+.tira{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;margin-top:28px}
+.tira figure{scroll-snap-align:start}
+.tira img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.tira figcaption{font-size:14.5px;color:var(--gris);margin-top:8px}
+
+.ubic{display:grid;gap:22px;margin-top:30px}
+.mapa{border-radius:24px;overflow:hidden;min-height:320px;background:#f1e3ea;border:1px solid #EFD9E3}
+.mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.datos{background:#fff;border-radius:24px;padding:26px;border:1px solid #EFD9E3}
+.datos h3{font-family:"Prata",serif;font-weight:400;font-size:21px}
+.datos p{color:var(--gris);margin-top:6px;font-size:16.5px}
+.datos .h{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #F2E2E9;font-size:16.5px}
+.datos .h b{font-weight:700}
+.datos .bl+.bl{margin-top:22px}
+
+.cierre{text-align:center;padding:60px 22px;border-radius:30px;background:var(--rubor)}
+.cierre h2{margin-inline:auto}.cierre .intro{margin-inline:auto}.cierre .acc{justify-content:center}.cierre .sub{justify-content:center}
+
+footer{background:var(--tinta);color:#E9D6DF;padding:46px 0 120px;margin-top:40px;font-size:15px}
+footer .marca b{color:#fff}footer .marca small{color:#C3A9B6}
+footer .logo-slot{background:transparent;border-color:var(--rubor);color:var(--rubor)}
+.pie{display:grid;gap:22px}
+.creditos{grid-column:1/-1;font-size:13px;color:#BFA5B2;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;line-height:1.5}
+.creditos a{color:#F7E8EF}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,243,246,.96);backdrop-filter:blur(8px);border-top:1px solid #EFD9E3}
+.barra .btn{padding:13px 10px}
+
+.rev{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rev.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.btn{transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:720px){
+  .momentos{grid-template-columns:repeat(3,1fr)}
+  .tira{grid-auto-columns:calc((100% - 24px)/3)}
+  .cursos{grid-template-columns:1fr 1fr}
+  .cursos img{height:100%;aspect-ratio:auto}
+  .cursos .c{padding:48px 44px}
+}
+@media (min-width:960px){
+  nav.menu{display:flex}.top .btn{display:inline-flex}
+  .hero{min-height:620px;display:flex;align-items:center;border-radius:0 0 40px 40px;overflow:hidden}
+  .hero-foto{position:absolute;inset:0}
+  .hero-foto img{height:100%;aspect-ratio:auto;object-position:center 35%}
+  .hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,22,34,.88) 0%,rgba(138,44,90,.55) 42%,rgba(43,22,34,0) 70%)}
+  .hero-txt{background:transparent;box-shadow:none;margin:0 0 0 max(16px,calc((100% - 1180px)/2));padding:0;max-width:560px;color:#fff;z-index:1}
+  .hero-txt .linea{color:var(--rubor)}.hero-txt .linea::before{background:var(--rubor)}
+  .hero h1 em{color:var(--rubor)}
+  .hero p.lead{color:#F6E4EC}
+  .hero .btn-o{border-color:#fff;color:#fff}.hero .btn-o:hover{background:#fff;color:var(--ciruela)}
+  .serv-grid{grid-template-columns:1.2fr 1fr;gap:60px;align-items:start}
+  .menu-serv{grid-template-columns:1fr 1fr;column-gap:36px}
+  .ubic{grid-template-columns:1.3fr 1fr}
+  .barra{display:none}footer{padding-bottom:46px}
+  .pie{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<div class="wrap">
+  <header class="top">
+    <a class="marca" href="#inicio" aria-label="D.Lashes Clinic, inicio"><span class="logo-slot">Tu<br>logo</span><span><b>D.Lashes Clinic</b><small>San Pedro Atzompa, Tecámac</small></span></a>
+    <nav class="menu" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#cursos">Cursos</a><a href="#cita">Tu cita</a><a href="#ubicacion">Ubicación</a></nav>
+    <a class="btn btn-c" href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20agendar%20una%20cita.">Agendar cita</a>
+  </header>
+</div>
+
+<main id="inicio">
+  <section class="hero" style="padding:0">
+    <div class="hero-foto"><img src="https://images.unsplash.com/photo-1718720410649-7524fcb0f0a5?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8ZXllbGFzaCUyMGV4dGVuc2lvbnN8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=1100" width="1600" height="1100" alt="Especialista colocando extensiones de pestañas a una clienta recostada" fetchpriority="high"></div>
+    <div class="hero-txt rev">
+      <p class="linea">Pestañas · cejas · uñas · faciales</p>
+      <h1 class="P">Una mirada <em>bien hecha</em>, pestaña por pestaña.</h1>
+      <p class="lead">Pestañas, diseño de cejas, uñas, micropigmentación y faciales en San Pedro Atzompa, Tecámac.</p>
+      <div class="acc">
+        <a class="btn btn-c" href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20agendar%20una%20cita%20de%20pesta%C3%B1as.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>
+          Agenda por WhatsApp</a>
+        <a class="btn btn-o" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section id="servicios">
+      <div class="serv-grid">
+        <div>
+          <div class="rev"><p class="sub">Servicios</p><h2 class="P">Todo para tu mirada, tus manos y tu piel</h2><p class="intro">Pregunta precio y horario de cualquier servicio; te contestamos por WhatsApp.</p></div>
+          <div class="menu-serv">
+            <div class="it rev"><span class="n">01</span><div><h3>Pestañas</h3><p>Pestañas para una mirada definida, todos los días.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20pesta%C3%B1as.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+            <div class="it rev"><span class="n">02</span><div><h3>Diseño de cejas</h3><p>Forma y diseño de acuerdo con tu rostro.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20saber%20el%20precio%20del%20dise%C3%B1o%20de%20cejas.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+            <div class="it rev"><span class="n">03</span><div><h3>Uñas</h3><p>Manicure y diseño de uñas a tu gusto.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20u%C3%B1as.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+            <div class="it rev"><span class="n">04</span><div><h3>Micropigmentación</h3><p>Técnica semipermanente; pregunta por las zonas que se trabajan.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20micropigmentaci%C3%B3n.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+            <div class="it rev"><span class="n">05</span><div><h3>Faciales y aparatología</h3><p>Limpiezas faciales y tratamientos con equipo.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20faciales.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+            <div class="it rev"><span class="n">06</span><div><h3>Nanoplastia</h3><p>Tratamiento capilar para un cabello liso y manejable.</p><a href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20saber%20el%20precio%20de%20la%20nanoplastia.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+          </div>
+        </div>
+        <div class="serv-fotos rev">
+          <img src="https://images.unsplash.com/photo-1735151226446-1d364b4adc2f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZXllbGFzaCUyMGV4dGVuc2lvbnN8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1200" width="900" height="1200" loading="lazy" alt="Colocación de extensiones de pestañas con pinza">
+          <img src="https://images.unsplash.com/photo-1659391542239-9648f307c0b1?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8bWFuaWN1cmUlMjBuYWlscyUyMHNhbG9ufGVufDF8MHx8fDE3OTY3MTY2ODJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1200" width="900" height="1200" loading="lazy" alt="Manicurista aplicando esmalte en las uñas de una clienta">
+        </div>
+      </div>
+    </section>
+
+    <section id="cursos" style="padding-top:10px">
+      <div class="cursos rev">
+        <img src="https://images.unsplash.com/photo-1770999086860-143f54adf01b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8ZXllbGFzaCUyMGV4dGVuc2lvbnN8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=700" width="900" height="700" loading="lazy" alt="Pinza sobre una bandeja de pestañas para extensiones">
+        <div class="c">
+          <p class="sub">Cursos</p>
+          <h2 class="P">¿Quieres aprender el oficio?</h2>
+          <p class="intro">Además de atender a clientas, en D.Lashes Clinic se imparten cursos de belleza. Pregunta por las próximas fechas y el temario.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Fechas y cupo por WhatsApp</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Clases en el mismo estudio de San Pedro Atzompa</li>
+          </ul>
+          <div class="acc"><a class="btn btn-b" href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20pr%C3%B3ximos%20cursos.">Preguntar por cursos</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cita">
+      <div class="rev"><p class="sub">Tu cita</p><h2 class="P">Así de fácil es apartar tu lugar</h2></div>
+      <div class="momentos">
+        <div class="mo rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg></span><h3>Escríbenos</h3><p>Dinos qué servicio quieres y qué día te acomoda.</p></div>
+        <div class="mo rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><h3>Aparta tu horario</h3><p>Te confirmamos la hora disponible entre semana o sábado.</p></div>
+        <div class="mo rev"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/></svg></span><h3>Relájate</h3><p>Llega, recuéstate y sal con la mirada lista.</p></div>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="rev"><p class="sub">Así se vive</p><h2 class="P">Detalles que se notan</h2></div>
+      <div class="tira rev">
+        <figure><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8bWFuaWN1cmUlMjBuYWlscyUyMHNhbG9ufGVufDF8MHx8fDE3OTY3MTY2ODJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125" width="900" height="1125" loading="lazy" alt="Uñas secando bajo lámpara de manicure"><figcaption>Uñas</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1683408640631-2c99fff964d7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8ZmFjaWFsJTIwdHJlYXRtZW50JTIwYmVhdXR5fGVufDF8MHx8fDE3OTY3MTY2ODN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125" width="900" height="1125" loading="lazy" alt="Clienta recostada con los ojos cerrados durante un facial"><figcaption>Faciales</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1684014286330-ddbeb4a40c92?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8ZmFjaWFsJTIwdHJlYXRtZW50JTIwYmVhdXR5fGVufDF8MHx8fDE3OTY3MTY2ODN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125" width="900" height="1125" loading="lazy" alt="Especialista realizando un tratamiento facial"><figcaption>Aparatología</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="ubicacion">
+      <div class="rev"><p class="sub">Ubicación y horario</p><h2 class="P">Te esperamos en San Pedro Atzompa</h2></div>
+      <div class="ubic">
+        <div class="mapa rev"><iframe title="Mapa de D.Lashes Clinic" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle%20Insurgentes%202%2C%20San%20Pedro%20Atzompa%2C%2055770%20Tec%C3%A1mac%2C%20M%C3%A9x.&amp;z=16&amp;output=embed"></iframe></div>
+        <div class="datos rev">
+          <div class="bl"><h3>Dirección</h3><p>Calle Insurgentes 2 (Reforma Insurgentes), San Pedro Atzompa, Tecámac, Edo. Méx., C.P. 55770</p></div>
+          <div class="bl"><h3>Horario</h3>
+            <div class="h"><span>Lunes a viernes</span><b>8:00 a 21:00</b></div>
+            <div class="h"><span>Sábado</span><b>8:00 a 15:00</b></div>
+          </div>
+          <div class="acc">
+            <a class="btn btn-c" href="https://wa.me/525578936139?text=Hola%2C%20%C2%BFqu%C3%A9%20horarios%20tienen%20disponibles%20esta%20semana%3F">Ver horarios disponibles</a>
+            <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=D.Lashes%20Clinic%20San%20Pedro%20Atzompa%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="cierre rev">
+        <p class="sub">Tu momento</p>
+        <h2 class="P">¿Apartamos tu cita esta semana?</h2>
+        <p class="intro">Escríbenos y te confirmamos horario para pestañas, cejas, uñas o facial.</p>
+        <div class="acc"><a class="btn btn-c" href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20apartar%20una%20cita%20esta%20semana.">Agendar por WhatsApp</a></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap pie">
+    <div>
+      <a class="marca" href="#inicio"><span class="logo-slot">Tu<br>logo</span><span><b>D.Lashes Clinic</b><small>San Pedro Atzompa, Tecámac · 55 7893 6139</small></span></a>
+      <p style="margin-top:16px;max-width:42ch">Pestañas, cejas, uñas, micropigmentación, faciales, nanoplastia y cursos.</p>
+    </div>
+    <div>
+      <p><b style="color:#fff">Propuesta de sitio elaborada por FixA Consultoría</b></p>
+      <p style="margin-top:6px">Diseño de muestra para presentar al negocio. <a href="https://fixaconsultoria.com" style="color:var(--rubor)">fixaconsultoria.com</a></p>
+    </div>
+    <p class="creditos">Fotografías ilustrativas de <a href="https://unsplash.com/@nnuz?utm_source=fixa_demos&amp;utm_medium=referral">nastiia nikitenko</a>, <a href="https://unsplash.com/@victorsirbu04?utm_source=fixa_demos&amp;utm_medium=referral">Victor Sirbu</a>, <a href="https://unsplash.com/@jessicadonnelly?utm_source=fixa_demos&amp;utm_medium=referral">Jessica Donnelly</a>, <a href="https://unsplash.com/@st_lehner?utm_source=fixa_demos&amp;utm_medium=referral">Stefan Lehner</a>, <a href="https://unsplash.com/@giorgiotrovato?utm_source=fixa_demos&amp;utm_medium=referral">Giorgio Trovato</a>, <a href="https://unsplash.com/@masumrh?utm_source=fixa_demos&amp;utm_medium=referral">Masum Rahimi</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn btn-o" href="tel:+525578936139">Llamar</a>
+  <a class="btn btn-c" href="https://wa.me/525578936139?text=Hola%2C%20quisiera%20agendar%20una%20cita."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

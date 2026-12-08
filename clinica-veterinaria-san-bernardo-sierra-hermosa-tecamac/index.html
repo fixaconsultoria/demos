@@ -1,0 +1,362 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Clínica Veterinaria San Bernardo (Sierra Hermosa, Tecámac)
+  Concepto: "La guardia del barrio": una clínica de colonia que responde de día y también de noche, con la calma de quien conoce a sus pacientes por su nombre.
+  Paleta: Salvia clara #F3F6F1 (fondo) · Pino #163A2C (texto, bandas nocturnas) · Verde clínica #1E6B4E (primario, botones) · Ámbar farol #F2A93B (acento: noche, alertas) · Blanco #FFFFFF (tarjetas)
+  Tipografía: Signika (titulares y nombre de marca, robusta y amable) + PT Sans (texto, muy legible)
+  Logo: hueco punteado "Tu logo" cuadrado de esquinas suaves en verde clínica. Favicon: inicial S en ámbar sobre pino.
+  Íconos: SVG lineales trazo 1.9, extremos redondeados.
+  Forma del hero: texto a la izquierda y foto en marco con esquina superior derecha muy redondeada (forma de "casa"), con insignia ámbar de guardia nocturna.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clínica Veterinaria San Bernardo · Sierra Hermosa, Tecámac</title>
+<meta name="description" content="Clínica veterinaria en Sierra Hermosa, Tecámac: consultas, vacunas, cirugía, hospitalización, estética canina, pensión y urgencias nocturnas con confirmación previa. Citas por WhatsApp.">
+<meta property="og:title" content="Clínica Veterinaria San Bernardo · Sierra Hermosa, Tecámac">
+<meta property="og:description" content="Consultas, cirugía, hospitalización y urgencia nocturna con confirmación previa. Escríbanos por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1700665537604-412e89a285c3?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8dmV0ZXJpbmFyeSUyMHN1cmdlcnl8ZW58MXwwfHx8MTc5NjcxNjY4M3ww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=630">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23163A2C'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23F2A93B'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Signika:wght@500;600;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#F3F6F1;--pino:#163A2C;--verde:#1E6B4E;--ambar:#F2A93B;--gris:#4D5E55;--linea:#D5DFD7;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--pino);font-family:"PT Sans",system-ui,sans-serif;font-size:17.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.S{font-family:"Signika",system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+.aviso{background:var(--pino);color:#E7EFE9;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.aviso a{color:var(--ambar);font-weight:700}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:56px;height:56px;border-radius:14px;border:2px dashed var(--verde);display:grid;place-items:center;text-align:center;font-size:10.5px;line-height:1.1;color:var(--verde);background:#fff;flex:none;font-weight:700}
+.marca b{font-family:"Signika",sans-serif;font-weight:700;font-size:21px;line-height:1.05;display:block}
+.marca small{display:block;color:var(--gris);font-size:13.5px;margin-top:2px}
+nav.menu{display:none;gap:26px;font-weight:700;font-size:15.5px}
+nav.menu a{text-decoration:none;color:var(--gris)}nav.menu a:hover{color:var(--verde)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16.5px;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s,color .2s;font-family:"Signika",sans-serif}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-v{background:var(--verde);color:#fff}.btn-v:hover{background:#185a41;transform:translateY(-2px)}
+.btn-a{background:var(--ambar);color:#2a1c05}.btn-a:hover{background:#f6bb5d;transform:translateY(-2px)}
+.btn-o{border-color:var(--verde);color:var(--verde);background:transparent}.btn-o:hover{background:var(--verde);color:#fff}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.top .btn{display:none}
+
+.hero{display:grid;gap:30px;padding:14px 0 60px;align-items:center}
+.etq{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--linea);border-radius:999px;padding:6px 14px 6px 8px;font-size:14.5px;color:var(--gris)}
+.etq i{width:22px;height:22px;border-radius:50%;background:var(--verde);display:grid;place-items:center}
+.etq i svg{width:13px;height:13px;stroke:#fff}
+.hero h1{font-size:clamp(40px,10vw,72px);margin-top:18px}
+.hero h1 span{color:var(--verde)}
+.hero p.lead{color:var(--gris);font-size:19px;max-width:38ch;margin-top:16px}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.foto-hero{position:relative}
+.foto-hero img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r) 120px var(--r) var(--r);object-position:40% 50%}
+.insignia{position:absolute;left:-6px;bottom:-22px;background:var(--pino);color:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:290px;box-shadow:0 18px 36px -18px rgba(22,58,44,.6)}
+.insignia .luna{width:44px;height:44px;border-radius:50%;background:var(--ambar);display:grid;place-items:center;flex:none}
+.insignia .luna svg{width:24px;height:24px;stroke:#2a1c05}
+.insignia b{font-family:"Signika",sans-serif;font-size:17px;display:block;line-height:1.15}
+.insignia small{font-size:13.5px;color:#CFE0D6;line-height:1.3;display:block}
+
+section{padding:64px 0}
+.kicker{font-family:"Signika",sans-serif;color:var(--verde);font-weight:600;font-size:16px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--ambar)}
+h2.S{font-size:clamp(30px,6.4vw,46px);margin-top:10px;max-width:22ch}
+.intro{color:var(--gris);max-width:58ch;margin-top:12px}
+
+.servicios{display:grid;gap:16px;margin-top:34px}
+.sv{background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s}
+.sv:hover{transform:translateY(-4px);box-shadow:0 20px 36px -26px rgba(22,58,44,.5)}
+.sv .ic{width:50px;height:50px;border-radius:14px;background:#E3EFE7;display:grid;place-items:center}
+.sv .ic svg{width:26px;height:26px;stroke:var(--verde)}
+.sv h3{font-family:"Signika",sans-serif;font-size:21px;font-weight:700}
+.sv p{color:var(--gris);font-size:16px;flex:1}
+.sv a{align-self:flex-start;font-weight:700;color:var(--verde);text-decoration:none;display:inline-flex;gap:8px;align-items:center;font-size:15.5px;padding:8px 0;border-bottom:2px solid var(--ambar)}
+.sv a:hover{color:var(--pino)}
+.sv a svg{width:18px;height:18px}
+
+.noche{background:var(--pino);color:#fff;border-radius:28px;padding:34px 24px;display:grid;gap:28px;position:relative;overflow:hidden}
+.noche::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,169,59,.35),transparent 70%)}
+.noche h2{color:#fff}
+.noche .intro{color:#CFE0D6}
+.noche .kicker{color:var(--ambar)}
+.tarifas{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:8px 20px;position:relative;z-index:1}
+.tarifas div{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:16.5px}
+.tarifas div:last-of-type{border-bottom:0}
+.tarifas b{font-family:"Signika",sans-serif;color:var(--ambar);font-size:20px;white-space:nowrap}
+.tarifas p{font-size:13.5px;color:#B8CDC1;padding:6px 0 14px;line-height:1.4}
+
+.pasos{display:grid;gap:14px;margin-top:30px;counter-reset:p}
+.paso{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start;background:#fff;border-radius:var(--r);padding:20px;border:1px solid var(--linea)}
+.paso::before{counter-increment:p;content:counter(p);width:54px;height:54px;border-radius:50%;background:var(--ambar);display:grid;place-items:center;font-family:"Signika",sans-serif;font-weight:700;font-size:24px;color:#2a1c05}
+.paso h3{font-family:"Signika",sans-serif;font-size:20px}
+.paso p{color:var(--gris);font-size:16px;margin-top:4px}
+
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.galeria figure{position:relative;overflow:hidden;border-radius:18px}
+.galeria img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .6s}
+.galeria figure:hover img{transform:scale(1.04)}
+.galeria figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--pino);font-size:13.5px;font-weight:700;padding:5px 10px;border-radius:8px}
+.galeria .ancha{grid-column:span 2}
+.galeria .ancha img{aspect-ratio:16/9}
+
+.ubic{display:grid;gap:22px;margin-top:30px}
+.mapa{border-radius:var(--r);overflow:hidden;border:1px solid var(--linea);min-height:320px;background:#e5ece7}
+.mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.datos{background:#fff;border-radius:var(--r);padding:24px;border:1px solid var(--linea)}
+.datos h3{font-family:"Signika",sans-serif;font-size:20px;display:flex;align-items:center;gap:10px}
+.datos h3 svg{width:22px;height:22px;stroke:var(--verde)}
+.datos p{color:var(--gris);margin-top:6px;font-size:16px}
+.datos .h{display:flex;justify-content:space-between;gap:12px;font-size:16px;padding:8px 0;border-bottom:1px solid var(--linea)}
+.datos .h:last-of-type{border-bottom:0}
+.datos .h span:last-child{font-weight:700;color:var(--pino);text-align:right}
+.datos .bloque+.bloque{margin-top:22px}
+.datos .acc{margin-top:18px}
+
+.cierre{text-align:center;background:linear-gradient(180deg,#fff,#E9F1EC);border-radius:30px;padding:48px 22px;border:1px solid var(--linea)}
+.cierre h2{margin-inline:auto}
+.cierre .intro{margin-inline:auto}
+.cierre .acc{justify-content:center}
+
+footer{background:var(--pino);color:#D4E2DA;padding:44px 0 120px;margin-top:40px;font-size:15px}
+footer .marca b{color:#fff}
+footer .logo-slot{background:transparent;border-color:var(--ambar);color:var(--ambar)}
+footer .marca small{color:#A8BFB2}
+.pie{display:grid;gap:22px}
+.creditos{grid-column:1/-1;font-size:13px;color:#A8BFB2;line-height:1.5;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+.creditos a{color:#E7EFE9}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(243,246,241,.96);backdrop-filter:blur(8px);border-top:1px solid var(--linea)}
+.barra .btn{padding:13px 10px;font-size:16px}
+
+.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rev.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.sv,.btn,.galeria img{transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:720px){
+  .servicios{grid-template-columns:1fr 1fr}
+  .pasos{grid-template-columns:repeat(3,1fr)}
+  .paso{grid-template-columns:1fr}
+  .galeria{grid-template-columns:repeat(4,1fr)}
+  .galeria .ancha{grid-column:span 2}
+  .galeria .ancha img{aspect-ratio:auto}
+}
+@media (min-width:960px){
+  nav.menu{display:flex}
+  .top .btn{display:inline-flex}
+  .hero{grid-template-columns:1.05fr 1fr;gap:54px;padding:28px 0 70px}
+  .hero h1{font-size:62px}
+  .servicios{grid-template-columns:repeat(3,1fr)}
+  .noche{grid-template-columns:1.1fr 1fr;padding:54px 50px;align-items:center}
+  .ubic{grid-template-columns:1.3fr 1fr}
+  .barra{display:none}
+  footer{padding-bottom:44px}
+  .pie{grid-template-columns:1fr 1fr;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="marca" href="#inicio" aria-label="Clínica Veterinaria San Bernardo, inicio">
+      <span class="logo-slot">Tu<br>logo</span>
+      <span><b>Clínica Veterinaria<br>San Bernardo</b><small>Sierra Hermosa, Tecámac</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#servicios">Servicios</a><a href="#noche">Urgencias</a><a href="#como">Cómo agendar</a><a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn btn-v" href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20para%20mi%20mascota.">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.8c.3 2.6 2.6 5 5.3 5.6l1.2-1.3 2 .9-.4 1.8c-4.2.4-8.9-3.9-9-8.1l1.8-.5.9 2z"/></svg>
+      Agendar cita</a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" style="padding-top:14px">
+      <div class="rev">
+        <span class="etq"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i>Clínica de colonia en Sierra Hermosa</span>
+        <h1 class="S">Cuidamos a su perro y a su gato <span>de día y, si hace falta, de noche.</span></h1>
+        <p class="lead">Consultas, vacunas, cirugía, hospitalización, estética canina y pensión, aquí en Sierra Hermosa, Tecámac. Escríbanos antes de venir y le confirmamos disponibilidad.</p>
+        <div class="acc">
+          <a class="btn btn-v" href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20para%20mi%20mascota.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.8c.3 2.6 2.6 5 5.3 5.6l1.2-1.3 2 .9-.4 1.8c-4.2.4-8.9-3.9-9-8.1l1.8-.5.9 2z"/></svg>
+            Escribir por WhatsApp</a>
+          <a class="btn btn-o" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <div class="foto-hero rev">
+        <img src="https://images.unsplash.com/photo-1700665537604-412e89a285c3?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8dmV0ZXJpbmFyeSUyMHN1cmdlcnl8ZW58MXwwfHx8MTc5NjcxNjY4M3ww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop&amp;h=1280" width="1600" height="1280" alt="Dos médicos veterinarios revisan a un perro sobre la mesa de exploración" fetchpriority="high">
+        <div class="insignia">
+          <span class="luna"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
+          <span><b>Urgencia nocturna</b><small>De 20:00 a 07:00, con confirmación previa por llamada o WhatsApp</small></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="rev">
+        <p class="kicker">Lo que atendemos</p>
+        <h2 class="S">Todo lo que su mascota necesita, en un solo lugar de la colonia</h2>
+        <p class="intro">Pregunte precio o disponibilidad de cualquier servicio: le contestamos por WhatsApp.</p>
+      </div>
+      <div class="servicios">
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span>
+          <h3>Consulta general</h3>
+          <p>Revisión completa en clínica o, si lo prefiere, consulta a domicilio.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20preguntar%20el%20precio%20de%20una%20consulta%20para%20mi%20mascota.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4M19 5l-9.5 9.5M14 4l6 6M7.5 12.5l4 4L6 22l-4-4z"/></svg></span>
+          <h3>Vacunas y desparasitación</h3>
+          <p>Esquema para cachorros, gatitos y refuerzos de adultos.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20preguntar%20por%20vacunas%20y%20desparasitaci%C3%B3n%20para%20mi%20mascota.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L15 9"/><path d="M14 4l6 6-3 3-6-6z"/><path d="M4 20l3-1-2-2z"/></svg></span>
+          <h3>Cirugía</h3>
+          <p>Procedimientos quirúrgicos con valoración previa de su mascota.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20una%20cirug%C3%ADa%20para%20mi%20mascota.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V8M3 14h18v4M21 18v-6a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg></span>
+          <h3>Hospitalización</h3>
+          <p>Seguimiento cuando su mascota necesita quedarse en observación.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20hospitalizaci%C3%B3n%20para%20mi%20mascota.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 18M8.5 16.5L20 6"/></svg></span>
+          <h3>Estética canina</h3>
+          <p>Baño y corte para que regrese a casa limpio y cómodo.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20agendar%20ba%C3%B1o%20y%20est%C3%A9tica%20para%20mi%20perro.">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+        <article class="sv rev">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
+          <h3>Pensión</h3>
+          <p>Hospedaje para su mascota cuando sale de viaje. Con reservación.</p>
+          <a href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20reservar%20pensi%C3%B3n%20para%20mi%20mascota.">Preguntar disponibilidad <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="noche" style="padding-top:20px">
+      <div class="noche rev">
+        <div style="position:relative;z-index:1">
+          <p class="kicker">Si es de noche</p>
+          <h2 class="S">Antes de salir de casa, escríbanos o llámenos</h2>
+          <p class="intro">Atendemos urgencias nocturnas con confirmación previa, en clínica o a domicilio. Así sabe que alguien le está esperando cuando llegue.</p>
+          <div class="acc">
+            <a class="btn btn-a" href="tel:+525537491317">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+              Llamar ahora</a>
+            <a class="btn btn-o" style="border-color:#fff;color:#fff" href="https://wa.me/525537491317?text=Hola%2C%20tengo%20una%20urgencia%20con%20mi%20mascota.%20%C2%BFPueden%20atenderme%3F">WhatsApp de urgencia</a>
+          </div>
+        </div>
+        <div class="tarifas">
+          <div><span>Consulta en clínica</span><b>$300</b></div>
+          <div><span>Consulta a domicilio</span><b>$600</b></div>
+          <div><span>Urgencia nocturna en clínica</span><b>$600</b></div>
+          <div><span>Urgencia nocturna a domicilio</span><b>$950</b></div>
+          <p>Tarifas publicadas por la clínica en enero de 2026; confírmelas por WhatsApp. En la primera visita a domicilio se solicita un anticipo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="como">
+      <div class="rev">
+        <p class="kicker">Cómo agendar</p>
+        <h2 class="S">Tres pasos y su mascota ya tiene lugar</h2>
+      </div>
+      <div class="pasos">
+        <div class="paso rev"><div><h3>Escríbanos</h3><p>Cuéntenos qué le pasa a su mascota y qué servicio busca.</p></div></div>
+        <div class="paso rev"><div><h3>Le confirmamos</h3><p>Le respondemos con el horario disponible, en clínica o a domicilio.</p></div></div>
+        <div class="paso rev"><div><h3>Le atendemos</h3><p>Llegue a la hora acordada o espérenos en casa.</p></div></div>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="rev">
+        <p class="kicker">Así se vive</p>
+        <h2 class="S">Pacientes de cuatro patas, trato de vecinos</h2>
+      </div>
+      <div class="galeria">
+        <figure class="ancha rev"><img src="https://images.unsplash.com/photo-1703733570180-60c254b84d38?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8dmV0ZXJpbmFyaWFuJTIwZXhhbWluaW5nJTIwZG9nfGVufDF8MHx8fDE3OTY3MTY2ODJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600" width="900" height="600" loading="lazy" alt="Médico veterinario revisa con calma a un perro"><figcaption>Consulta</figcaption></figure>
+        <figure class="rev"><img src="https://images.unsplash.com/photo-1728013274420-ed02b1f58887?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTB8fHZldGVyaW5hcnklMjBjbGluaWMlMjBjYXR8ZW58MXwwfHx8MTc5NjcxNjY4Mnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Gatito blanco en manos de un veterinario durante la revisión"><figcaption>Gatos</figcaption></figure>
+        <figure class="rev"><img src="https://images.unsplash.com/photo-1625321150203-cea4bee44b54?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTJ8fGRvZyUyMGdyb29taW5nJTIwYmF0aHxlbnwxfDB8fHwxNzk2NzE2NjgzfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Perro de pelo largo secándose con secadora después del baño"><figcaption>Estética</figcaption></figure>
+        <figure class="rev"><img src="https://images.unsplash.com/photo-1630359486912-4b085e38f1e7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8dmV0ZXJpbmFyaWFuJTIwZXhhbWluaW5nJTIwZG9nfGVufDF8MHx8fDE3OTY3MTY2ODJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Bulldog francés sentado sobre una mesa de exploración"><figcaption>Revisión</figcaption></figure>
+        <figure class="rev"><img src="https://images.unsplash.com/photo-1593483316242-efb5420596ca?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8dmV0ZXJpbmFyeSUyMGNsaW5pYyUyMGNhdHxlbnwxfDB8fHwxNzk2NzE2NjgyfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900" width="900" height="900" loading="lazy" alt="Gato atigrado naranja mirando de frente"><figcaption>Vacunas</figcaption></figure>
+        <figure class="ancha rev"><img src="https://images.unsplash.com/photo-1664902275922-9cd136203ba1?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OXx8dmV0ZXJpbmFyeSUyMHN1cmdlcnl8ZW58MXwwfHx8MTc5NjcxNjY4M3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600" width="900" height="600" loading="lazy" alt="Instrumental quirúrgico esterilizado sobre campo azul"><figcaption>Cirugía</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="ubicacion">
+      <div class="rev">
+        <p class="kicker">Ubicación y horario</p>
+        <h2 class="S">Estamos en Sierra Hermosa</h2>
+      </div>
+      <div class="ubic">
+        <div class="mapa rev"><iframe title="Mapa de Clínica Veterinaria San Bernardo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Calle%20Rancho%20La%20Lupita%20Mz%2038%20Lt%2010%2C%20Sierra%20Hermosa%2C%2055749%20Tec%C3%A1mac%2C%20M%C3%A9x.&amp;z=16&amp;output=embed"></iframe></div>
+        <div class="datos rev">
+          <div class="bloque">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Dirección</h3>
+            <p>Calle Rancho La Lupita Mz 38 Lt 10, Casa 3, Sierra Hermosa, Tecámac, Edo. Méx., C.P. 55749</p>
+          </div>
+          <div class="bloque">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horario</h3>
+            <div class="h"><span>Lunes a viernes</span><span>10:30 a 19:30</span></div>
+            <div class="h"><span>Sábado</span><span>10:30 a 16:30</span></div>
+            <div class="h"><span>Urgencia nocturna</span><span>20:00 a 07:00, con confirmación</span></div>
+          </div>
+          <div class="acc">
+            <a class="btn btn-v" href="https://wa.me/525537491317?text=Hola%2C%20%C2%BFme%20pueden%20confirmar%20si%20hay%20lugar%20hoy%20para%20mi%20mascota%3F">Confirmar disponibilidad</a>
+            <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Veterinaria%20San%20Bernardo%20Sierra%20Hermosa%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="cierre rev">
+        <p class="kicker" style="justify-content:center">Su mascota en buenas manos</p>
+        <h2 class="S">¿Le agendamos una consulta esta semana?</h2>
+        <p class="intro">Escríbanos por WhatsApp y le respondemos con el horario disponible.</p>
+        <div class="acc">
+          <a class="btn btn-v" href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20esta%20semana.">Agendar por WhatsApp</a>
+          <a class="btn btn-o" href="tel:+525537491317">Llamar al 55 3749 1317</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap pie">
+    <div>
+      <a class="marca" href="#inicio"><span class="logo-slot">Tu<br>logo</span><span><b>Clínica Veterinaria San Bernardo</b><small>Sierra Hermosa, Tecámac · 55 3749 1317</small></span></a>
+      <p style="margin-top:16px;max-width:44ch">Consultas, vacunas, cirugía, hospitalización, estética canina, pensión y urgencias nocturnas con confirmación previa.</p>
+    </div>
+    <div>
+      <p><b style="color:#fff">Propuesta de sitio elaborada por FixA Consultoría</b></p>
+      <p style="margin-top:6px">Diseño de muestra para presentar al negocio. <a href="https://fixaconsultoria.com" style="color:var(--ambar)">fixaconsultoria.com</a></p>
+    </div>
+    <p class="creditos">Fotografías ilustrativas de <a href="https://unsplash.com/@jonatanbustos25?utm_source=fixa_demos&amp;utm_medium=referral">Jonatan Bustos</a>, <a href="https://unsplash.com/@_karsten?utm_source=fixa_demos&amp;utm_medium=referral">Karsten Winegeart</a>, <a href="https://unsplash.com/@judy_beth_morris_idaho?utm_source=fixa_demos&amp;utm_medium=referral">Judy Beth Morris</a>, <a href="https://unsplash.com/@jballa?utm_source=fixa_demos&amp;utm_medium=referral">J. Balla Photography</a>, <a href="https://unsplash.com/@answer603?utm_source=fixa_demos&amp;utm_medium=referral">Sam Chang</a>, <a href="https://unsplash.com/@jonathanborba?utm_source=fixa_demos&amp;utm_medium=referral">Jonathan Borba</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn btn-o" href="tel:+525537491317"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+  <a class="btn btn-v" href="https://wa.me/525537491317?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20para%20mi%20mascota."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>WhatsApp</a>
+</div>
+
+<script>
+(function(){var els=document.querySelectorAll('.rev');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
