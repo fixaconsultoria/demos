@@ -1,0 +1,247 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Óptica Martínez (propuesta FixA)
+  Concepto: "enfoque": la página se lee como una revista de moda cruzada con una cartilla de agudeza visual.
+  Paleta: Blanco óptico #FFFFFF (fondo) · Tinta #121212 (texto/titulares) · Rojo cartilla #C51F2E (primario/acento)
+          Gris lente #F0EFEC (superficies) · Grafito #5B5B5B (texto secundario).
+  Tipografía: Gloock (marca y titulares, serif editorial de alto contraste) + Sofia Sans (texto).
+  Motivo: filas de letras de cartilla que se hacen pequeñas; recortes circulares como lentes.
+  Logo: hueco punteado rojo "Tu logo" circular; favicon = M en rojo.
+  Íconos: SVG lineales 1.6px.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Óptica Martínez · San Martín Azcatepec, Tecámac</title>
+<meta name="description" content="Óptica Martínez en Francisco Villa 157, San Martín Azcatepec, Tecámac: examen visual, armazones, lentes para graduaciones altas, antirreflejante y lentes de contacto. Escribe por WhatsApp.">
+<meta property="og:title" content="Óptica Martínez · Tecámac">
+<meta property="og:description" content="Examen visual, armazones y lentes en San Martín Azcatepec. Pregunta por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1659353884792-c2c21739820d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTl8fG9wdG9tZXRyaXN0JTIwZXllJTIwZXhhbXxlbnwxfDB8fHwxNzk2ODAzMDc4fDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23C51F2E'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--ink:#121212;--red:#C51F2E;--lens:#F0EFEC;--graph:#5B5B5B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Sofia Sans",system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:18px;line-height:1.55;padding-bottom:72px}
+@media(min-width:900px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.02}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+.notice{background:var(--ink);color:#eee;font-size:13px;text-align:center;padding:8px 16px}
+.notice a{color:#ff8a94;font-weight:600}
+header{border-bottom:1px solid var(--ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.brandbox{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:50px;height:50px;border:1.5px dashed var(--red);border-radius:50%;display:grid;place-items:center;font-size:10px;line-height:1.1;text-align:center;color:var(--red);font-weight:600;flex:none}
+.brand{font-size:25px}
+.brand small{display:block;font-family:"Sofia Sans",system-ui,sans-serif;font-size:12.5px;letter-spacing:.16em;color:var(--graph);margin-top:3px}
+.nav{display:none;gap:26px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none}.nav a:hover{color:var(--red)}
+@media(min-width:960px){.nav{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:.2s;border:1.5px solid transparent}
+.btn svg{width:20px;height:20px}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover,.btn-red:focus-visible{background:#a51825}
+.btn-ink{border-color:var(--ink);color:var(--ink)}.btn-ink:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+/* hero */
+.hero{padding:40px 0 70px}
+.hero .wrap{display:grid;gap:36px;align-items:end}
+@media(min-width:940px){.hero .wrap{grid-template-columns:1.15fr 1fr}}
+.issue{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.14em;font-weight:700;border-bottom:1px solid #ddd;padding-bottom:10px;margin-bottom:22px;color:var(--graph)}
+.hero h1{font-size:clamp(52px,10vw,118px);letter-spacing:-.02em}
+.hero h1 span{color:var(--red)}
+.chart{font-family:Gloock,serif;text-align:left;margin:22px 0 22px;line-height:1.1;color:var(--ink);letter-spacing:.32em}
+.chart div:nth-child(1){font-size:28px}.chart div:nth-child(2){font-size:20px}.chart div:nth-child(3){font-size:14px;color:var(--graph)}
+.hero p{font-size:19px;color:var(--graph);max-width:500px;margin-bottom:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative}
+.frame .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.lensc{position:absolute;width:44%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid #fff;left:-14px;bottom:-24px;box-shadow:0 16px 30px -16px rgba(0,0,0,.4)}
+.lensc img{width:100%;height:100%;object-fit:cover}
+.caption{font-size:13px;color:var(--graph);margin-top:8px}
+/* marquee */
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:Gloock;font-size:22px}
+.ticker .t{display:inline-block;animation:tick 30s linear infinite}
+.ticker span{margin:0 26px}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* servicios */
+section{padding:84px 0}
+.kicker{font-size:13px;letter-spacing:.16em;font-weight:700;color:var(--red)}
+.sec-title{font-size:clamp(36px,6vw,64px);margin:10px 0 14px;letter-spacing:-.01em}
+.lead{color:var(--graph);max-width:600px}
+.svc{display:grid;gap:40px;margin-top:40px}
+@media(min-width:940px){.svc{grid-template-columns:1fr 1.3fr;align-items:start}}
+.svc .pic{position:sticky;top:20px}
+.svc .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.list{border-top:1.5px solid var(--ink)}
+.it{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:24px 0;border-bottom:1px solid #d6d6d6}
+.it .no{font-family:Gloock;font-size:24px;color:var(--red)}
+.it h3{font-size:28px;margin-bottom:6px}
+.it p{color:var(--graph);font-size:16.5px;margin-bottom:10px}
+.ask{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--red);padding-bottom:1px}
+.ask:hover{color:var(--red)}
+.ask svg{width:16px;height:16px}
+/* rostro */
+.faces{background:var(--lens)}
+.fgrid{display:grid;gap:16px;margin-top:40px}
+@media(min-width:700px){.fgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.fgrid{grid-template-columns:repeat(4,1fr)}}
+.fc{background:#fff;padding:26px 22px;border-radius:4px;border-top:4px solid var(--ink)}
+.fc svg{width:64px;height:64px;color:var(--ink);margin-bottom:14px}
+.fc h3{font-size:24px;margin-bottom:6px}
+.fc p{color:var(--graph);font-size:16px}
+.fc b{color:var(--red);font-weight:700}
+/* galería */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:36px}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1;border-radius:4px}
+@media(min-width:900px){.gal{grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px}.gal img{aspect-ratio:auto}.gal .tall{grid-row:span 2}}
+.gal .round{border-radius:50%}
+/* visita */
+.visit{display:grid;gap:26px}
+@media(min-width:900px){.visit{grid-template-columns:1fr 1.2fr}}
+.vc{border:1.5px solid var(--ink);padding:30px;border-radius:4px}
+.vr{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid #e2e2e2}
+.vr:last-of-type{border:0}
+.vr svg{width:22px;height:22px;color:var(--red);flex:none;margin-top:3px}
+.vr b{display:block}
+.vr span{color:var(--graph);font-size:16px}
+.map{min-height:360px;border-radius:4px;overflow:hidden;background:var(--lens)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+.close{background:var(--ink);color:#fff;text-align:center}
+.close h2{font-size:clamp(40px,7vw,80px)}
+.close h2 span{color:#ff6b78}
+.close p{color:#bdbdbd;max-width:520px;margin:14px auto 26px}
+footer{padding:40px 0 30px;font-size:14px;color:var(--graph);border-top:1px solid var(--ink)}
+.fg{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer .fixa{margin-top:10px}footer .fixa a{color:var(--red);font-weight:700}
+.credits{margin-top:16px;font-size:12px;color:#777}
+.mbar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1.4fr;z-index:20}
+.mbar a{display:flex;justify-content:center;align-items:center;gap:8px;padding:16px;font-weight:700;text-decoration:none}
+.mbar svg{width:20px;height:20px}
+.mbar .call{background:var(--ink);color:#fff}.mbar .wa{background:var(--red);color:#fff}
+@media(min-width:900px){.mbar{display:none}}
+.reveal{opacity:0;transform:translateY(16px);transition:.7s ease}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.ticker .t{animation:none}}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header>
+  <div class="wrap bar">
+    <a class="brandbox" href="#inicio"><span class="logo-slot" aria-label="Espacio para el logotipo">Tu<br>logo</span><span class="brand">Óptica Martínez<small>SAN MARTÍN AZCATEPEC</small></span></a>
+    <nav class="nav" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#rostro">Elige tu armazón</a><a href="#galeria">Galería</a><a href="#visita">Visítanos</a></nav>
+  </div>
+</header>
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="issue"><span>ÓPTICA · TECÁMAC</span><span>LUN–SÁB 10–18 H</span></div>
+      <h1>Ve claro.<br><span>Luce bien.</span></h1>
+      <div class="chart" aria-hidden="true"><div>E F P T O Z</div><div>L P E D F C Z</div><div>F E L O P Z D T</div></div>
+      <p>Examen visual, armazones para cada estilo y lentes para graduaciones altas, aquí en San Martín Azcatepec. Escríbenos y aparta tu examen.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20agendar%20un%20examen%20de%20la%20vista%20en%20%C3%93ptica%20Mart%C3%ADnez" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg>Agendar examen visual</a>
+        <a class="btn btn-ink" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div class="frame reveal">
+      <img class="main" src="https://images.unsplash.com/photo-1659353884792-c2c21739820d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTl8fG9wdG9tZXRyaXN0JTIwZXllJTIwZXhhbXxlbnwxfDB8fHwxNzk2ODAzMDc4fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1125&amp;crop=entropy" alt="Mujer con lentes sosteniendo una cartilla de agudeza visual sobre fondo rojo (foto ilustrativa)" width="900" height="1125" fetchpriority="high">
+      <div class="lensc"><img src="https://images.unsplash.com/photo-1607110654726-db25325ada8b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTd8fG9wdG9tZXRyaXN0JTIwZXllJTIwZXhhbXxlbnwxfDB8fHwxNzk2ODAzMDc4fDA&amp;ixlib=rb-4.1.0&amp;w=500&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=500&amp;crop=entropy" alt="Foróptero dorado para examen de la vista (foto ilustrativa)" width="500" height="500"></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="t"><span>Examen visual</span>✦<span>Armazones</span>✦<span>Graduaciones altas</span>✦<span>Antirreflejante</span>✦<span>Lentes de contacto</span>✦<span>Examen visual</span>✦<span>Armazones</span>✦<span>Graduaciones altas</span>✦<span>Antirreflejante</span>✦<span>Lentes de contacto</span>✦</div></div>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="kicker reveal">SERVICIOS</div>
+    <h2 class="sec-title reveal">Todo para ver bien, en un solo lugar</h2>
+    <p class="lead reveal">Pregunta precio, modelos disponibles y tiempo de entrega directo por WhatsApp.</p>
+    <div class="svc">
+      <div class="pic reveal"><img src="https://images.unsplash.com/photo-1539036776273-021ec1d78bec?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8b3B0b21ldHJpc3QlMjBleWUlMjBleGFtfGVufDF8MHx8fDE3OTY4MDMwNzh8MA&amp;ixlib=rb-4.1.0&amp;w=800&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1000&amp;crop=entropy" alt="Niña durante un examen de la vista con foróptero (foto ilustrativa)" loading="lazy" width="800" height="1000"></div>
+      <div class="list">
+        <div class="it reveal"><span class="no">01</span><div><h3>Examen visual</h3><p>Revisamos tu graduación para que tus lentes queden a la medida de tus ojos.</p><a class="ask" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20preguntar%20por%20el%20examen%20visual" target="_blank" rel="noopener">Agendar examen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        <div class="it reveal"><span class="no">02</span><div><h3>Armazones</h3><p>Modelos para cada estilo y forma de cara, incluidas marcas de moda. Ven a probártelos.</p><a class="ask" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20ver%20modelos%20de%20armazones" target="_blank" rel="noopener">Ver modelos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        <div class="it reveal"><span class="no">03</span><div><h3>Graduaciones altas</h3><p>Opciones de lentes para graduaciones altas que se ven bien y no pesan de más.</p><a class="ask" href="https://wa.me/525540822767?text=Hola%2C%20tengo%20graduaci%C3%B3n%20alta%2C%20%C2%BFqu%C3%A9%20opciones%20tienen%3F" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        <div class="it reveal"><span class="no">04</span><div><h3>Antirreflejante y tratamientos</h3><p>Micas con antirreflejante, incluido Crizal Sapphire, para manejar de noche y usar pantallas.</p><a class="ask" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20preguntar%20por%20micas%20con%20antirreflejante" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        <div class="it reveal"><span class="no">05</span><div><h3>Lentes de contacto</h3><p>Lentes de contacto blandos, como Bausch + Lomb ULTRA, con orientación para usarlos bien.</p><a class="ask" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20preguntar%20por%20lentes%20de%20contacto" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faces" id="rostro">
+  <div class="wrap">
+    <div class="kicker reveal">GUÍA RÁPIDA</div>
+    <h2 class="sec-title reveal">¿Qué armazón va con tu cara?</h2>
+    <p class="lead reveal">Una regla sencilla: busca el contraste. Luego ven a probártelos, porque al final manda cómo te sientes con ellos.</p>
+    <div class="fgrid">
+      <div class="fc reveal"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="32" cy="32" r="22"/></svg><h3>Cara redonda</h3><p>Prueba armazones <b>rectangulares o angulosos</b> que den líneas a tu rostro.</p></div>
+      <div class="fc reveal"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="12" y="10" width="40" height="44" rx="6"/></svg><h3>Cara cuadrada</h3><p>Suaviza con formas <b>redondas u ovaladas</b> y bordes delgados.</p></div>
+      <div class="fc reveal"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="32" cy="32" rx="18" ry="24"/></svg><h3>Cara ovalada</h3><p>Casi todo te queda: <b>atrévete</b> con formas grandes o de color.</p></div>
+      <div class="fc reveal"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 14h40L32 56Z" stroke-linejoin="round"/></svg><h3>Cara de corazón</h3><p>Equilibra con armazones <b>más anchos abajo</b> o tipo aviador.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="kicker reveal">ASÍ SE VE</div>
+    <h2 class="sec-title reveal">Lentes que se notan, en el buen sentido</h2>
+    <div class="gal reveal">
+      <img class="tall" src="https://images.unsplash.com/photo-1776890948428-5cb3e62cc680?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZXllZ2xhc3NlcyUyMGZyYW1lcyUyMGRpc3BsYXklMjBvcHRpY2FsJTIwc3RvcmV8ZW58MXwwfHx8MTc5NjgwMzA3N3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=900&amp;crop=entropy" alt="Pared con exhibición de armazones (foto ilustrativa)" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1792366899857-6da608dd2824?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fHdvbWFuJTIwd2VhcmluZyUyMGdsYXNzZXMlMjBwb3J0cmFpdHxlbnwxfDB8fHwxNzk2ODAzMDc4fDA&amp;ixlib=rb-4.1.0&amp;w=500&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=500&amp;crop=entropy" alt="Mujer sonriente con lentes de armazón morado (foto ilustrativa)" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1759910546772-73e4bb7fdadd?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZXllZ2xhc3NlcyUyMGZyYW1lcyUyMGRpc3BsYXklMjBvcHRpY2FsJTIwc3RvcmV8ZW58MXwwfHx8MTc5NjgwMzA3N3ww&amp;ixlib=rb-4.1.0&amp;w=500&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=500&amp;crop=entropy" alt="Armazones exhibidos sobre una mesa (foto ilustrativa)" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1704749301600-29be53d0f534?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8d29tYW4lMjB3ZWFyaW5nJTIwZ2xhc3NlcyUyMHBvcnRyYWl0fGVufDF8MHx8fDE3OTY4MDMwNzh8MA&amp;ixlib=rb-4.1.0&amp;w=500&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=500&amp;crop=entropy" alt="Señora con lentes mirando por la ventana (foto ilustrativa)" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1758518729459-235dcaadc611?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTZ8fHdvbWFuJTIwd2VhcmluZyUyMGdsYXNzZXMlMjBwb3J0cmFpdHxlbnwxfDB8fHwxNzk2ODAzMDc4fDA&amp;ixlib=rb-4.1.0&amp;w=500&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=500&amp;crop=entropy" alt="Mujer con lentes de armazón negro y saco azul (foto ilustrativa)" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="visita" style="padding-top:10px">
+  <div class="wrap visit">
+    <div class="vc reveal">
+      <div class="kicker">VISÍTANOS</div>
+      <h2 class="sec-title" style="font-size:40px">En San Martín Azcatepec</h2>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Francisco Villa 157</b><span>San Martín Azcatepec, Tecámac, Edo. Méx., C.P. 55748</span></div></div>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Lunes a sábado</b><span>10:00 a 18:00 h</span></div></div>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg><div><b>WhatsApp 55 4082 2767</b><span>Teléfono 55 1383 9586</span></div></div>
+      <a class="btn btn-ink" style="margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=%C3%93ptica%20Mart%C3%ADnez%20San%20Mart%C3%ADn%20Azcatepec%20Tec%C3%A1mac" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.6-.8L12 3Z"/></svg>Ver opiniones en Google</a>
+    </div>
+    <div class="map reveal"><iframe title="Mapa de Óptica Martínez" loading="lazy" src="https://www.google.com/maps?q=Francisco%20Villa%20157%2C%20San%20Mart%C3%ADn%20Azcatepec%2C%2055748%20Tec%C3%A1mac%2C%20M%C3%A9x.&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap reveal">
+    <h2>Tus próximos lentes <span>empiezan aquí</span></h2>
+    <p>Escríbenos para apartar tu examen o preguntar por un modelo que viste en nuestras redes.</p>
+    <a class="btn btn-red" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20lentes%20en%20%C3%93ptica%20Mart%C3%ADnez" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fg"><span class="brandbox"><span class="logo-slot" style="width:44px;height:44px">Tu<br>logo</span><span class="brand" style="font-size:22px">Óptica Martínez</span></span><span>Francisco Villa 157, San Martín Azcatepec, Tecámac · WhatsApp 55 4082 2767</span></div>
+    <p class="fixa">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+    <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@fotospk?utm_source=fixa_demos&amp;utm_medium=referral">Fotos</a>, <a href="https://unsplash.com/@joshua_hoehne?utm_source=fixa_demos&amp;utm_medium=referral">Joshua Hoehne</a>, <a href="https://unsplash.com/@nicotitto?utm_source=fixa_demos&amp;utm_medium=referral">nrd</a>, <a href="https://unsplash.com/@epartner?utm_source=fixa_demos&amp;utm_medium=referral">Donald Teel</a>, <a href="https://unsplash.com/@ottelo?utm_source=fixa_demos&amp;utm_medium=referral">Anton Acosta</a>, <a href="https://unsplash.com/@mdrezajalali?utm_source=fixa_demos&amp;utm_medium=referral">mdreza jalali</a>, <a href="https://unsplash.com/@ofelipequeiroz?utm_source=fixa_demos&amp;utm_medium=referral">Felipe Queiroz Alves</a>, <a href="https://unsplash.com/@silverkblack?utm_source=fixa_demos&amp;utm_medium=referral">Vitaly Gariev</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="call" href="tel:+525513839586"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+  <a class="wa" href="https://wa.me/525540822767?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20lentes%20en%20%C3%93ptica%20Mart%C3%ADnez" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg>WhatsApp</a>
+</nav>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

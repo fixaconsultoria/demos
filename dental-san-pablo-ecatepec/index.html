@@ -1,0 +1,230 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Dental San Pablo (propuesta FixA)
+  Concepto: "la luz encendida del consultorio": un dentista de guardia que atiende cuando los demás ya cerraron.
+  Paleta: Noche #0B1626 (fondo oscuro) · Azul profundo #13243B (superficies) · Aqua luz #63E0D4 (acento/indicador)
+          Blanco clínico #F2F6F9 (fondo claro) · Pizarra #4A5B70 (texto secundario en claro).
+  Tipografía: Instrument Serif (marca y titulares, con itálicas) + Hanken Grotesk (texto y botones).
+  Logo: hueco punteado aqua "Tu logo"; favicon = S en aqua sobre noche.
+  Íconos: SVG lineales 1.6px.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dental San Pablo · Dentista con urgencias 24 h en Ecatepec</title>
+<meta name="description" content="Dental San Pablo, Ecatepec: odontología general, extracciones y urgencias dentales 24 horas. Atención también en domingo. Escribe por WhatsApp.">
+<meta property="og:title" content="Dental San Pablo · Urgencias dentales 24 h en Ecatepec">
+<meta property="og:description" content="Dolor de muelas a cualquier hora: escribe por WhatsApp y te atendemos en Ecatepec.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1684607632687-50fd26c8a186?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZGVudGlzdCUyMHRyZWF0aW5nJTIwcGF0aWVudCUyMGRlbnRhbCUyMGNsaW5pY3xlbnwxfDB8fHwxNzk2ODAzMDYwfDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1626'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-style='italic' font-size='40' text-anchor='middle' fill='%2363E0D4'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0B1626;--deep:#13243B;--aqua:#63E0D4;--white:#F2F6F9;--slate:#4A5B70;--soft:#A8B8CB}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--white);color:var(--night);font-size:17px;line-height:1.6;padding-bottom:72px}
+@media(min-width:900px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05}
+em{font-style:italic;color:var(--aqua)}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.notice{background:#050b14;color:#cbd6e2;text-align:center;font-size:13px;padding:8px 16px}
+.notice a{color:var(--aqua);font-weight:600}
+.dark{background:var(--night);color:#e6edf4}
+header{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brandbox{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:50px;height:50px;border:1.5px dashed var(--aqua);border-radius:12px;display:grid;place-items:center;font-size:10px;line-height:1.1;text-align:center;color:var(--aqua);flex:none}
+.brand{font-size:24px;color:#fff}@media(min-width:600px){.brand{font-size:27px}}
+.brand small{display:block;font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:12.5px;color:var(--soft);letter-spacing:.04em;margin-top:2px}
+.live{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--aqua);border:1px solid rgba(99,224,212,.4);padding:6px 12px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 0 rgba(99,224,212,.7);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(99,224,212,.6)}70%{box-shadow:0 0 0 10px rgba(99,224,212,0)}100%{box-shadow:0 0 0 0 rgba(99,224,212,0)}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;transition:.2s;border:1px solid transparent}
+.btn svg{width:20px;height:20px}
+.btn-aqua{background:var(--aqua);color:var(--night)}.btn-aqua:hover,.btn-aqua:focus-visible{background:#8ff0e7}
+.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff}.btn-ghost:hover{border-color:#fff}
+.btn-night{background:var(--night);color:#fff}.btn-night:hover{background:var(--deep)}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.hero{padding:56px 0 90px}
+.hero .wrap{display:grid;gap:44px;align-items:center}
+@media(min-width:920px){.hero .wrap{grid-template-columns:1.1fr 1fr}}
+.hero h1{font-size:clamp(46px,8vw,86px);color:#fff;margin:20px 0 18px}
+.hero p{color:var(--soft);font-size:18.5px;max-width:520px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.window{position:relative;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.1);aspect-ratio:5/4}
+.window img{width:100%;height:100%;object-fit:cover}
+.window:after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(11,22,38,0) 40%,rgba(11,22,38,.75))}
+.clock{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(11,22,38,.82);backdrop-filter:blur(6px);border:1px solid rgba(99,224,212,.35);border-radius:16px;padding:14px 18px;display:flex;gap:14px;align-items:center}
+.clock b{font-family:"Instrument Serif";font-size:40px;font-weight:400;color:var(--aqua);line-height:1}
+.clock span{font-size:14px;color:#dbe4ee;line-height:1.35}
+.doc{margin-top:26px;display:flex;gap:12px;align-items:center;color:var(--soft);font-size:15px}
+.doc svg{width:22px;height:22px;color:var(--aqua)}
+section{padding:84px 0}
+.label{font-size:13.5px;font-weight:700;letter-spacing:.14em;color:#2a8a81}
+.dark .label{color:var(--aqua)}
+.sec-title{font-size:clamp(36px,5.6vw,58px);margin:10px 0 14px}
+.sec-title em{color:#1c9d92}
+.dark .sec-title em{color:var(--aqua)}
+.lead{color:var(--slate);max-width:620px}
+.dark .lead{color:var(--soft)}
+.svc{display:grid;gap:20px;margin-top:40px}
+@media(min-width:760px){.svc{grid-template-columns:repeat(2,1fr)}}
+.sv{background:#fff;border-radius:22px;overflow:hidden;display:grid;border:1px solid #e1e8ef}
+@media(min-width:520px){.sv{grid-template-columns:1fr 1.1fr}}
+.sv img{width:100%;height:100%;object-fit:cover;min-height:200px}
+.sv .in{padding:24px;display:flex;flex-direction:column;gap:8px}
+.sv h3{font-size:30px}
+.sv p{color:var(--slate);font-size:15.5px;flex:1}
+.ask{align-self:flex-start;display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;text-decoration:none;color:var(--night);border-bottom:2px solid var(--aqua);padding-bottom:2px}
+.ask:hover{color:#1c7d75}
+.ask svg{width:16px;height:16px}
+.help{display:grid;gap:40px}
+@media(min-width:920px){.help{grid-template-columns:1fr 1fr;align-items:center}}
+.tips{list-style:none;display:grid;gap:14px;margin-top:24px}
+.tips li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--deep);border-radius:16px;padding:16px}
+.tips .n{width:44px;height:44px;border-radius:12px;border:1px solid rgba(99,224,212,.4);display:grid;place-items:center;font-family:"Instrument Serif";font-size:24px;color:var(--aqua)}
+.tips b{color:#fff;display:block}
+.tips span{color:var(--soft);font-size:15px}
+.help .ph{border-radius:24px;overflow:hidden}
+.help .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.small{font-size:13.5px;color:var(--soft);margin-top:14px}
+.duo{display:grid;gap:14px;grid-template-columns:1.3fr 1fr;margin-top:40px;grid-auto-rows:clamp(170px,30vw,360px)}
+.duo img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.visit{display:grid;gap:24px}
+@media(min-width:900px){.visit{grid-template-columns:1fr 1.2fr}}
+.vc{background:#fff;border:1px solid #e1e8ef;border-radius:22px;padding:30px}
+.vr{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid #edf1f5}
+.vr:last-of-type{border:0}
+.vr svg{width:22px;height:22px;color:#1c9d92;flex:none;margin-top:3px}
+.vr b{display:block}
+.vr span{color:var(--slate);font-size:15.5px}
+.map{border-radius:22px;overflow:hidden;min-height:360px;background:#dfe7ee}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+.close{text-align:center}
+.close h2{font-size:clamp(40px,6vw,64px);color:#fff}
+.close p{color:var(--soft);max-width:520px;margin:12px auto 26px}
+footer{background:#050b14;color:#8e9db0;padding:40px 0 30px;font-size:14px}
+.fg{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer .fixa{margin-top:10px}footer .fixa a{color:var(--aqua)}
+.credits{margin-top:18px;padding-top:16px;border-top:1px solid #16212f;font-size:12px;color:#6f7f93}
+.credits a{color:#9fb0c4}
+.mbar{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1.4fr;z-index:20}
+.mbar a{display:flex;justify-content:center;align-items:center;gap:8px;padding:16px;font-weight:600;text-decoration:none}
+.mbar svg{width:20px;height:20px}
+.mbar .call{background:var(--deep);color:#fff}.mbar .wa{background:var(--aqua);color:var(--night)}
+@media(min-width:900px){.mbar{display:none}}
+.reveal{opacity:0;transform:translateY(16px);transition:.7s ease}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.dot{animation:none}}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<div class="dark">
+<header>
+  <div class="wrap bar">
+    <a class="brandbox" href="#inicio"><span class="logo-slot" aria-label="Espacio para el logotipo">Tu<br>logo</span><span class="brand">Dental San Pablo<small>Odontología · Ecatepec</small></span></a>
+    <span class="live"><span class="dot"></span>24 h</span>
+  </div>
+</header>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label">DENTISTA EN ECATEPEC</span>
+      <h1>¿Te duele una muela? <em>Aquí sí te atienden</em>, a cualquier hora</h1>
+      <p>Urgencias dentales 24 horas, extracciones y consulta general, también en domingo. Escribe por WhatsApp y dinos qué sientes.</p>
+      <div class="cta">
+        <a class="btn btn-aqua" href="https://wa.me/525579501249?text=Hola%2C%20tengo%20una%20urgencia%20dental%2C%20%C2%BFme%20pueden%20atender%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg>Escribir por una urgencia</a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+      </div>
+      <div class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>Atiende la Dra. Guadalupe Mora, cirujana dentista (UNAM)</div>
+    </div>
+    <div class="window reveal">
+      <img src="https://images.unsplash.com/photo-1684607632687-50fd26c8a186?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZGVudGlzdCUyMHRyZWF0aW5nJTIwcGF0aWVudCUyMGRlbnRhbCUyMGNsaW5pY3xlbnwxfDB8fHwxNzk2ODAzMDYwfDA&amp;ixlib=rb-4.1.0&amp;w=1100&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=880&amp;crop=entropy" alt="Dentista con uniforme azul atendiendo a un paciente (foto ilustrativa)" width="1100" height="880" fetchpriority="high">
+      <div class="clock"><b>24/7</b><span>Urgencias dentales<br>también en domingo</span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="servicios">
+  <div class="wrap">
+    <span class="label reveal">SERVICIOS</span>
+    <h2 class="sec-title reveal">Lo que resolvemos <em>en el consultorio</em></h2>
+    <p class="lead reveal">Pregunta precio y horario por WhatsApp. Si es urgencia, dilo en tu mensaje para darte prioridad.</p>
+    <div class="svc">
+      <article class="sv reveal"><img src="https://images.unsplash.com/photo-1758205307912-5896ff0c65ae?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTB8fGRlbnRpc3QlMjB0cmVhdGluZyUyMHBhdGllbnQlMjBkZW50YWwlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjgwMzA2MHww&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Dentista revisando a un paciente en el sillón dental (foto ilustrativa)" loading="lazy"><div class="in"><h3>Urgencias dentales</h3><p>Dolor fuerte, inflamación, muela rota o golpe en los dientes, de día o de noche.</p><a class="ask" href="https://wa.me/525579501249?text=Hola%2C%20tengo%20una%20urgencia%20dental" target="_blank" rel="noopener">Escribir ahora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="sv reveal"><img src="https://images.unsplash.com/photo-1684607631667-7502878ad293?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTl8fGRlbnRpc3QlMjB0cmVhdGluZyUyMHBhdGllbnQlMjBkZW50YWwlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjgwMzA2MHww&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Dentista trabajando con lámpara dental (foto ilustrativa)" loading="lazy"><div class="in"><h3>Extracciones</h3><p>Cuando una pieza ya no se puede salvar, la retiramos con cuidado y te explicamos los cuidados después.</p><a class="ask" href="https://wa.me/525579501249?text=Hola%2C%20quiero%20preguntar%20el%20precio%20de%20una%20extracci%C3%B3n" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="sv reveal"><img src="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8ZGVudGFsJTIwY2hhaXIlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjgwMzA2MHww&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Dentista platicando con una paciente en el consultorio (foto ilustrativa)" loading="lazy"><div class="in"><h3>Consulta y revisión</h3><p>Revisamos tu boca, te decimos qué tienes y qué opciones hay, sin presión.</p><a class="ask" href="https://wa.me/525579501249?text=Hola%2C%20quiero%20agendar%20una%20consulta%20de%20revisi%C3%B3n" target="_blank" rel="noopener">Agendar consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="sv reveal"><img src="https://images.unsplash.com/photo-1607960401992-74fdfd5ea824?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTF8fHNtaWxpbmclMjB3b21hbiUyMHRlZXRofGVufDF8MHx8fDE3OTY4MDMwNjF8MA&amp;ixlib=rb-4.1.0&amp;w=700&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Dos mujeres sonriendo (foto ilustrativa)" loading="lazy"><div class="in"><h3>Odontología general</h3><p>Atención para mejorar la salud, la higiene y la apariencia de tu sonrisa.</p><a class="ask" href="https://wa.me/525579501249?text=Hola%2C%20quiero%20preguntar%20por%20un%20tratamiento%20dental" target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap help">
+    <div class="reveal">
+      <span class="label">MIENTRAS LLEGAS</span>
+      <h2 class="sec-title">Dolor a media noche: <em>qué hacer</em></h2>
+      <p class="lead">Recomendaciones generales para aguantar el dolor mientras te atendemos. No sustituyen la consulta.</p>
+      <ul class="tips">
+        <li><span class="n">1</span><div><b>Escríbenos primero</b><span>Mándanos un WhatsApp con lo que sientes y desde cuándo.</span></div></li>
+        <li><span class="n">2</span><div><b>Enjuaga con agua tibia</b><span>Ayuda a limpiar la zona. No pongas pastillas sobre la encía.</span></div></li>
+        <li><span class="n">3</span><div><b>Frío por fuera</b><span>Si hay inflamación, una compresa fría sobre la mejilla, por ratos.</span></div></li>
+        <li><span class="n">4</span><div><b>Si se cayó un diente</b><span>Tómalo de la corona, no de la raíz, guárdalo en leche y ven lo antes posible.</span></div></li>
+      </ul>
+      <p class="small">Si tienes fiebre alta, la cara muy inflamada o te cuesta respirar o tragar, acude de inmediato a urgencias de un hospital.</p>
+    </div>
+    <div class="ph reveal"><img src="https://images.unsplash.com/photo-1675526607070-f5cbd71dde92?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Nnx8c21pbGluZyUyMHdvbWFuJTIwdGVldGh8ZW58MXwwfHx8MTc5NjgwMzA2MXww&amp;ixlib=rb-4.1.0&amp;w=800&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=1000&amp;crop=entropy" alt="Sonrisa de una mujer en primer plano (foto ilustrativa)" loading="lazy" width="800" height="1000"></div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap visit">
+    <div class="vc reveal">
+      <span class="label">UBICACIÓN Y CONTACTO</span>
+      <h2 class="sec-title" style="font-size:40px">Estamos en <em>Ecatepec</em></h2>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Ecatepec de Morelos, C.P. 55270</b><span>Pide la dirección exacta por WhatsApp y te mandamos la ubicación.</span></div></div>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Urgencias 24 horas</b><span>Citas también en domingo</span></div></div>
+      <div class="vr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg><div><b>WhatsApp</b><span>55 7950 1249</span></div></div>
+      <a class="btn btn-night" style="margin-top:12px" href="https://www.google.com/maps/search/?api=1&query=Dental%20San%20Pablo%20Ecatepec" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.6-.8L12 3Z"/></svg>Ver opiniones en Google</a>
+    </div>
+    <div class="map reveal"><iframe title="Mapa de Dental San Pablo" loading="lazy" src="https://www.google.com/maps?q=19.5036%2C-99.0685&z=16&output=embed"></iframe></div>
+  </div>
+  <div class="wrap duo reveal">
+    <img src="https://images.unsplash.com/photo-1704455306251-b4634215d98f?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8ZGVudGFsJTIwY2hhaXIlMjBjbGluaWN8ZW58MXwwfHx8MTc5NjgwMzA2MHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=675&amp;crop=entropy" alt="Sillón dental en un consultorio iluminado (foto ilustrativa)" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1595085610896-fb31cfd5d4b7?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8c21pbGluZyUyMHdvbWFuJTIwdGVldGh8ZW58MXwwfHx8MTc5NjgwMzA2MXww&amp;ixlib=rb-4.1.0&amp;w=600&amp;q=75&amp;auto=format&amp;fit=crop&amp;h=600&amp;crop=entropy" alt="Mujer sonriendo (foto ilustrativa)" loading="lazy">
+  </div>
+</section>
+
+<section class="dark close">
+  <div class="wrap reveal">
+    <span class="live" style="margin-bottom:18px"><span class="dot"></span>Respondemos por WhatsApp</span>
+    <h2>No esperes a que <em>el dolor empeore</em></h2>
+    <p>Escríbenos ahora y te decimos a qué hora puedes venir hoy mismo.</p>
+    <a class="btn btn-aqua" href="https://wa.me/525579501249?text=Hola%2C%20quiero%20una%20cita%20en%20Dental%20San%20Pablo" target="_blank" rel="noopener">Pedir cita por WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fg"><span class="brandbox"><span class="logo-slot" style="width:44px;height:44px">Tu<br>logo</span><span class="brand" style="font-size:24px">Dental San Pablo</span></span><span>Ecatepec, C.P. 55270 · WhatsApp 55 7950 1249 · Urgencias 24 h</span></div>
+    <p class="fixa">Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</p>
+    <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@xtrovarts?utm_source=fixa_demos&amp;utm_medium=referral">Shedrack Salami</a>, <a href="https://unsplash.com/@navymedicine?utm_source=fixa_demos&amp;utm_medium=referral">Navy Medicine</a>, <a href="https://unsplash.com/@harold_angus?utm_source=fixa_demos&amp;utm_medium=referral">Harold Hisona</a>, <a href="https://unsplash.com/@omarlopez1?utm_source=fixa_demos&amp;utm_medium=referral">Omar Lopez</a>, <a href="https://unsplash.com/@teravis_sk?utm_source=fixa_demos&amp;utm_medium=referral">Kamal Hoseinianzade</a>, <a href="https://unsplash.com/@karibjorn?utm_source=fixa_demos&amp;utm_medium=referral">Kari Bjorn Photography</a>, <a href="https://unsplash.com/@ritamalcok?utm_source=fixa_demos&amp;utm_medium=referral">Rita Malçok</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="call" href="tel:+525579501249"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+  <a class="wa" href="https://wa.me/525579501249?text=Hola%2C%20quiero%20una%20cita%20en%20Dental%20San%20Pablo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/></svg>WhatsApp</a>
+</nav>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
