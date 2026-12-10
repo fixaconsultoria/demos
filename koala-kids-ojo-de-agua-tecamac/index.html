@@ -1,0 +1,325 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · Koala Kids, Centro de Desarrollo Infantil (propuesta FixA)
+  Concepto: "un abrazo que enseña": calma de eucalipto, juego de colores primarios y mucha luz, como una sala de estimulación bien ordenada.
+  Paleta: Blanco #FFFFFF (fondo) · Niebla de eucalipto #EAF4EF (superficies) · Pizarra verde #1D3A31 (texto)
+          Eucalipto #2C6E55 (primario, botones) · Girasol #F4B740 (acento, nunca bajo texto chico) · Coral #E5705B (detalles).
+  Tipografía: Grandstander (marca y titulares, redonda y juguetona) + Quicksand (texto, amable y legible).
+  Formas: recortes redondeados tipo "hoja", bordes ondulados entre secciones, puntos de colores como piezas de juego.
+  Logo: hueco punteado eucalipto con radio de hoja "Tu logo"; favicon = K en eucalipto.
+  Íconos: SVG lineales, trazo 2px, puntas redondas.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Koala Kids · Centro de Desarrollo Infantil en Ojo de Agua, Tecámac</title>
+<meta name="description" content="Koala Kids en Ojo de Agua, Tecámac: neurodesarrollo infantil, estimulación temprana, preparación al kínder, estimulación de lenguaje y acompañamiento psicológico. Escríbenos por WhatsApp.">
+<meta property="og:title" content="Koala Kids · Ojo de Agua, Tecámac">
+<meta property="og:description" content="Estimulación temprana, pre kínder y desarrollo infantil en Ojo de Agua. Aparta tu lugar por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1557452765-5b57d100c1dc?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8dG9kZGxlciUyMHBsYXlpbmclMjB3b29kZW4lMjBibG9ja3N8ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%232C6E55'/%3E%3Ctext x='32' y='45' font-family='Arial Rounded MT Bold,Arial,sans-serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23ffffff'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--mist:#EAF4EF;--ink:#1D3A31;--soft:#4A635A;--euc:#2C6E55;--euc-d:#225744;--sun:#F4B740;--coral:#E5705B;--r:28px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Quicksand,system-ui,sans-serif;font-weight:500;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6;padding-bottom:76px;overflow-x:hidden}
+@media(min-width:900px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:Grandstander,system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(30px,5vw,46px)}
+h3{font-size:21px;font-weight:600}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.notice{background:var(--ink);color:#E6F0EB;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.notice a{color:var(--sun);font-weight:700}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #DCEAE3}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brandbox{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:52px;height:52px;border:2px dashed var(--euc);border-radius:26px 26px 26px 8px;display:grid;place-items:center;text-align:center;font-size:10.5px;font-weight:700;color:var(--euc);line-height:1.1;flex:none;background:var(--mist)}
+.brand{font-size:22px;color:var(--ink)}
+.brand small{display:block;font-family:Quicksand;font-weight:600;font-size:12.5px;color:var(--soft);letter-spacing:0}
+nav{display:none;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--euc)}
+@media(min-width:960px){nav{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--euc);color:#fff;box-shadow:0 6px 0 var(--euc-d)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--euc-d)}
+.btn-ghost{border-color:var(--euc);color:var(--euc);background:#fff}
+.btn-ghost:hover{background:var(--mist)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.bar .btn{display:none}
+@media(min-width:700px){.bar .btn{display:inline-flex;min-height:44px;padding:0 18px;font-size:15px;box-shadow:none}}
+/* hero */
+.hero{position:relative;padding:28px 0 70px;background:var(--mist)}
+.hero-grid{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr 1fr;gap:56px}.hero{padding:56px 0 110px}}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:6px 14px 6px 8px;font-weight:700;font-size:14px;color:var(--euc)}
+.tag i{width:22px;height:22px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.tag i svg{width:14px;height:14px}
+.hero h1{font-size:clamp(38px,7.5vw,68px);margin:16px 0 14px}
+.hero h1 em{font-style:normal;color:var(--euc);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.22em;background:var(--sun);border-radius:99px;z-index:-1;opacity:.75}
+.hero p.lead{font-size:18.5px;color:var(--soft);max-width:34ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.photo-hero{position:relative}
+.photo-hero .frame{border-radius:46% 54% 42% 58%/52% 44% 56% 48%;overflow:hidden;aspect-ratio:1/1;box-shadow:0 18px 40px rgba(29,58,49,.18);border:8px solid #fff}
+.photo-hero img{width:100%;height:100%!important;object-fit:cover}
+.dot{position:absolute;border-radius:50%}
+.d1{width:64px;height:64px;background:var(--sun);top:2%;left:-4%}
+.d2{width:30px;height:30px;background:var(--coral);bottom:10%;right:-2%}
+.d3{width:18px;height:18px;background:var(--euc);bottom:-2%;left:22%}
+.sticker{position:absolute;right:4%;top:6%;background:#fff;border-radius:18px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(29,58,49,.12);display:flex;gap:8px;align-items:center;max-width:200px;line-height:1.25}
+.sticker svg{width:26px;height:26px;color:var(--coral);flex:none}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:48px;width:100%}
+/* age strip */
+.ages{padding:56px 0 20px}
+.ages-grid{display:grid;gap:14px;margin-top:26px}
+@media(min-width:760px){.ages-grid{grid-template-columns:repeat(3,1fr)}}
+.age{border-radius:var(--r);padding:22px;border:2px solid #E0ECE6;position:relative;overflow:hidden}
+.age b{font-family:Grandstander;font-size:15px;display:inline-block;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.age:nth-child(1) b{background:#FDEBC4;color:#7A5200}
+.age:nth-child(2) b{background:#D9EEE4;color:var(--euc-d)}
+.age:nth-child(3) b{background:#FBDCD5;color:#9A3B29}
+.age p{color:var(--soft);font-size:15.5px;margin-top:6px}
+.eyebrow{font-weight:700;color:var(--coral);font-size:15px;margin-bottom:8px}
+.sec-head{max-width:640px}
+.sec-head p{color:var(--soft);margin-top:10px}
+/* services */
+.services{padding:60px 0}
+.svc-grid{display:grid;gap:18px;margin-top:30px}
+@media(min-width:700px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{background:#fff;border:2px solid #E0ECE6;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(29,58,49,.1)}
+.svc img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.svc .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc .body p{color:var(--soft);font-size:15.5px;flex:1}
+.svc.noimg .ic{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;margin-bottom:4px}
+.svc.noimg .ic svg{width:28px;height:28px}
+.svc.noimg{padding-top:22px}
+.svc.noimg .body{padding-top:0}
+.ask{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--euc);text-decoration:none;border-bottom:2px solid var(--sun);padding-bottom:2px;margin-top:6px}
+.ask:hover{color:var(--euc-d)}
+.ask svg{width:16px;height:16px}
+.mini-list{display:grid;gap:12px;margin-top:18px}
+@media(min-width:700px){.mini-list{grid-template-columns:1fr 1fr}}
+.mini{display:flex;gap:14px;align-items:center;background:var(--mist);border-radius:20px;padding:14px 16px}
+.mini .ic{width:44px;height:44px;border-radius:14px;background:#fff;display:grid;place-items:center;flex:none;color:var(--euc)}
+.mini .ic svg{width:24px;height:24px}
+.mini h3{font-size:18px}
+.mini a{margin-left:auto;font-weight:700;font-size:14px;color:var(--euc);white-space:nowrap}
+/* how */
+.how{background:var(--ink);color:#EAF4EF;padding:70px 0;position:relative}
+.how h2{color:#fff}
+.how .sec-head p{color:#BFD6CB}
+.steps{display:grid;gap:16px;margin-top:30px;counter-reset:s}
+@media(min-width:800px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:22px}
+.step::before{counter-increment:s;content:counter(s);font-family:Grandstander;font-weight:800;font-size:22px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:var(--ink);margin-bottom:14px}
+.step p{color:#C9DDD3;font-size:15.5px;margin-top:6px}
+.how .eyebrow{color:var(--sun)}
+/* gallery */
+.gallery{padding:64px 0}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.g-grid figure{border-radius:24px;overflow:hidden;position:relative}
+.g-grid img{width:100%;height:100%!important;object-fit:cover;aspect-ratio:1/1}
+.g-grid figure:first-child{grid-column:span 2}
+.g-grid figure:first-child img{aspect-ratio:16/9}
+@media(min-width:900px){.g-grid{grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto}.g-grid figure:first-child{grid-column:auto;grid-row:span 2}.g-grid figure:first-child img{aspect-ratio:auto;height:100%}}
+figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700}
+/* visit */
+.visit{padding:20px 0 70px}
+.visit-grid{display:grid;gap:22px}
+@media(min-width:900px){.visit-grid{grid-template-columns:1fr 1.2fr;align-items:stretch}}
+.card{background:var(--mist);border-radius:var(--r);padding:26px}
+.card h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
+.info{list-style:none;display:grid;gap:14px;margin:18px 0 22px}
+.info li{display:flex;gap:12px}
+.info svg{width:22px;height:22px;color:var(--euc);flex:none;margin-top:2px}
+.note{font-size:13.5px;color:var(--soft)}
+.map{border-radius:var(--r);overflow:hidden;min-height:340px;border:2px solid #E0ECE6}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.final{background:var(--sun);border-radius:40px;padding:40px 24px;text-align:center;margin-bottom:60px;position:relative;overflow:hidden}
+.final h2{max-width:20ch;margin:0 auto 12px}
+.final p{max-width:46ch;margin:0 auto 22px;font-weight:600}
+.final .btn-main{background:var(--ink);box-shadow:0 6px 0 #0d1f19}
+footer{background:var(--ink);color:#C9DDD3;padding:40px 0 30px;font-size:14px}
+.f-grid{display:grid;gap:22px}
+@media(min-width:800px){.f-grid{grid-template-columns:1.2fr 1fr 1fr}}
+footer .brand{color:#fff}
+footer .logo-slot{background:transparent;border-color:#8FC3AD;color:#8FC3AD}
+footer a{color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.15);margin-top:26px;padding-top:18px;font-size:12.5px;color:#9FBBAF;display:grid;gap:6px}
+.legal a{color:#D8EBE2}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #DCEAE3;box-shadow:0 -6px 20px rgba(0,0,0,.06)}
+.mbar a{min-height:50px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none}
+.mbar svg{width:20px;height:20px}
+.mbar .call{border:2px solid var(--euc);color:var(--euc)}
+.mbar .wa{background:var(--euc);color:#fff}
+@media(min-width:900px){.mbar{display:none}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4Z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m4 20 1-5L15.5 4.5a2.1 2.1 0 0 1 3 3L8 18Z"/><path stroke="currentColor" stroke-width="2" d="m13.5 6.5 3 3"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 8h3.5a2 2 0 1 1 3 0H15v3.5a2 2 0 1 1 0 3V18H11.5a2 2 0 1 0-3 0H5Z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14Z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 19 13 11"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="brandbox" href="#inicio" aria-label="Koala Kids, inicio">
+      <span class="logo-slot">Tu<br>logo</span>
+      <span class="brand">Koala Kids<small>Centro de Desarrollo Infantil</small></span>
+    </a>
+    <nav aria-label="Secciones"><a href="#programas">Programas</a><a href="#como">Cómo empezar</a><a href="#galeria">El día a día</a><a href="#visita">Visítanos</a></nav>
+    <a class="btn btn-main" href="https://wa.me/525514959332?text=Hola%20Koala%20Kids%2C%20quiero%20informes%20de%20sus%20programas." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag"><i><svg><use href="#i-leaf"/></svg></i>Ojo de Agua, Tecámac</span>
+      <h1>Aquí tu peque <em>crece jugando</em></h1>
+      <p class="lead">Neurodesarrollo, estimulación temprana y preparación al kínder para niñas y niños desde los 45 días, en Ojo de Agua, Tecámac.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="https://wa.me/525514959332?text=Hola%20Koala%20Kids%2C%20quiero%20apartar%20un%20lugar%20o%20pedir%20informes." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Aparta tu lugar por WhatsApp</a>
+        <a class="btn btn-ghost" href="#programas">Ver programas</a>
+      </div>
+    </div>
+    <div class="photo-hero">
+      <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+      <div class="frame"><img src="https://images.unsplash.com/photo-1557452765-5b57d100c1dc?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8dG9kZGxlciUyMHBsYXlpbmclMjB3b29kZW4lMjBibG9ja3N8ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" width="1600" height="1600" alt="Niña pequeña jugando con juguetes de madera sobre un tapete" fetchpriority="high"></div>
+      <div class="sticker"><svg><use href="#i-heart"/></svg>Lunes a viernes, de 9:00 a 18:00</div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 30c120-20 240-20 360 0s240 20 360 0 240-20 360 0 240 20 360 0v18H0Z"/></svg>
+</section>
+
+<section class="ages">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Un programa para cada etapa</p><h2>Desde bebé hasta el kínder</h2></div>
+    <div class="ages-grid">
+      <div class="age reveal"><b>45 días a 2.7 años</b><h3>Neurodesarrollo infantil</h3><p>Actividades pensadas para estimular movimiento, sentidos y primeras palabras.</p></div>
+      <div class="age reveal"><b>2.7 a 3.5 años</b><h3>Preparación al kínder</h3><p>Rutinas, convivencia y juego guiado para llegar con confianza a la escuela.</p></div>
+      <div class="age reveal"><b>Pre Kínder</b><h3>Adiós al pañal e independencia</h3><p>Control de esfínteres, autonomía en lo cotidiano y primeros acercamientos al inglés.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="programas">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Programas y terapias</p><h2>Lo que hacemos con tu peque</h2><p>Pregunta por horarios, costos y lugares disponibles: te respondemos por WhatsApp.</p></div>
+    <div class="svc-grid">
+      <article class="svc reveal"><img src="https://images.unsplash.com/photo-1593303734329-7ccb05372c46?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTV8fGJhYnklMjBzZW5zb3J5JTIwcGxheXxlbnwxfDB8fHwxNzk2ODg5NTAxfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=560&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="560" loading="lazy" alt="Bebé boca abajo sobre un tapete de juego"><div class="body"><h3>Estimulación temprana</h3><p>Sesiones para bebés que fortalecen el desarrollo motor, sensorial y el vínculo con mamá o papá.</p><a class="ask" href="https://wa.me/525514959332?text=Hola%2C%20quiero%20preguntar%20precio%20y%20horarios%20de%20Estimulaci%C3%B3n%20Temprana." target="_blank" rel="noopener">Preguntar precio<svg><use href="#i-arrow"/></svg></a></div></article>
+      <article class="svc reveal"><img src="https://images.unsplash.com/photo-1575364289437-fb1479d52732?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8dG9kZGxlciUyMHBsYXlpbmclMjB3b29kZW4lMjBibG9ja3N8ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=560&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="560" loading="lazy" alt="Mano de un niño acomodando bloques de madera de colores"><div class="body"><h3>Neurodesarrollo infantil</h3><p>Juego estructurado para trabajar atención, coordinación, lenguaje y habilidades sociales.</p><a class="ask" href="https://wa.me/525514959332?text=Hola%2C%20quiero%20preguntar%20precio%20del%20programa%20de%20Neurodesarrollo%20Infantil." target="_blank" rel="noopener">Preguntar precio<svg><use href="#i-arrow"/></svg></a></div></article>
+      <article class="svc reveal"><img src="https://images.unsplash.com/photo-1770096679916-2cd9c720d400?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cHJlc2Nob29sJTIwY2xhc3Nyb29tJTIwY2hpbGRyZW58ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=560&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="560" loading="lazy" alt="Maestra acompañando a una niña que dibuja con colores"><div class="body"><h3>Grafomotricidad</h3><p>Ejercicios para preparar la mano y el trazo antes de aprender a escribir.</p><a class="ask" href="https://wa.me/525514959332?text=Hola%2C%20quiero%20informes%20de%20Grafomotricidad." target="_blank" rel="noopener">Preguntar precio<svg><use href="#i-arrow"/></svg></a></div></article>
+    </div>
+    <div class="mini-list">
+      <div class="mini reveal"><span class="ic"><svg><use href="#i-chat"/></svg></span><h3>Estimulación de lenguaje</h3><a href="https://wa.me/525514959332?text=Hola%2C%20quiero%20informes%20de%20Estimulaci%C3%B3n%20de%20Lenguaje." target="_blank" rel="noopener">Preguntar</a></div>
+      <div class="mini reveal"><span class="ic"><svg><use href="#i-puzzle"/></svg></span><h3>Terapia Denver</h3><a href="https://wa.me/525514959332?text=Hola%2C%20quiero%20informes%20de%20Terapia%20Denver." target="_blank" rel="noopener">Preguntar</a></div>
+      <div class="mini reveal"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Acompañamiento psicológico</h3><a href="https://wa.me/525514959332?text=Hola%2C%20quiero%20informes%20de%20Acompa%C3%B1amiento%20Psicol%C3%B3gico." target="_blank" rel="noopener">Preguntar</a></div>
+      <div class="mini reveal"><span class="ic"><svg><use href="#i-pencil"/></svg></span><h3>Diagnóstico de autismo</h3><a href="https://wa.me/525514959332?text=Hola%2C%20quiero%20informes%20sobre%20Diagn%C3%B3stico%20de%20Autismo." target="_blank" rel="noopener">Preguntar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Cómo empezar</p><h2>Inscribirlo es muy sencillo</h2><p>Los lugares por grupo son limitados, por eso conviene apartar con tiempo.</p></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Escríbenos</h3><p>Cuéntanos la edad de tu peque y qué te interesa por WhatsApp.</p></div>
+      <div class="step reveal"><h3>Te orientamos</h3><p>Te recomendamos el programa adecuado para su etapa.</p></div>
+      <div class="step reveal"><h3>Conoce el espacio</h3><p>Agenda una visita en Ojo de Agua y resuelve tus dudas en persona.</p></div>
+      <div class="step reveal"><h3>Aparta su lugar</h3><p>Elige horario y listo: empieza a crecer jugando.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="galeria">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Así se vive</p><h2>Juego, color y mucha calma</h2></div>
+    <div class="g-grid">
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1567746455504-cb3213f8f5b8?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8cHJlc2Nob29sJTIwY2xhc3Nyb29tJTIwY2hpbGRyZW58ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="600" loading="lazy" alt="Salón luminoso con mesas pequeñas, cojines y material didáctico"><figcaption>Espacios para explorar</figcaption></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1536221993589-9edbbca2c7fc?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8Y2hpbGQlMjBwYWludGluZyUyMGhhbmRzfGVufDF8MHx8fDE3OTY4ODk1MDJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Niño pintando con acuarelas sobre una mesa"><figcaption>Arte</figcaption></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1505692069463-edfaea445fcd?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NHx8dG9kZGxlciUyMHBsYXlpbmclMjB3b29kZW4lMjBibG9ja3N8ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Niño tocando un xilófono de juguete"><figcaption>Música</figcaption></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1575364289437-fb1479d52732?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8dG9kZGxlciUyMHBsYXlpbmclMjB3b29kZW4lMjBibG9ja3N8ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Bloques de madera de colores sobre una mesa"><figcaption>Construir</figcaption></figure>
+      <figure class="reveal"><img src="https://images.unsplash.com/photo-1770096679916-2cd9c720d400?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8cHJlc2Nob29sJTIwY2xhc3Nyb29tJTIwY2hpbGRyZW58ZW58MXwwfHx8MTc5Njg4OTUwMHww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Niña dibujando con apoyo de una maestra"><figcaption>Trazo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visita">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="card reveal">
+        <p class="eyebrow">Visítanos</p>
+        <h2>Estamos en Ojo de Agua</h2>
+        <ul class="info">
+          <li><svg><use href="#i-pin"/></svg><span>Plaza La Glorieta, locales 8 y 9, Ojo de Agua, Tecámac, Edo. Méx.</span></li>
+          <li><svg><use href="#i-clock"/></svg><span>Lunes a viernes, de 9:00 a 18:00</span></li>
+          <li><svg><use href="#i-wa"/></svg><span>WhatsApp 55 1495 9332</span></li>
+        </ul>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a class="btn btn-main" href="https://wa.me/525514959332?text=Hola%20Koala%20Kids%2C%20me%20gustar%C3%ADa%20agendar%20una%20visita." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar visita</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Koala%20Kids%20Ojo%20de%20Agua%20Tec%C3%A1mac" target="_blank" rel="noopener"><svg><use href="#i-star"/></svg>Ver opiniones en Google</a>
+        </div>
+      </div>
+      <div class="map reveal"><iframe title="Mapa de Koala Kids en Ojo de Agua, Tecámac" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Plaza%20La%20Glorieta%2C%20Ojo%20de%20Agua%2C%20Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico&amp;z=16&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="final reveal">
+    <h2>Los lugares por grupo son pocos</h2>
+    <p>Escríbenos hoy y te decimos qué programa le queda mejor a tu peque y qué horarios hay disponibles.</p>
+    <a class="btn btn-main" href="https://wa.me/525514959332?text=Hola%20Koala%20Kids%2C%20quiero%20apartar%20un%20lugar." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="brandbox"><span class="logo-slot">Tu<br>logo</span><span class="brand">Koala Kids<small style="color:#9FBBAF">Centro de Desarrollo Infantil</small></span></div>
+      <div><strong style="color:#fff">Dónde</strong><br>Plaza La Glorieta, locales 8 y 9<br>Ojo de Agua, Tecámac</div>
+      <div><strong style="color:#fff">Contacto</strong><br><a href="https://wa.me/525514959332" target="_blank" rel="noopener">WhatsApp 55 1495 9332</a><br>L a V · 9:00 a 18:00</div>
+    </div>
+    <div class="legal">
+      <span>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</span>
+      <span>Fotografías ilustrativas de <a href="https://unsplash.com/@ttcollect?utm_source=fixa_demos&amp;utm_medium=referral">Troy T</a>, <a href="https://unsplash.com/@marcinjozwiak?utm_source=fixa_demos&amp;utm_medium=referral">Marcin Jozwiak</a>, <a href="https://unsplash.com/@bozu?utm_source=fixa_demos&amp;utm_medium=referral">Michał Bożek</a>, <a href="https://unsplash.com/@amonwatdumkrut?utm_source=fixa_demos&amp;utm_medium=referral">AMONWAT DUMKRUT</a>, <a href="https://unsplash.com/@gautamarora1991?utm_source=fixa_demos&amp;utm_medium=referral">Gautam Arora</a>, <a href="https://unsplash.com/@dslr_newb?utm_source=fixa_demos&amp;utm_medium=referral">Anita Jankovic</a>, <a href="https://unsplash.com/@ilumire?utm_source=fixa_demos&amp;utm_medium=referral">Jelleke Vanooteghem</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="call" href="tel:+525514959332"><svg><use href="#i-phone"/></svg>Llamar</a>
+  <a class="wa" href="https://wa.me/525514959332?text=Hola%20Koala%20Kids%2C%20quiero%20informes." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>

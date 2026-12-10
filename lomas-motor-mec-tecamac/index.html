@@ -1,0 +1,304 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · LOMAS MOTOR-MEC, Servicio Mecánico (propuesta FixA)
+  Concepto: "laboratorio de precisión": el motor se mide, no se adivina. Lectura de instrumentos, retícula técnica y luz fría de taller.
+  Paleta: Grafito #0E1316 (fondo) · Acero #182127 (superficies) · Niebla #E6ECEF (texto) · Gris medición #9AABB5 (texto secundario)
+          Cian instrumento #2CC4E8 (primario, botones) · Ámbar indicador #FFB547 (acento: datos y alertas).
+  Tipografía: Rajdhani (marca y titulares, técnica y condensada) + Inter (texto) + Red Hat Mono (etiquetas de datos).
+  Formas: esquinas cortadas a 45°, marcas de regla y cruces de calibración sobre las fotos, líneas finas de 1px.
+  Logo: hueco punteado cian con esquina cortada "Tu logo"; favicon = L en cian.
+  Íconos: SVG lineales trazo 1.75px, puntas cuadradas.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>LOMAS MOTOR-MEC · Taller mecánico y laboratorio de inyectores en Tecámac</title>
+<meta name="description" content="LOMAS MOTOR-MEC en Tecámac: laboratorio para limpieza y diagnóstico de inyectores, afinación, frenos, diagnóstico y servicio mecánico a domicilio. Agenda por WhatsApp.">
+<meta property="og:title" content="LOMAS MOTOR-MEC · Tecámac">
+<meta property="og:description" content="Laboratorio de inyectores, afinación, frenos y servicio a domicilio en Tecámac. Agenda por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1583849692767-ca1b185af02e?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTN8fGZ1ZWwlMjBpbmplY3RvcnxlbnwxfDB8fHwxNzk2ODg5NTIxfDA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M0 0h50l14 14v50H0z' fill='%232CC4E8'/%3E%3Ctext x='30' y='46' font-family='Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%230E1316'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E1316;--steel:#182127;--line:#2A363E;--txt:#E6ECEF;--mute:#9AABB5;--cyan:#2CC4E8;--cyan-d:#1BA6C7;--amber:#FFB547;--cut:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);font-size:16.5px;line-height:1.6;padding-bottom:76px;overflow-x:hidden}
+@media(min-width:900px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:Rajdhani,"Arial Narrow",sans-serif;font-weight:700;line-height:1.02;letter-spacing:.005em}
+h2{font-size:clamp(34px,5.6vw,54px)}
+h3{font-size:23px}
+.mono{font-family:"Red Hat Mono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.06em;color:var(--amber)}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.notice{background:#05080A;color:var(--mute);font-size:13px;text-align:center;padding:8px 16px;line-height:1.4;border-bottom:1px solid var(--line)}
+.notice a{color:var(--cyan);font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(14,19,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brandbox{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:50px;height:50px;border:1.5px dashed var(--cyan);clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);display:grid;place-items:center;text-align:center;font-family:"Red Hat Mono",monospace;font-size:10px;color:var(--cyan);line-height:1.15;flex:none;position:relative}
+.logo-slot::after{content:"";position:absolute;right:-1px;top:-1px;width:17px;height:1.5px;background:var(--cyan);transform-origin:left;transform:translate(-12px,0) rotate(45deg);opacity:.9}
+.brand{font-size:24px;text-transform:uppercase;letter-spacing:.03em}
+.brand small{display:block;font-family:"Red Hat Mono",monospace;font-weight:500;font-size:11px;color:var(--mute);letter-spacing:.08em;text-transform:none}
+nav{display:none;gap:26px;font-size:14.5px;color:var(--mute)}
+nav a{text-decoration:none}nav a:hover{color:var(--txt)}
+@media(min-width:960px){nav{display:flex}}
+.btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;min-height:50px;padding:0 24px;font-weight:600;text-decoration:none;font-size:15.5px;clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%);transition:background .2s,color .2s,transform .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--cyan);color:#061014}
+.btn-main:hover{background:#5BD5F1;transform:translateY(-1px)}
+.btn-line{background:var(--steel);color:var(--txt);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-line:hover{background:#22303A}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.bar .btn{display:none}
+@media(min-width:700px){.bar .btn{display:inline-flex;min-height:42px;padding:0 18px;font-size:14.5px}}
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;filter:saturate(.75) contrast(1.05);z-index:0}
+.hero::before{z-index:1}.grid-ov,.reticle{z-index:1}.hero-in{z-index:2}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,19,22,.92) 0%,rgba(14,19,22,.7) 45%,rgba(14,19,22,.15) 80%),linear-gradient(180deg,rgba(14,19,22,.4) 0%,rgba(14,19,22,.2) 40%,rgba(14,19,22,.9) 85%,#0E1316 100%)}
+@media(max-width:899px){.hero::before{background:linear-gradient(180deg,rgba(14,19,22,.55) 0%,rgba(14,19,22,.82) 40%,rgba(14,19,22,.95) 75%,#0E1316 100%)}}
+.grid-ov{position:absolute;inset:0;background-image:linear-gradient(rgba(44,196,232,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(44,196,232,.08) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000 0,transparent 70%)}
+.reticle{position:absolute;right:8%;top:18%;width:150px;height:150px;border:1px solid rgba(44,196,232,.7);border-radius:50%;display:none}
+.reticle::before,.reticle::after{content:"";position:absolute;background:rgba(44,196,232,.7)}
+.reticle::before{left:50%;top:-20px;bottom:-20px;width:1px}
+.reticle::after{top:50%;left:-20px;right:-20px;height:1px}
+.reticle span{position:absolute;left:calc(100% + 26px);top:40%;white-space:nowrap}
+@media(min-width:900px){.reticle{display:block}}
+.hero-in{position:relative;padding:120px 0 52px;width:min(1180px,100% - 32px)}
+.hero h1{font-size:clamp(44px,9vw,92px);text-transform:uppercase;max-width:13ch;margin:12px 0 16px}
+.hero h1 span{color:var(--cyan)}
+.hero p.lead{font-size:18px;color:#C9D5DB;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.readout{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:1px solid var(--line);max-width:640px}
+.readout div{padding:14px 12px 0 0}
+.readout b{display:block;font-family:Rajdhani;font-size:clamp(17px,4.4vw,22px);line-height:1.1}
+/* lab */
+.lab{padding:84px 0}
+.lab-grid{display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.lab-grid{grid-template-columns:1fr 1fr;gap:60px}}
+.lab-photo{position:relative}
+.lab-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 36px,100% 100%,36px 100%,0 calc(100% - 36px))}
+.ruler{position:absolute;left:-10px;top:24px;bottom:24px;width:10px;background:repeating-linear-gradient(180deg,var(--cyan) 0 1px,transparent 1px 12px);opacity:.7}
+.gauge{position:absolute;right:14px;bottom:14px;background:rgba(14,19,22,.86);border:1px solid var(--line);padding:10px 14px;backdrop-filter:blur(4px)}
+.gauge b{font-family:Rajdhani;font-size:20px;display:block;line-height:1.1}
+.checks{list-style:none;display:grid;gap:0;margin:22px 0 26px;border-top:1px solid var(--line)}
+.checks li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}
+.checks .n{font-family:"Red Hat Mono",monospace;color:var(--cyan);font-size:13px}
+.sub{color:var(--mute);margin-top:12px;max-width:52ch}
+/* services */
+.svc{padding:84px 0;background:var(--steel);border-block:1px solid var(--line)}
+.svc-grid{display:grid;gap:1px;background:var(--line);margin-top:34px;border:1px solid var(--line)}
+@media(min-width:720px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.svc-grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--steel);display:flex;flex-direction:column;transition:background .25s}
+.card:hover{background:#1E2930}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.8)}
+.card .body{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card p{color:var(--mute);font-size:15px;flex:1}
+.ask{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-weight:600;text-decoration:none;font-size:15px;margin-top:6px}
+.ask svg{width:16px;height:16px;transition:transform .2s}
+.ask:hover svg{transform:translateX(3px)}
+.ic{width:46px;height:46px;border:1px solid var(--line);display:grid;place-items:center;color:var(--cyan)}
+.ic svg{width:24px;height:24px}
+.card.noimg .body{padding-top:24px}
+/* proceso */
+.proc{padding:84px 0}
+.p-list{display:grid;gap:14px;margin-top:32px;counter-reset:p}
+@media(min-width:900px){.p-list{grid-template-columns:repeat(4,1fr)}}
+.p{border:1px solid var(--line);padding:22px;position:relative;background:linear-gradient(180deg,#121A1F,transparent)}
+.p::before{counter-increment:p;content:"PASO 0" counter(p);font-family:"Red Hat Mono",monospace;font-size:12px;color:var(--amber);letter-spacing:.08em;display:block;margin-bottom:12px}
+.p p{color:var(--mute);font-size:15px;margin-top:6px}
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line)}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+.strip img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:filter .3s}
+.strip img:hover{filter:none}
+/* zona */
+.zona{padding:84px 0}
+.z-grid{display:grid;gap:24px}
+@media(min-width:900px){.z-grid{grid-template-columns:1fr 1.2fr}}
+.panel{border:1px solid var(--line);background:var(--steel);padding:26px}
+.info{list-style:none;display:grid;gap:14px;margin:20px 0 24px}
+.info li{display:flex;gap:12px;color:#CFD9DE}
+.info svg{width:20px;height:20px;color:var(--cyan);flex:none;margin-top:3px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.map{border:1px solid var(--line);min-height:340px;background:var(--steel)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+.final{border:1px solid var(--cyan);padding:44px 24px;text-align:center;margin:0 auto 80px;position:relative;background:radial-gradient(ellipse at top,rgba(44,196,232,.12),transparent 70%)}
+.final h2{max-width:18ch;margin:10px auto 12px;text-transform:uppercase}
+.final p{color:var(--mute);max-width:46ch;margin:0 auto 24px}
+footer{border-top:1px solid var(--line);padding:40px 0 30px;font-size:14px;color:var(--mute);background:#0A0E10}
+.f-grid{display:grid;gap:22px}
+@media(min-width:800px){.f-grid{grid-template-columns:1.3fr 1fr 1fr}}
+footer strong{color:var(--txt)}
+.legal{border-top:1px solid var(--line);margin-top:26px;padding-top:18px;font-size:12.5px;display:grid;gap:6px}
+.legal a{color:#C9D5DB}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,14,16,.97);border-top:1px solid var(--line)}
+.mbar a{min-height:50px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none}
+.mbar svg{width:20px;height:20px}
+.mbar .call{box-shadow:inset 0 0 0 1px var(--line);color:var(--txt)}
+.mbar .wa{background:var(--cyan);color:#061014;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+@media(min-width:900px){.mbar{display:none}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" d="M3 11 12 4l9 7M5 10v10h14V10"/><path fill="none" stroke="currentColor" stroke-width="1.75" d="M10 20v-6h4v6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" d="M7 13l3-3 2 2 4-4M9 20h6M12 16v4"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.75"/><path fill="none" stroke="currentColor" stroke-width="1.75" d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="brandbox" href="#inicio" aria-label="LOMAS MOTOR-MEC, inicio">
+      <span class="logo-slot">TU<br>LOGO</span>
+      <span class="brand">Lomas Motor-Mec<small>Servicio mecánico · Tecámac</small></span>
+    </a>
+    <nav aria-label="Secciones"><a href="#laboratorio">Laboratorio</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#zona">Zona</a></nav>
+    <a class="btn btn-main" href="https://wa.me/525581735266?text=Hola%20Lomas%20Motor-Mec%2C%20quiero%20agendar%20un%20servicio." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1583849692767-ca1b185af02e?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTN8fGZ1ZWwlMjBpbmplY3RvcnxlbnwxfDB8fHwxNzk2ODg5NTIxfDA&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" width="1600" height="1067" alt="Motor con riel de inyección y líneas de combustible a la vista" fetchpriority="high">
+  <div class="grid-ov" aria-hidden="true"></div>
+  <div class="reticle" aria-hidden="true"><span class="mono">INYECCIÓN · LECTURA</span></div>
+  <div class="wrap hero-in">
+    <p class="mono">TALLER MECÁNICO · TECÁMAC, EDO. MÉX.</p>
+    <h1>Tu motor, <span>medido</span> en laboratorio</h1>
+    <p class="lead">Limpieza y diagnóstico de inyectores, afinación, frenos y diagnóstico, con servicio a domicilio en Tecámac.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://wa.me/525581735266?text=Hola%20Lomas%20Motor-Mec%2C%20quiero%20cotizar%20un%20servicio%20para%20mi%20auto." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Cotizar por WhatsApp</a>
+      <a class="btn btn-line" href="#laboratorio">Ver el laboratorio</a>
+    </div>
+    <div class="readout">
+      <div><span class="mono">HORARIO</span><b>L a S · 9–20 h</b></div>
+      <div><span class="mono">SERVICIO</span><b>A domicilio</b></div>
+      <div><span class="mono">ESPECIALIDAD</span><b>Inyectores</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="lab" id="laboratorio">
+  <div class="wrap lab-grid">
+    <div class="lab-photo reveal">
+      <span class="ruler" aria-hidden="true"></span>
+      <img src="https://images.unsplash.com/photo-1734244814318-32ca98dcd6be?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTR8fGZ1ZWwlMjBpbmplY3RvcnxlbnwxfDB8fHwxNzk2ODg5NTIxfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=675&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="675" loading="lazy" alt="Manómetro de presión conectado a las líneas de combustible de un motor">
+      <div class="gauge"><span class="mono">RESULTADO</span><b>Antes y después comprobable</b></div>
+    </div>
+    <div class="reveal">
+      <p class="mono">LABORATORIO DE INYECTORES</p>
+      <h2>No adivinamos: lo comprobamos</h2>
+      <p class="sub">Contamos con laboratorio para limpieza y diagnóstico de inyectores. Cada pieza se revisa y se te muestra el antes y el después.</p>
+      <ul class="checks">
+        <li><span class="n">01</span>Limpieza ultrasónica</li>
+        <li><span class="n">02</span>Prueba de pulverización</li>
+        <li><span class="n">03</span>Verificación de fugas</li>
+        <li><span class="n">04</span>Medición de caudal</li>
+        <li><span class="n">05</span>Cambio de microfiltros y O-rings</li>
+      </ul>
+      <a class="btn btn-main" href="https://wa.me/525581735266?text=Hola%2C%20quiero%20preguntar%20precio%20de%20limpieza%20y%20diagn%C3%B3stico%20de%20inyectores." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Preguntar precio de inyectores</a>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="servicios">
+  <div class="wrap">
+    <div class="reveal"><p class="mono">SERVICIOS</p><h2>Lo que hacemos por tu auto</h2></div>
+    <div class="svc-grid">
+      <article class="card reveal"><img src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8bWVjaGFuaWMlMjB3b3JraW5nJTIwb24lMjBjYXIlMjBlbmdpbmV8ZW58MXwwfHx8MTc5Njg4OTUyMXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=600&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="600" loading="lazy" alt="Mecánico ajustando una pieza del motor con llave de cruz"><div class="body"><h3>Afinación</h3><p>Mantenimiento para que el motor responda como debe y cuide el consumo.</p><a class="ask" href="https://wa.me/525581735266?text=Hola%2C%20quiero%20cotizar%20una%20afinaci%C3%B3n.%20Mi%20auto%20es%3A%20" target="_blank" rel="noopener">Cotizar<svg><use href="#i-arrow"/></svg></a></div></article>
+      <article class="card reveal"><img src="https://images.unsplash.com/photo-1656232976683-7b688560e427?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8Y2FyJTIwYnJha2UlMjBkaXNjJTIwcmVwYWlyfGVufDF8MHx8fDE3OTY4ODk1MjJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=600&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="600" loading="lazy" alt="Disco y caliper de freno de un auto en el taller"><div class="body"><h3>Frenos</h3><p>Revisión y servicio del sistema de frenos para manejar con seguridad.</p><a class="ask" href="https://wa.me/525581735266?text=Hola%2C%20quiero%20cotizar%20servicio%20de%20frenos.%20Mi%20auto%20es%3A%20" target="_blank" rel="noopener">Cotizar<svg><use href="#i-arrow"/></svg></a></div></article>
+      <article class="card reveal"><img src="https://images.unsplash.com/photo-1623682783900-fea916dcba74?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8Y2FyJTIwZGlhZ25vc3RpYyUyMHNjYW5uZXJ8ZW58MXwwfHx8MTc5Njg4OTUyM3ww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=600&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="600" loading="lazy" alt="Técnico usando una tableta de diagnóstico automotriz"><div class="body"><h3>Diagnóstico</h3><p>Encontramos la causa de fallas, ruidos o luces encendidas en el tablero.</p><a class="ask" href="https://wa.me/525581735266?text=Hola%2C%20quiero%20un%20diagn%C3%B3stico%20para%20mi%20auto." target="_blank" rel="noopener">Cotizar<svg><use href="#i-arrow"/></svg></a></div></article>
+      <article class="card noimg reveal"><div class="body"><span class="ic"><svg><use href="#i-home"/></svg></span><h3>Servicio a domicilio</h3><p>Llevamos el taller hasta tu puerta en Tecámac: agenda y nosotros vamos.</p><a class="ask" href="https://wa.me/525581735266?text=Hola%2C%20quiero%20agendar%20servicio%20a%20domicilio.%20Mi%20colonia%20es%3A%20" target="_blank" rel="noopener">Agendar visita<svg><use href="#i-arrow"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="proc" id="proceso">
+  <div class="wrap">
+    <div class="reveal"><p class="mono">PROCESO</p><h2>Así trabajamos</h2></div>
+    <div class="p-list">
+      <div class="p reveal"><h3>Nos escribes</h3><p>Dinos modelo, año y qué le notas al auto por WhatsApp.</p></div>
+      <div class="p reveal"><h3>Diagnóstico</h3><p>Revisamos en el taller o en tu domicilio y te explicamos lo que encontramos.</p></div>
+      <div class="p reveal"><h3>Cotización clara</h3><p>Antes de empezar sabes qué se va a hacer y cuánto cuesta.</p></div>
+      <div class="p reveal"><h3>Entrega</h3><p>Te mostramos el trabajo terminado y resolvemos tus dudas.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-label="Galería">
+  <img src="https://images.unsplash.com/photo-1599256631012-9c2b32bfa8bc?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8bWVjaGFuaWMlMjB0b29scyUyMHdvcmtzaG9wfGVufDF8MHx8fDE3OTY4ODk1MjN8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop" width="900" height="900" loading="lazy" alt="Juego de dados y matraca en su estuche">
+  <img src="https://images.unsplash.com/photo-1583849692767-ca1b185af02e?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MTN8fGZ1ZWwlMjBpbmplY3RvcnxlbnwxfDB8fHwxNzk2ODg5NTIxfDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Detalle de riel de inyección de un motor">
+  <img src="https://images.unsplash.com/photo-1656232976683-7b688560e427?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8Y2FyJTIwYnJha2UlMjBkaXNjJTIwcmVwYWlyfGVufDF8MHx8fDE3OTY4ODk1MjJ8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Disco de freno visto de cerca">
+  <img src="https://images.unsplash.com/photo-1775590766345-c117265f0c1b?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8OHx8bWVjaGFuaWMlMjB3b3JraW5nJTIwb24lMjBjYXIlMjBlbmdpbmV8ZW58MXwwfHx8MTc5Njg4OTUyMXww&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=900&amp;q=75&amp;auto=format&amp;fit=crop&amp;crop=entropy" width="900" height="900" loading="lazy" alt="Manos trabajando en el compartimento del motor">
+</div>
+
+<section class="zona" id="zona">
+  <div class="wrap z-grid">
+    <div class="panel reveal">
+      <p class="mono">ZONA DE SERVICIO</p>
+      <h2>Tecámac, Edo. Méx.</h2>
+      <ul class="info">
+        <li><svg><use href="#i-pin"/></svg><span>Tecámac, Estado de México, C.P. 55755 · también vamos a domicilio</span></li>
+        <li><svg><use href="#i-clock"/></svg><span>Lunes a sábado, de 9:00 a 20:00</span></li>
+        <li><svg><use href="#i-wa"/></svg><span>WhatsApp 55 8173 5266</span></li>
+      </ul>
+      <div class="cta" style="margin-top:0">
+        <a class="btn btn-main" href="https://wa.me/525581735266?text=Hola%2C%20%C2%BFme%20pueden%20compartir%20su%20ubicaci%C3%B3n%3F" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir ubicación</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Lomas%20Motor-Mec%20Tec%C3%A1mac" target="_blank" rel="noopener"><svg><use href="#i-star"/></svg>Ver opiniones en Google</a>
+      </div>
+    </div>
+    <div class="map reveal"><iframe title="Mapa de la zona de servicio en Tecámac" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico%2055755&amp;z=14&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="final reveal">
+    <p class="mono">¿TIRONEA, GASTA DE MÁS O NO ARRANCA BIEN?</p>
+    <h2>Agenda tu revisión hoy</h2>
+    <p>Mándanos modelo y año de tu auto y te decimos qué conviene revisar primero.</p>
+    <a class="btn btn-main" href="https://wa.me/525581735266?text=Hola%20Lomas%20Motor-Mec%2C%20quiero%20agendar%20una%20revisi%C3%B3n.%20Mi%20auto%20es%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="brandbox"><span class="logo-slot">TU<br>LOGO</span><span class="brand" style="color:var(--txt)">Lomas Motor-Mec<small>Laboratorio de inyectores</small></span></div>
+      <div><strong>Zona</strong><br>Tecámac, Edo. Méx.<br>Servicio a domicilio</div>
+      <div><strong>Contacto</strong><br><a href="https://wa.me/525581735266" target="_blank" rel="noopener" style="color:var(--cyan)">WhatsApp 55 8173 5266</a><br>L a S · 9:00 a 20:00</div>
+    </div>
+    <div class="legal">
+      <span>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a>.</span>
+      <span>Fotografías ilustrativas de <a href="https://unsplash.com/@garbera?utm_source=fixa_demos&amp;utm_medium=referral">Dominik Garbera</a>, <a href="https://unsplash.com/@milo_photo?utm_source=fixa_demos&amp;utm_medium=referral">Michael Lock</a>, <a href="https://unsplash.com/@sasun1990?utm_source=fixa_demos&amp;utm_medium=referral">Sasun Bughdaryan</a>, <a href="https://unsplash.com/@vixxer?utm_source=fixa_demos&amp;utm_medium=referral">ün LIU</a>, <a href="https://unsplash.com/@edoardo_cuoghi_98?utm_source=fixa_demos&amp;utm_medium=referral">Edoardo Cuoghi</a>, <a href="https://unsplash.com/@nina_mercado?utm_source=fixa_demos&amp;utm_medium=referral">Nina Mercado</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contacto rápido">
+  <a class="call" href="tel:+525581735266"><svg><use href="#i-phone"/></svg>Llamar</a>
+  <a class="wa" href="https://wa.me/525581735266?text=Hola%20Lomas%20Motor-Mec%2C%20quiero%20agendar%20un%20servicio." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</nav>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
