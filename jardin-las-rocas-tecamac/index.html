@@ -1,0 +1,299 @@
+<!doctype html>
+<!--
+  MINI MANUAL DE MARCA · JARDÍN LAS ROCAS (propuesta FixA)
+  Concepto: "patio grande de fin de semana": pasto, piedra y taquiza; una fiesta familiar al aire libre en Tecámac.
+  Paleta: Piedra fría #E9EAE4 (fondo) · Pizarra #18221B (texto) · Pasto profundo #23412E (primario, bloques)
+          Musgo #3D6B4A (hover/secundario) · Maíz #F2B33D (acento: botones sobre verde, subrayados).
+  Tipografía: Bree Serif (marca y titulares, cálida y sólida como piedra labrada) + Cabin (texto).
+  Formas: losas de piedra: bordes cortados irregulares (clip-path) en hero y fotos, esquinas de 10px.
+  Logo: hueco punteado color maíz, radio 10px, "Tu logo"; favicon = R en verde pasto.
+  Íconos: SVG lineales, trazo 2px, puntas redondeadas.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jardín Las Rocas · Jardín de eventos y taquizas en Tecámac</title>
+<meta name="description" content="Jardín Las Rocas en Tecámac: área verde de 500 m² con ambiente rústico y familiar para fiestas, taquizas y paquetes infantiles. Cotiza por WhatsApp.">
+<meta property="og:title" content="Jardín Las Rocas · Tecámac">
+<meta property="og:description" content="Jardín de eventos de 500 m², taquizas y paquetes infantiles en Tecámac. Cotiza por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1782248411886-60fbf8aced5d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8a2lkcyUyMGJpcnRoZGF5JTIwcGFydHklMjBnYXJkZW58ZW58MXwwfHx8MTc5Njk3NTU3Nnww&amp;ixlib=rb-4.1.0&amp;w=1200&amp;q=80&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2323412E'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23F2B33D'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--stone:#E9EAE4;--stone2:#DCDED6;--ink:#18221B;--green:#23412E;--moss:#3D6B4A;--corn:#F2B33D;--corn-d:#D99A22;--mute:#4A564D}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cabin,system-ui,sans-serif;background:var(--stone);color:var(--ink);font-size:17px;line-height:1.6;padding-bottom:74px;overflow-x:hidden}
+@media(min-width:900px){body{padding-bottom:0}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:"Bree Serif",Georgia,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(32px,5.4vw,50px);letter-spacing:-.005em}
+h3{font-size:23px}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+.notice{background:var(--ink);color:#C9D1CB;font-size:13px;text-align:center;padding:8px 16px;line-height:1.4}
+.notice a{color:var(--corn);font-weight:600}
+header{background:var(--green);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.id{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-slot{width:54px;height:54px;border:2px dashed var(--corn);border-radius:10px;display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--corn);text-align:center;line-height:1.1;flex:none;background:rgba(242,179,61,.06)}
+.brand{font-size:24px;color:#fff}
+.brand small{display:block;font-family:Cabin,sans-serif;font-size:12.5px;color:#BFD2C4;font-weight:500;margin-top:2px}
+nav{display:none;gap:26px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:#E5EEE7}
+nav a:hover{color:var(--corn)}
+@media(min-width:900px){nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;border-radius:10px;padding:15px 24px;transition:transform .2s,background .2s,box-shadow .2s;border:2px solid transparent;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-corn{background:var(--corn);color:var(--ink)}
+.btn-corn:hover{background:#FFC555;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--moss);transform:translateY(-2px)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--corn);outline-offset:3px}
+.hdr-cta{display:none}
+@media(min-width:640px){.hdr-cta{display:inline-flex;padding:11px 18px;font-size:15px}}
+/* HERO */
+.hero{position:relative;background:var(--green)}
+.hero-img{position:relative;height:clamp(380px,62vh,600px);clip-path:polygon(0 0,100% 0,100% 88%,82% 94%,58% 89%,34% 96%,12% 90%,0 95%)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,34,27,.05) 30%,rgba(24,34,27,.55) 100%)}
+.hero-card{position:relative;margin:-120px auto 0;width:min(1160px,100% - 36px);z-index:2;padding-bottom:56px}
+.slab{background:var(--stone);border-radius:10px;padding:30px 24px 28px;box-shadow:0 22px 50px rgba(0,0,0,.25);max-width:720px;border-top:6px solid var(--corn)}
+.where{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--moss);font-size:15px;margin-bottom:12px}
+.where svg{width:18px;height:18px}
+.hero h1{font-size:clamp(36px,7vw,64px);color:var(--green);margin-bottom:14px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(242,179,61,.55) 62%)}
+.hero p.lead{font-size:18.5px;color:var(--mute);margin-bottom:24px;max-width:560px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;color:#fff}
+.fact{border-left:3px solid var(--corn);padding:2px 0 2px 12px}
+.fact b{font-family:"Bree Serif",serif;font-size:26px;display:block;line-height:1.1}
+.fact span{font-size:13.5px;color:#C7D8CB}
+/* sections */
+section{padding:84px 0}
+.kicker{font-weight:700;color:var(--moss);font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:28px;height:3px;background:var(--corn);border-radius:2px}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head p{color:var(--mute);margin-top:12px}
+.svc{display:grid;gap:22px}
+@media(min-width:760px){.svc{grid-template-columns:repeat(3,1fr)}}
+.svc article{background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--stone2)}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 92%,70% 100%,30% 95%,0 100%)}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc article:hover .ph img{transform:scale(1.05)}
+.svc .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc p{color:var(--mute);font-size:16px;flex:1}
+.ask{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green);text-decoration:none;border-bottom:2px solid var(--corn);padding-bottom:2px;font-size:15.5px}
+.ask:hover{color:var(--moss)}
+.ask svg{width:17px;height:17px}
+/* taquiza */
+.taco{background:var(--green);color:#fff}
+.taco-grid{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.taco-grid{grid-template-columns:1.05fr 1fr;gap:56px}}
+.taco .kicker{color:var(--corn)}
+.taco h2{color:#fff}
+.taco p{color:#D3E0D6}
+.pair{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
+.pair img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:3/4}
+.pair img:first-child{aspect-ratio:auto;grid-row:span 2}
+.pair img:nth-child(2),.pair img:nth-child(3){aspect-ratio:4/3}
+.list{list-style:none;display:grid;gap:14px;margin:26px 0 30px}
+.list li{display:flex;gap:14px;align-items:flex-start}
+.ico{width:40px;height:40px;border-radius:10px;background:rgba(242,179,61,.14);display:grid;place-items:center;flex:none;color:var(--corn)}
+.ico svg{width:22px;height:22px}
+.list b{display:block;color:#fff}
+.list span{color:#C3D3C7;font-size:15.5px}
+/* steps */
+.steps{display:grid;gap:16px;counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:#fff;border-radius:10px;padding:24px 20px;position:relative;counter-increment:s}
+.step:before{content:counter(s);font-family:"Bree Serif",serif;font-size:44px;color:var(--corn);line-height:1;display:block;margin-bottom:10px}
+.step h3{font-size:20px;margin-bottom:6px;color:var(--green)}
+.step p{font-size:15.5px;color:var(--mute)}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:900px){.gal{grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px}}
+.gal figure{overflow:hidden;border-radius:10px;position:relative;aspect-ratio:4/3}
+@media(min-width:900px){.gal figure{aspect-ratio:auto}.gal figure:first-child{grid-row:span 2}}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(24,34,27,.78);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
+/* location */
+.loc{display:grid;gap:26px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1.25fr;align-items:stretch}}
+.card{background:#fff;border-radius:10px;padding:28px}
+.card h3{color:var(--green);margin-bottom:16px}
+.row{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--stone2)}
+.row:first-of-type{border-top:0}
+.row svg{width:22px;height:22px;color:var(--moss);flex:none;margin-top:2px}
+.row b{display:block}
+.row span{color:var(--mute);font-size:15.5px}
+.map{border-radius:10px;overflow:hidden;min-height:340px;background:var(--stone2)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn-sm{padding:11px 16px;font-size:15px}
+.btn-outline{border-color:var(--green);color:var(--green)}
+.btn-outline:hover{background:var(--green);color:#fff}
+/* cta */
+.final{position:relative;color:#fff;text-align:center;padding:110px 0;overflow:hidden}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.final:before{content:"";position:absolute;inset:0;background:rgba(24,34,27,.72);z-index:1}
+.final .wrap{position:relative;z-index:2;max-width:720px}
+.final h2{color:#fff;margin-bottom:14px}
+.final p{color:#D5E1D8;margin-bottom:28px;font-size:18px}
+footer{background:var(--ink);color:#AEB9B1;padding:44px 0 30px;font-size:14.5px}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer .brand{font-size:21px}
+footer a{color:#E3EAE5}
+.credits{margin-top:22px;font-size:12.5px;color:#89958C;line-height:1.55;border-top:1px solid #2B362E;padding-top:16px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(233,234,228,.96);backdrop-filter:blur(8px);border-top:1px solid var(--stone2)}
+.dock .btn{padding:13px 10px;font-size:15.5px}
+@media(min-width:900px){.dock{display:none}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn,.svc .ph img{transition:none}html{scroll-behavior:auto}}
+@media(max-width:520px){.facts{grid-template-columns:1fr 1fr 1fr}.fact b{font-size:21px}.fact span{font-size:12.5px}.slab{padding:26px 20px}}
+</style>
+</head>
+<body>
+<div class="notice">Propuesta de diseño hecha por <a href="https://fixaconsultoria.com">FixA Consultoría</a>. No es el sitio oficial del negocio.</div>
+<header>
+  <div class="wrap hbar">
+    <a class="id" href="#inicio" aria-label="Jardín Las Rocas, inicio">
+      <span class="logo-slot" aria-hidden="true">Tu<br>logo</span>
+      <span class="brand">Jardín Las Rocas<small>Eventos y taquizas · Tecámac</small></span>
+    </a>
+    <nav aria-label="Secciones"><a href="#jardin">El jardín</a><a href="#taquiza">Taquiza</a><a href="#apartar">Cómo apartar</a><a href="#ubicacion">Ubicación</a></nav>
+    <a class="btn btn-corn hdr-cta" href="https://wa.me/525627001112?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20una%20fiesta%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Cotizar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="hero-img"><img src="https://images.unsplash.com/photo-1782248411886-60fbf8aced5d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8a2lkcyUyMGJpcnRoZGF5JTIwcGFydHklMjBnYXJkZW58ZW58MXwwfHx8MTc5Njk3NTU3Nnww&amp;ixlib=rb-4.1.0&amp;w=1600&amp;q=80&amp;auto=format&amp;fit=crop" alt="Niños corriendo en un jardín amplio con pasto y árboles" width="1600" height="1067" fetchpriority="high"></div>
+  <div class="hero-card">
+    <div class="slab">
+      <span class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Calle San Mateo 24, Tecámac, Estado de México</span>
+      <h1>Tu fiesta en un jardín de <em>500 m²</em>, con taquiza y montaje</h1>
+      <p class="lead">Área verde con ambiente rústico y familiar para cumpleaños, fiestas infantiles y reuniones. Pide tu paquete y aparta la fecha por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-green" href="https://wa.me/525627001112?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20una%20fiesta%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Cotizar mi fiesta</a>
+        <a class="btn btn-line" style="color:var(--green)" href="#jardin">Ver lo que incluye</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>500 m²</b><span>de área verde</span></div>
+      <div class="fact"><b>Taquizas</b><span>para tus invitados</span></div>
+      <div class="fact"><b>Paquetes</b><span>infantiles y sociales</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="jardin">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">El jardín</div><h2>Todo lo de una buena fiesta, en un solo lugar</h2><p>Espacio al aire libre para que los niños jueguen y los adultos platiquen, con comida y montaje listos.</p></div>
+    <div class="svc">
+      <article class="reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1784650492922-9f6bc497a79a?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8a2lkcyUyMGJpcnRoZGF5JTIwcGFydHklMjBnYXJkZW58ZW58MXwwfHx8MTc5Njk3NTU3Nnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Globos rosas colgados entre árboles en un jardín" width="900" height="675" loading="lazy"></div><div class="body"><h3>Fiestas infantiles</h3><p>Paquetes pensados para niños, con montajes temáticos para que la fiesta luzca desde que entran.</p><a class="ask" href="https://wa.me/525627001112?text=Hola%2C%20quiero%20el%20precio%20de%20los%20paquetes%20de%20fiesta%20infantil%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1621112904939-e259ddb99cff?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8b3V0ZG9vciUyMGdhcmRlbiUyMHBhcnR5JTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MHx8fDE3OTY5NzU1NzV8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Mesa larga en un jardín de noche iluminada con series de focos" width="900" height="675" loading="lazy"></div><div class="body"><h3>Eventos sociales</h3><p>Cumpleaños, reuniones familiares y celebraciones en un jardín con ambiente rústico.</p><a class="ask" href="https://wa.me/525627001112?text=Hola%2C%20quiero%20el%20precio%20para%20un%20evento%20social%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener">Preguntar precio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8dGFjb3MlMjBhbCUyMHBhc3RvcnxlbnwxfDB8fHwxNzk2OTc1NTc2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Tacos con cebolla, cilantro y limón sobre una tabla de madera" width="900" height="675" loading="lazy"></div><div class="body"><h3>Taquizas</h3><p>La comida que a todos les gusta, servida en tu evento para que tú solo te encargues de disfrutar.</p><a class="ask" href="https://wa.me/525627001112?text=Hola%2C%20quiero%20cotizar%20una%20taquiza%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener">Cotizar taquiza <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="taco" id="taquiza">
+  <div class="wrap taco-grid">
+    <div class="pair reveal">
+      <img src="https://images.unsplash.com/photo-1687881063470-a78e6ea2590e?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8M3x8dGFjb3MlMjBhbCUyMHBhc3RvcnxlbnwxfDB8fHwxNzk2OTc1NTc2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Plato de tacos con salsa verde y roja" width="900" height="1200" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1660180750968-4fbc84789a96?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8Mnx8dGFjb3MlMjBhbCUyMHBhc3RvcnxlbnwxfDB8fHwxNzk2OTc1NTc2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Tacos servidos sobre una charola oscura" width="900" height="675" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1513625047154-f390b1b0df20?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGdhcmRlbiUyMHBhcnR5JTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MHx8fDE3OTY5NzU1NzV8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Series de focos encendidos sobre un patio de noche" width="900" height="675" loading="lazy">
+    </div>
+    <div class="reveal">
+      <div class="kicker">Paquete completo</div>
+      <h2>Lugar, comida y montaje: tú solo invitas</h2>
+      <p style="margin-top:12px">Arma tu fiesta con lo que necesitas y pide el detalle de cada paquete por WhatsApp.</p>
+      <ul class="list">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3.5-2.6-6-6-6 0 3.5 2.6 6 6 6z"/></svg></span><div><b>Área verde de 500 m²</b><span>Espacio abierto para juegos, mesas y convivencia.</span></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14c0-5 4-9 9-9s9 4 9 9"/><path d="M2 14h20M6 18h12"/></svg></span><div><b>Taquiza para tus invitados</b><span>Pregunta por las opciones y cantidades.</span></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span><div><b>Montajes temáticos</b><span>Decoración con el tema favorito del festejado.</span></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Promociones de temporada</b><span>Pregunta por la promoción vigente al cotizar.</span></div></li>
+      </ul>
+      <a class="btn btn-corn" href="https://wa.me/525627001112?text=Hola%2C%20%C2%BFme%20pueden%20mandar%20sus%20paquetes%20y%20precios%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Pedir paquetes y precios</a>
+    </div>
+  </div>
+</section>
+
+<section id="apartar">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">Cómo apartar</div><h2>De la idea a la fiesta en cuatro pasos</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Escríbenos</h3><p>Dinos la fecha, el tipo de fiesta y cuántos invitados esperas.</p></div>
+      <div class="step reveal"><h3>Elige paquete</h3><p>Te mandamos las opciones de paquete y taquiza.</p></div>
+      <div class="step reveal"><h3>Conoce el jardín</h3><p>Ven a verlo en persona antes de decidir.</p></div>
+      <div class="step reveal"><h3>Aparta tu fecha</h3><p>Con tu anticipo la fecha queda reservada para ti.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">Así se vive</div><h2>Ambiente de jardín, de día y de noche</h2></div>
+    <div class="gal reveal">
+      <figure><img src="https://images.unsplash.com/photo-1621112904939-e259ddb99cff?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8b3V0ZG9vciUyMGdhcmRlbiUyMHBhcnR5JTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MHx8fDE3OTY5NzU1NzV8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Personas conviviendo en una mesa bajo luces en un jardín" width="900" height="675" loading="lazy"><figcaption>Fotografía ilustrativa</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1782248411886-60fbf8aced5d?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8N3x8a2lkcyUyMGJpcnRoZGF5JTIwcGFydHklMjBnYXJkZW58ZW58MXwwfHx8MTc5Njk3NTU3Nnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Niños jugando en el pasto" width="900" height="675" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1784650492922-9f6bc497a79a?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8a2lkcyUyMGJpcnRoZGF5JTIwcGFydHklMjBnYXJkZW58ZW58MXwwfHx8MTc5Njk3NTU3Nnww&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Globos decorando un jardín" width="900" height="675" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1648437595587-e6a8b0cdf1f9?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8dGFjb3MlMjBhbCUyMHBhc3RvcnxlbnwxfDB8fHwxNzk2OTc1NTc2fDA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Tacos recién servidos" width="900" height="675" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1513625047154-f390b1b0df20?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGdhcmRlbiUyMHBhcnR5JTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MHx8fDE3OTY5NzU1NzV8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="Focos colgantes encendidos" width="900" height="675" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion" style="padding-top:0">
+  <div class="wrap loc">
+    <div class="card reveal">
+      <h3>Visítanos</h3>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Dirección</b><span>Calle San Mateo No. 24, C.P. 55760, Tecámac, Estado de México</span></div></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><div><b>WhatsApp y teléfono</b><span>56 2700 1112</span></div></div>
+      <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Horario de atención</b><span>Escríbenos y agenda tu visita al jardín.</span></div></div>
+      <div class="links">
+        <a class="btn btn-green btn-sm" href="https://wa.me/525627001112?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20visita%20para%20conocer%20el%20jard%C3%ADn." target="_blank" rel="noopener">Agendar visita</a>
+        <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Jard%C3%ADn%20Las%20Rocas%20Tec%C3%A1mac" target="_blank" rel="noopener">Ver opiniones en Google</a>
+      </div>
+    </div>
+    <div class="map reveal"><iframe title="Mapa de Jardín Las Rocas" loading="lazy" src="https://www.google.com/maps?q=Calle%20San%20Mateo%2024%2C%2055760%20Tec%C3%A1mac%2C%20Estado%20de%20M%C3%A9xico&amp;z=16&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="final">
+  <img src="https://images.unsplash.com/photo-1621112904939-e259ddb99cff?ixid=M3wxMTM3OTA0fDB8MXxzZWFyY2h8NXx8b3V0ZG9vciUyMGdhcmRlbiUyMHBhcnR5JTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MHx8fDE3OTY5NzU1NzV8MA&amp;ixlib=rb-4.1.0&amp;w=900&amp;q=75&amp;auto=format&amp;fit=crop" alt="" width="900" height="600" loading="lazy">
+  <div class="wrap">
+    <h2>¿Ya tienes fecha para tu fiesta?</h2>
+    <p>Pregunta disponibilidad hoy y recibe los paquetes por WhatsApp.</p>
+    <a class="btn btn-corn" href="https://wa.me/525627001112?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20una%20fiesta%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Preguntar disponibilidad</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="id"><span class="logo-slot" aria-hidden="true">Tu<br>logo</span><span class="brand">Jardín Las Rocas<small>Calle San Mateo 24, Tecámac</small></span></div>
+      <div>Propuesta de sitio elaborada por <a href="https://fixaconsultoria.com">FixA Consultoría</a></div>
+    </div>
+    <p class="credits">Fotografías ilustrativas de <a href="https://unsplash.com/@anbb?utm_source=fixa_demos&amp;utm_medium=referral">Lina Bob</a>, <a href="https://unsplash.com/@considerateagency?utm_source=fixa_demos&amp;utm_medium=referral">Considerate Agency</a>, <a href="https://unsplash.com/@arashasghari?utm_source=fixa_demos&amp;utm_medium=referral">Arash</a>, <a href="https://unsplash.com/@frankielopez?utm_source=fixa_demos&amp;utm_medium=referral">Frankie Lopez</a>, <a href="https://unsplash.com/@mybbor?utm_source=fixa_demos&amp;utm_medium=referral">Robby McCullough</a>, <a href="https://unsplash.com/@peryco?utm_source=fixa_demos&amp;utm_medium=referral">Federico Ramirez</a>, <a href="https://unsplash.com/@crvscience?utm_source=fixa_demos&amp;utm_medium=referral">Bryan White</a> en <a href="https://unsplash.com/?utm_source=fixa_demos&amp;utm_medium=referral">Unsplash</a>. Se reemplazan por las del negocio.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-outline" href="tel:+525627001112"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Llamar</a>
+  <a class="btn btn-green" href="https://wa.me/525627001112?text=Hola%2C%20vi%20su%20p%C3%A1gina.%20Quiero%20cotizar%20una%20fiesta%20en%20Jard%C3%ADn%20Las%20Rocas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+</div>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
